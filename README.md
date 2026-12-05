@@ -1,3 +1,13 @@
+# HOOMANS
+This is made for Codex running inside a hardened WSL instance, for muh safety.  For development, that shouldn’t matter much, the skills and references should be agnostic to the environment and the particular harness you use, though some paths and instructions might need adjusting.
+
+I was last working on proper subagenting, especially for live tests, aiming to use the cheapest feasible agent for a given task. It can handle basic modmod testing, but small-model subagents can sometimes stall the tests. That needs more work.
+Another planned feature is a visual analysis and development pipeline, especially for UI adjustments, model ports through Blender, etc.
+
+For live testing on Windows, this "safe" design requires Codex to send requests through a relay hooked to FireTuner. Codex can request game start, stop, and restart, but those operations are owned by the relay, Codex doesn’t run commands in the main Windows shell. It can also request reads of game logs. 
+
+Honestly, I’m not sure how necessary this setup is. You can probably run the agent on your main OS with properly scoped permissions. Porting it for that purpose should be fairly easy for any agent.
+
 # Civ V agentic development suite
 
 Custom Codex skills, development policy, technical knowledge, and the maintained
