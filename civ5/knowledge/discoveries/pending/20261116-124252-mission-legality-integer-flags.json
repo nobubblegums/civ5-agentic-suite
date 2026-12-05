@@ -1,0 +1,18 @@
+{
+  "id": "20261116-124252-mission-legality-integer-flags",
+  "profile": "VP 5.4.8 source; runtime release metadata 5.4.8, exact DLL hash unmatched",
+  "category": "api_contract",
+  "claim": "Unit:CanTrade(plot[,testVisible]) and Unit:CanStartMission(mission,data1,data2,plot[,testVisible]) decode the optional testVisible flag with luaL_optint in this profile. Omit it for numeric-zero/default-false behavior, or pass integer 0/1; a Lua boolean raises an argument error despite the C++ boolean comment.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VP 5.4.8 CvGameCoreDLL_Expansion2/Lua/CvLuaUnit.cpp lCanTrade and lCanStartMission use luaL_optint for the optional visibility argument."
+    },
+    {
+      "kind": "runtime",
+      "summary": "Boolean optional argument failed before mission dispatch. Corrected calls omitting the argument returned native legality and allowed normal selected-unit missions with observed unit consumption and influence deltas. Retained evidence: docs/handoffs/2026-11-16-envoy-rework-evidence/missions/; accepted report docs/handoffs/2026-11-16-envoy-rework-live-testing.md."
+    }
+  ],
+  "candidate_destination": "projects/civ5-live/CIV5_LIVE_CAPABILITIES.md"
+}

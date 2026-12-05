@@ -1,0 +1,28 @@
+{
+  "id": "20261030-013044-production-order-identity",
+  "profile": "VP 5.4.8 / 7307aefdf985a4f401a7996a896283557b896e2b; Task 1U / Task 2U-B source evidence only",
+  "category": "api_contract",
+  "claim": "In VP 5.4.8, CvCity order-queue node accessors expose entries of FFastSmallFixedList<OrderData,...>, whose storage is FStaticVector, not individually stable linked-list nodes. insertAtBeginning/insertBefore and deleteNode shift OrderData values; swapUp exchanges adjacent values. Thus a node address or unchanged position is not persistent logical-order identity. pushOrder can additionally bubble an appended non-process order ahead of trailing processes via swapOrder. A diagnostics mirror must follow logical insertion/removal and every actual swap, rather than keying identity by native node address. Task 2U-B implements this without save fields, but native logger integration remains uncompiled and runtime-untested.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE: ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/CvCity.h m_orderQueue; FirePlace/include/FireWorks/FFastVector.h FFastSmallFixedList storage/getAt/insertAtBeginning/insertBefore/deleteNode/swapUp; CvCity.cpp pushOrder and swapOrder. The queue mechanics owner does not yet describe this storage/identity contract."
+    },
+    {
+      "kind": "source",
+      "summary": "IMPLEMENTED_SOURCE only: ~/civ5/scratch/task-2u-vp548, branch task-2u/unit-decision-logging, CvCity.cpp native hooks and SqliteLogger.cpp QueueInserted/QueueSwapped/QueueRemoved/QueueScope use a logging-only positional mirror, not node addresses."
+    },
+    {
+      "kind": "static_transformation",
+      "summary": "Existing scratch/task-2u-validation/final-static-results.txt records 3,000 reference-model queue operations plus reset/restoration cases. This supports the model only; it is not COMPILED or RUNTIME_TESTED native integration."
+    }
+  ],
+  "candidate_destination": "~/civ5/docs/audits/mechanics/production/queue-and-creation.md",
+  "review": {
+    "state": "PROMOTED",
+    "reviewed_at": "2026-10-30T01:39:35Z",
+    "note": "Pinned 5.4.8 source verified; static models remain explicitly distinct from native compilation and runtime evidence.",
+    "promoted_destination": "~/civ5/docs/audits/mechanics/production/queue-and-creation.md"
+  }
+}

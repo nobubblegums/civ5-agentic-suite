@@ -1,0 +1,4457 @@
+{
+  "started_utc": "2026-10-25T02:55:03.722249+00:00",
+  "source_vp_version": "5.4.8",
+  "runtime_vp_version": "5.4.8 mod metadata; DLL GUID also recorded",
+  "backend": "firetuner",
+  "health_before": {
+    "relay": "ok",
+    "backend": "firetuner",
+    "bridge": {
+      "reachable": false,
+      "dll_connected": null
+    },
+    "log_directory": {
+      "exists": true
+    },
+    "logs": {
+      "lua": true,
+      "database": true,
+      "xml": true,
+      "connection": true,
+      "connection-pipe": false
+    },
+    "firetuner": {
+      "connected": true,
+      "session_ready": true,
+      "ready": false,
+      "default_state_name": "InGame",
+      "default_state_available": false,
+      "default_state_count": 0,
+      "default_state_ambiguous": false,
+      "default_state_id": null,
+      "state_id": null,
+      "state_name": null,
+      "states": [
+        {
+          "id": 0,
+          "name": "Main State"
+        },
+        {
+          "id": 2,
+          "name": "Automation Monitor"
+        },
+        {
+          "id": 3,
+          "name": "ToolTips"
+        },
+        {
+          "id": 4,
+          "name": "LegalScreen"
+        },
+        {
+          "id": 5,
+          "name": "OptionsMenu"
+        },
+        {
+          "id": 6,
+          "name": "LoadMenu"
+        },
+        {
+          "id": 7,
+          "name": "LoadTutorial"
+        },
+        {
+          "id": 8,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 9,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 10,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 11,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 12,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 13,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 14,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 15,
+          "name": "ScenariosMenu"
+        },
+        {
+          "id": 16,
+          "name": "SinglePlayer"
+        },
+        {
+          "id": 17,
+          "name": "MultiplayerSelect"
+        },
+        {
+          "id": 18,
+          "name": "InstalledPanel"
+        },
+        {
+          "id": 19,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 20,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 21,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 22,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 23,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 24,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 25,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 26,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 27,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 28,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 29,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 30,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 31,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 32,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 33,
+          "name": "CustomMod"
+        },
+        {
+          "id": 34,
+          "name": "LoadMenu"
+        },
+        {
+          "id": 35,
+          "name": "ModsSinglePlayer"
+        },
+        {
+          "id": 36,
+          "name": "ModsMultiplayer"
+        },
+        {
+          "id": 37,
+          "name": "ModsMenu"
+        },
+        {
+          "id": 38,
+          "name": "ModsBrowser"
+        },
+        {
+          "id": 39,
+          "name": "EULA"
+        },
+        {
+          "id": 40,
+          "name": "OtherMenu"
+        },
+        {
+          "id": 41,
+          "name": "JoiningRoom"
+        },
+        {
+          "id": 42,
+          "name": "PremiumContentMenu"
+        },
+        {
+          "id": 43,
+          "name": "DedicatedServer"
+        },
+        {
+          "id": 44,
+          "name": "MainMenu"
+        },
+        {
+          "id": 45,
+          "name": "FrontEndPopup"
+        },
+        {
+          "id": 46,
+          "name": "ExitConfirm"
+        },
+        {
+          "id": 47,
+          "name": "ContentSwitch"
+        },
+        {
+          "id": 48,
+          "name": "FrontEnd"
+        }
+      ],
+      "app": "Civ5 | Sid Meier's Civilization V | C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\Debug | Eric Jordan | Jon Shafer | Brian Wade",
+      "closing": false,
+      "last_error": null,
+      "last_event": null,
+      "unsolicited_frames": 0
+    }
+  },
+  "game_before": {
+    "game": "civilization-v",
+    "configured": true,
+    "running": true,
+    "starting": false,
+    "operation": "idle",
+    "last_error": null,
+    "firetuner": {
+      "connected": true,
+      "ready": true,
+      "ingame_available": false
+    }
+  },
+  "steps": [
+    {
+      "recipe": "frontend.start-modded",
+      "status": "FAIL",
+      "error": {
+        "code": "LUA_EXECUTION_ERROR",
+        "message": "ERR:Runtime Error: local __f = function() local P={[\"player\"]=nil};\nif not Game or not Players then return {ready=false} end\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=Players[id]\nif not p then return {ready=false, turn=Game.GetGameTurn()} end\nlocal c=p:GetCapitalCity()\nreturn {ready=true, turn=Game.GetGameTurn(), active_player=Game.GetActivePlayer(),\n pause_player=Game.GetPausePlayer(), player={id=id, gold=p:GetGold(), gold_times100=p:GetGoldTimes100(),\n alive=p:IsAlive(), human=p:IsHuman(), turn_active=p:IsTurnActive(), cities=p:GetNumCities(),\n capital=c and {id=c:GetID(), name=c:GetName()} or nil}}\n end; local __ok, __r = pcall(__f); if __ok then local __s = __hjson(__r); local __i = 1; local __n = #__s; while __i <= __n do local __j = math.min(__i + 3500 - 1, __n); print('@@HJ@@' .. __s:sub(__i, __j)); __i = __j + 1 end else error(__r, 0) end:8: attempt to call method 'GetGoldTimes100' (a nil value)",
+        "details": null
+      }
+    },
+    {
+      "recipe": "frontend.start-modded",
+      "status": "FAIL",
+      "error": {
+        "code": "RELAY_UNREACHABLE",
+        "message": "The existing relay on TCP 8765 did not respond",
+        "details": null
+      }
+    },
+    {
+      "recipe": "frontend.start-modded",
+      "resume_from": "frontend.mods-single",
+      "status": "PARTIAL_RUNTIME_TESTED",
+      "result": {
+        "steps": [
+          "frontend.mods-single",
+          "frontend.mods-setup",
+          "frontend.mods-start"
+        ],
+        "snapshot": {
+          "player": {
+            "turn_active": true,
+            "alive": true,
+            "gold": 0,
+            "id": 0,
+            "human": true,
+            "cities": 0,
+            "gold_times100": 0
+          },
+          "vp_gold_api": true,
+          "turn": 0,
+          "pause_player": -1,
+          "active_player": 0,
+          "ready": true
+        },
+        "contexts": [
+          {
+            "recipe": "frontend.active-mods",
+            "state_id": 84,
+            "status": "acknowledged"
+          },
+          {
+            "recipe": "frontend.mods-single",
+            "state_id": 84,
+            "status": "acknowledged"
+          },
+          {
+            "recipe": "frontend.mods-setup",
+            "state_id": 82,
+            "status": "acknowledged"
+          },
+          {
+            "recipe": "frontend.mods-start",
+            "state_id": 72,
+            "status": "acknowledged"
+          },
+          {
+            "recipe": "frontend.complete-load",
+            "state_id": 99,
+            "status": "acknowledged"
+          }
+        ]
+      },
+      "note": "Resumed modded stages reached InGame; final Begin-gate verification is recorded separately. Not a full fresh single-command acceptance."
+    }
+  ],
+  "logs_before": {
+    "lua": {
+      "log": "lua",
+      "cursor": 237,
+      "reset": false
+    },
+    "database": {
+      "log": "database",
+      "cursor": 1334,
+      "reset": false
+    },
+    "xml": {
+      "log": "xml",
+      "cursor": 1336,
+      "reset": false
+    },
+    "connection": {
+      "log": "connection",
+      "cursor": 111,
+      "reset": false
+    }
+  },
+  "states_after_start": {
+    "backend": "firetuner",
+    "connected": true,
+    "session_ready": true,
+    "states": [
+      {
+        "id": 0,
+        "name": "Main State"
+      },
+      {
+        "id": 2,
+        "name": "Automation Monitor"
+      },
+      {
+        "id": 3,
+        "name": "ToolTips"
+      },
+      {
+        "id": 49,
+        "name": "WaitingForPlayers"
+      },
+      {
+        "id": 50,
+        "name": "LoadScreen"
+      },
+      {
+        "id": 51,
+        "name": "EUI_context"
+      },
+      {
+        "id": 52,
+        "name": "CivilopediaScreen"
+      },
+      {
+        "id": 53,
+        "name": "YieldIconManager"
+      },
+      {
+        "id": 54,
+        "name": "PlotHelpManager"
+      },
+      {
+        "id": 55,
+        "name": "ResourceIconManager"
+      },
+      {
+        "id": 56,
+        "name": "GenericWorldAnchor"
+      },
+      {
+        "id": 57,
+        "name": "UnitFlagManager"
+      },
+      {
+        "id": 58,
+        "name": "CityBannerManager"
+      },
+      {
+        "id": 59,
+        "name": "PathHelpManager"
+      },
+      {
+        "id": 60,
+        "name": "NewTurn"
+      },
+      {
+        "id": 61,
+        "name": "TurnProcessing"
+      },
+      {
+        "id": 62,
+        "name": "MPTurnPanel"
+      },
+      {
+        "id": 63,
+        "name": "MiniMapPanel"
+      },
+      {
+        "id": 64,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 65,
+        "name": "MPList"
+      },
+      {
+        "id": 66,
+        "name": "UnitMemberOverlay"
+      },
+      {
+        "id": 67,
+        "name": "UnitList"
+      },
+      {
+        "id": 68,
+        "name": "CityList"
+      },
+      {
+        "id": 69,
+        "name": "ResourceList"
+      },
+      {
+        "id": 70,
+        "name": "GPList"
+      },
+      {
+        "id": 71,
+        "name": "TechPopup"
+      },
+      {
+        "id": 72,
+        "name": "TechPanel"
+      },
+      {
+        "id": 73,
+        "name": "InfoCorner"
+      },
+      {
+        "id": 74,
+        "name": "DiploList"
+      },
+      {
+        "id": 75,
+        "name": "SimpleDiploTrade"
+      },
+      {
+        "id": 76,
+        "name": "DiploCorner"
+      },
+      {
+        "id": 77,
+        "name": "UnitPanel"
+      },
+      {
+        "id": 78,
+        "name": "EnemyUnitPanel"
+      },
+      {
+        "id": 79,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 80,
+        "name": "NotificationPanel"
+      },
+      {
+        "id": 81,
+        "name": "ActionInfoPanel"
+      },
+      {
+        "id": 82,
+        "name": "TaskList"
+      },
+      {
+        "id": 83,
+        "name": "Advisors"
+      },
+      {
+        "id": 84,
+        "name": "Tutorial"
+      },
+      {
+        "id": 85,
+        "name": "WorldView"
+      },
+      {
+        "id": 86,
+        "name": "CityView"
+      },
+      {
+        "id": 87,
+        "name": "TechTree"
+      },
+      {
+        "id": 88,
+        "name": "ChangeSmtpPassword"
+      },
+      {
+        "id": 89,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 90,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 91,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 92,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 93,
+        "name": "StagingRoom"
+      },
+      {
+        "id": 94,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 95,
+        "name": "GenericPopup"
+      },
+      {
+        "id": 96,
+        "name": "DeclareWarPopup"
+      },
+      {
+        "id": 97,
+        "name": "TextPopup"
+      },
+      {
+        "id": 98,
+        "name": "SocialPolicyPopup"
+      },
+      {
+        "id": 99,
+        "name": "NotificationLogPopup"
+      },
+      {
+        "id": 100,
+        "name": "WhosWinningPopup"
+      },
+      {
+        "id": 101,
+        "name": "NewEraPopup"
+      },
+      {
+        "id": 102,
+        "name": "NaturalWonderPopup"
+      },
+      {
+        "id": 103,
+        "name": "GoodyHutPopup"
+      },
+      {
+        "id": 104,
+        "name": "BarbarianCampPopup"
+      },
+      {
+        "id": 105,
+        "name": "GoldenAgePopup"
+      },
+      {
+        "id": 106,
+        "name": "GreatPersonRewardPopup"
+      },
+      {
+        "id": 107,
+        "name": "CityStateGreetingPopup"
+      },
+      {
+        "id": 108,
+        "name": "CityStateDiploPopup"
+      },
+      {
+        "id": 109,
+        "name": "DiploVotePopup"
+      },
+      {
+        "id": 110,
+        "name": "VoteResultsPopup"
+      },
+      {
+        "id": 111,
+        "name": "TechAwardPopup"
+      },
+      {
+        "id": 112,
+        "name": "WonderPopup"
+      },
+      {
+        "id": 113,
+        "name": "AdvisorInfoPopup"
+      },
+      {
+        "id": 114,
+        "name": "AdvisorCounselPopup"
+      },
+      {
+        "id": 115,
+        "name": "AdvisorModal"
+      },
+      {
+        "id": 116,
+        "name": "EconomicGeneralInfo"
+      },
+      {
+        "id": 117,
+        "name": "HappinessInfo"
+      },
+      {
+        "id": 118,
+        "name": "EconomicOverview"
+      },
+      {
+        "id": 119,
+        "name": "DiploCurrentDeals"
+      },
+      {
+        "id": 120,
+        "name": "DiploRelationships"
+      },
+      {
+        "id": 121,
+        "name": "DiploGlobalRelationships"
+      },
+      {
+        "id": 122,
+        "name": "DiploOverview"
+      },
+      {
+        "id": 123,
+        "name": "MilitaryOverview"
+      },
+      {
+        "id": 124,
+        "name": "Ranking"
+      },
+      {
+        "id": 125,
+        "name": "Demographics"
+      },
+      {
+        "id": 126,
+        "name": "EndGameMenu"
+      },
+      {
+        "id": 127,
+        "name": "Demographics"
+      },
+      {
+        "id": 128,
+        "name": "VictoryProgress"
+      },
+      {
+        "id": 129,
+        "name": "ChooseFreeItem"
+      },
+      {
+        "id": 130,
+        "name": "ChoosePantheonPopup"
+      },
+      {
+        "id": 131,
+        "name": "ChooseReligionPopup"
+      },
+      {
+        "id": 132,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 133,
+        "name": "EspionageOverview"
+      },
+      {
+        "id": 134,
+        "name": "ReligionOverview"
+      },
+      {
+        "id": 135,
+        "name": "ChooseMayaBonus"
+      },
+      {
+        "id": 136,
+        "name": "ChooseFaithGreatPerson"
+      },
+      {
+        "id": 137,
+        "name": "SetUnitName"
+      },
+      {
+        "id": 138,
+        "name": "SetCityName"
+      },
+      {
+        "id": 139,
+        "name": "ProductionPopup"
+      },
+      {
+        "id": 140,
+        "name": "LeagueOverview"
+      },
+      {
+        "id": 141,
+        "name": "ChooseArchaeologyPopup"
+      },
+      {
+        "id": 142,
+        "name": "ChooseIdeologyPopup"
+      },
+      {
+        "id": 143,
+        "name": "ChooseInternationalTradeRoutePopup"
+      },
+      {
+        "id": 144,
+        "name": "CultureOverview"
+      },
+      {
+        "id": 145,
+        "name": "ChooseTradeUnitNewHome"
+      },
+      {
+        "id": 146,
+        "name": "GreatWorkPopup"
+      },
+      {
+        "id": 147,
+        "name": "TradeRouteOverview"
+      },
+      {
+        "id": 148,
+        "name": "LeagueProjectPopup"
+      },
+      {
+        "id": 149,
+        "name": "ChooseGoodyHutReward"
+      },
+      {
+        "id": 150,
+        "name": "ChooseAdmiralNewPort"
+      },
+      {
+        "id": 151,
+        "name": "LeagueSplash"
+      },
+      {
+        "id": 152,
+        "name": "TopPanel"
+      },
+      {
+        "id": 153,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 154,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 155,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 156,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 157,
+        "name": "OptionsMenu"
+      },
+      {
+        "id": 158,
+        "name": "GameMenu"
+      },
+      {
+        "id": 159,
+        "name": "ChangePassword"
+      },
+      {
+        "id": 160,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 161,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 162,
+        "name": "PlayerChange"
+      },
+      {
+        "id": 163,
+        "name": "ContentSwitch"
+      },
+      {
+        "id": 164,
+        "name": "ExitConfirm"
+      },
+      {
+        "id": 165,
+        "name": "DebugMode"
+      },
+      {
+        "id": 166,
+        "name": "GraphicsPanel"
+      },
+      {
+        "id": 167,
+        "name": "TerrainPanel"
+      },
+      {
+        "id": 168,
+        "name": "HexDebugTextPanel"
+      },
+      {
+        "id": 169,
+        "name": "ColorKey"
+      },
+      {
+        "id": 170,
+        "name": "FluidFOW"
+      },
+      {
+        "id": 171,
+        "name": "DebugMenu"
+      },
+      {
+        "id": 172,
+        "name": "NetworkDebug"
+      },
+      {
+        "id": 173,
+        "name": "InGame"
+      },
+      {
+        "id": 174,
+        "name": "DiploTrade"
+      },
+      {
+        "id": 175,
+        "name": "LeaderHeadRoot"
+      }
+    ],
+    "default_state": {
+      "name": "InGame",
+      "available": true,
+      "count": 1,
+      "ambiguous": false,
+      "state_id": 173
+    },
+    "last_error": null
+  },
+  "identity": {
+    "engine": "1.0.3.279 (403694)",
+    "mods": []
+  },
+  "turn": {
+    "active_player": 0,
+    "turn": 0
+  },
+  "states_after_identity": {
+    "backend": "firetuner",
+    "connected": true,
+    "session_ready": true,
+    "states": [
+      {
+        "id": 0,
+        "name": "Main State"
+      },
+      {
+        "id": 2,
+        "name": "Automation Monitor"
+      },
+      {
+        "id": 3,
+        "name": "ToolTips"
+      },
+      {
+        "id": 50,
+        "name": "LoadScreen"
+      },
+      {
+        "id": 51,
+        "name": "EUI_context"
+      },
+      {
+        "id": 52,
+        "name": "CivilopediaScreen"
+      },
+      {
+        "id": 53,
+        "name": "YieldIconManager"
+      },
+      {
+        "id": 54,
+        "name": "PlotHelpManager"
+      },
+      {
+        "id": 55,
+        "name": "ResourceIconManager"
+      },
+      {
+        "id": 56,
+        "name": "GenericWorldAnchor"
+      },
+      {
+        "id": 57,
+        "name": "UnitFlagManager"
+      },
+      {
+        "id": 58,
+        "name": "CityBannerManager"
+      },
+      {
+        "id": 59,
+        "name": "PathHelpManager"
+      },
+      {
+        "id": 60,
+        "name": "NewTurn"
+      },
+      {
+        "id": 61,
+        "name": "TurnProcessing"
+      },
+      {
+        "id": 62,
+        "name": "MPTurnPanel"
+      },
+      {
+        "id": 63,
+        "name": "MiniMapPanel"
+      },
+      {
+        "id": 64,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 65,
+        "name": "MPList"
+      },
+      {
+        "id": 66,
+        "name": "UnitMemberOverlay"
+      },
+      {
+        "id": 67,
+        "name": "UnitList"
+      },
+      {
+        "id": 68,
+        "name": "CityList"
+      },
+      {
+        "id": 69,
+        "name": "ResourceList"
+      },
+      {
+        "id": 70,
+        "name": "GPList"
+      },
+      {
+        "id": 71,
+        "name": "TechPopup"
+      },
+      {
+        "id": 72,
+        "name": "TechPanel"
+      },
+      {
+        "id": 73,
+        "name": "InfoCorner"
+      },
+      {
+        "id": 74,
+        "name": "DiploList"
+      },
+      {
+        "id": 75,
+        "name": "SimpleDiploTrade"
+      },
+      {
+        "id": 76,
+        "name": "DiploCorner"
+      },
+      {
+        "id": 77,
+        "name": "UnitPanel"
+      },
+      {
+        "id": 78,
+        "name": "EnemyUnitPanel"
+      },
+      {
+        "id": 79,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 80,
+        "name": "NotificationPanel"
+      },
+      {
+        "id": 81,
+        "name": "ActionInfoPanel"
+      },
+      {
+        "id": 82,
+        "name": "TaskList"
+      },
+      {
+        "id": 83,
+        "name": "Advisors"
+      },
+      {
+        "id": 84,
+        "name": "Tutorial"
+      },
+      {
+        "id": 85,
+        "name": "WorldView"
+      },
+      {
+        "id": 86,
+        "name": "CityView"
+      },
+      {
+        "id": 87,
+        "name": "TechTree"
+      },
+      {
+        "id": 88,
+        "name": "ChangeSmtpPassword"
+      },
+      {
+        "id": 89,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 90,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 91,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 92,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 93,
+        "name": "StagingRoom"
+      },
+      {
+        "id": 94,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 95,
+        "name": "GenericPopup"
+      },
+      {
+        "id": 96,
+        "name": "DeclareWarPopup"
+      },
+      {
+        "id": 97,
+        "name": "TextPopup"
+      },
+      {
+        "id": 98,
+        "name": "SocialPolicyPopup"
+      },
+      {
+        "id": 99,
+        "name": "NotificationLogPopup"
+      },
+      {
+        "id": 100,
+        "name": "WhosWinningPopup"
+      },
+      {
+        "id": 101,
+        "name": "NewEraPopup"
+      },
+      {
+        "id": 102,
+        "name": "NaturalWonderPopup"
+      },
+      {
+        "id": 103,
+        "name": "GoodyHutPopup"
+      },
+      {
+        "id": 104,
+        "name": "BarbarianCampPopup"
+      },
+      {
+        "id": 105,
+        "name": "GoldenAgePopup"
+      },
+      {
+        "id": 106,
+        "name": "GreatPersonRewardPopup"
+      },
+      {
+        "id": 107,
+        "name": "CityStateGreetingPopup"
+      },
+      {
+        "id": 108,
+        "name": "CityStateDiploPopup"
+      },
+      {
+        "id": 109,
+        "name": "DiploVotePopup"
+      },
+      {
+        "id": 110,
+        "name": "VoteResultsPopup"
+      },
+      {
+        "id": 111,
+        "name": "TechAwardPopup"
+      },
+      {
+        "id": 112,
+        "name": "WonderPopup"
+      },
+      {
+        "id": 113,
+        "name": "AdvisorInfoPopup"
+      },
+      {
+        "id": 114,
+        "name": "AdvisorCounselPopup"
+      },
+      {
+        "id": 115,
+        "name": "AdvisorModal"
+      },
+      {
+        "id": 116,
+        "name": "EconomicGeneralInfo"
+      },
+      {
+        "id": 117,
+        "name": "HappinessInfo"
+      },
+      {
+        "id": 118,
+        "name": "EconomicOverview"
+      },
+      {
+        "id": 119,
+        "name": "DiploCurrentDeals"
+      },
+      {
+        "id": 120,
+        "name": "DiploRelationships"
+      },
+      {
+        "id": 121,
+        "name": "DiploGlobalRelationships"
+      },
+      {
+        "id": 122,
+        "name": "DiploOverview"
+      },
+      {
+        "id": 123,
+        "name": "MilitaryOverview"
+      },
+      {
+        "id": 124,
+        "name": "Ranking"
+      },
+      {
+        "id": 125,
+        "name": "Demographics"
+      },
+      {
+        "id": 126,
+        "name": "EndGameMenu"
+      },
+      {
+        "id": 127,
+        "name": "Demographics"
+      },
+      {
+        "id": 128,
+        "name": "VictoryProgress"
+      },
+      {
+        "id": 129,
+        "name": "ChooseFreeItem"
+      },
+      {
+        "id": 130,
+        "name": "ChoosePantheonPopup"
+      },
+      {
+        "id": 131,
+        "name": "ChooseReligionPopup"
+      },
+      {
+        "id": 132,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 133,
+        "name": "EspionageOverview"
+      },
+      {
+        "id": 134,
+        "name": "ReligionOverview"
+      },
+      {
+        "id": 135,
+        "name": "ChooseMayaBonus"
+      },
+      {
+        "id": 136,
+        "name": "ChooseFaithGreatPerson"
+      },
+      {
+        "id": 137,
+        "name": "SetUnitName"
+      },
+      {
+        "id": 138,
+        "name": "SetCityName"
+      },
+      {
+        "id": 139,
+        "name": "ProductionPopup"
+      },
+      {
+        "id": 140,
+        "name": "LeagueOverview"
+      },
+      {
+        "id": 141,
+        "name": "ChooseArchaeologyPopup"
+      },
+      {
+        "id": 142,
+        "name": "ChooseIdeologyPopup"
+      },
+      {
+        "id": 143,
+        "name": "ChooseInternationalTradeRoutePopup"
+      },
+      {
+        "id": 144,
+        "name": "CultureOverview"
+      },
+      {
+        "id": 145,
+        "name": "ChooseTradeUnitNewHome"
+      },
+      {
+        "id": 146,
+        "name": "GreatWorkPopup"
+      },
+      {
+        "id": 147,
+        "name": "TradeRouteOverview"
+      },
+      {
+        "id": 148,
+        "name": "LeagueProjectPopup"
+      },
+      {
+        "id": 149,
+        "name": "ChooseGoodyHutReward"
+      },
+      {
+        "id": 150,
+        "name": "ChooseAdmiralNewPort"
+      },
+      {
+        "id": 151,
+        "name": "LeagueSplash"
+      },
+      {
+        "id": 152,
+        "name": "TopPanel"
+      },
+      {
+        "id": 153,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 154,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 155,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 156,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 157,
+        "name": "OptionsMenu"
+      },
+      {
+        "id": 158,
+        "name": "GameMenu"
+      },
+      {
+        "id": 159,
+        "name": "ChangePassword"
+      },
+      {
+        "id": 160,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 161,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 162,
+        "name": "PlayerChange"
+      },
+      {
+        "id": 163,
+        "name": "ContentSwitch"
+      },
+      {
+        "id": 164,
+        "name": "ExitConfirm"
+      },
+      {
+        "id": 165,
+        "name": "DebugMode"
+      },
+      {
+        "id": 166,
+        "name": "GraphicsPanel"
+      },
+      {
+        "id": 167,
+        "name": "TerrainPanel"
+      },
+      {
+        "id": 168,
+        "name": "HexDebugTextPanel"
+      },
+      {
+        "id": 169,
+        "name": "ColorKey"
+      },
+      {
+        "id": 170,
+        "name": "FluidFOW"
+      },
+      {
+        "id": 171,
+        "name": "DebugMenu"
+      },
+      {
+        "id": 172,
+        "name": "NetworkDebug"
+      },
+      {
+        "id": 173,
+        "name": "InGame"
+      },
+      {
+        "id": 174,
+        "name": "DiploTrade"
+      },
+      {
+        "id": 175,
+        "name": "LeaderHeadRoot"
+      }
+    ],
+    "default_state": {
+      "name": "InGame",
+      "available": true,
+      "count": 1,
+      "ambiguous": false,
+      "state_id": 173
+    },
+    "last_error": null
+  },
+  "restart": {
+    "success": true,
+    "game": "civilization-v",
+    "action": "restart",
+    "status": "launch_requested"
+  },
+  "restart_observation": {
+    "health": {
+      "relay": "ok",
+      "backend": "firetuner",
+      "bridge": {
+        "reachable": false,
+        "dll_connected": null
+      },
+      "log_directory": {
+        "exists": true
+      },
+      "logs": {
+        "lua": true,
+        "database": true,
+        "xml": true,
+        "connection": true,
+        "connection-pipe": false
+      },
+      "firetuner": {
+        "connected": true,
+        "session_ready": true,
+        "ready": false,
+        "default_state_name": "InGame",
+        "default_state_available": false,
+        "default_state_count": 0,
+        "default_state_ambiguous": false,
+        "default_state_id": null,
+        "state_id": null,
+        "state_name": null,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 3,
+            "name": "ToolTips"
+          },
+          {
+            "id": 4,
+            "name": "LegalScreen"
+          },
+          {
+            "id": 5,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 6,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 7,
+            "name": "LoadTutorial"
+          },
+          {
+            "id": 8,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 9,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 10,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 11,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 12,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 13,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 14,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 15,
+            "name": "ScenariosMenu"
+          },
+          {
+            "id": 16,
+            "name": "SinglePlayer"
+          },
+          {
+            "id": 17,
+            "name": "MultiplayerSelect"
+          },
+          {
+            "id": 18,
+            "name": "InstalledPanel"
+          },
+          {
+            "id": 19,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 20,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 21,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 22,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 23,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 24,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 25,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 26,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 27,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 28,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 29,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 30,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 31,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 32,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 33,
+            "name": "CustomMod"
+          },
+          {
+            "id": 34,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 35,
+            "name": "ModsSinglePlayer"
+          },
+          {
+            "id": 36,
+            "name": "ModsMultiplayer"
+          },
+          {
+            "id": 37,
+            "name": "ModsMenu"
+          },
+          {
+            "id": 38,
+            "name": "ModsBrowser"
+          },
+          {
+            "id": 39,
+            "name": "EULA"
+          },
+          {
+            "id": 40,
+            "name": "OtherMenu"
+          },
+          {
+            "id": 41,
+            "name": "JoiningRoom"
+          },
+          {
+            "id": 42,
+            "name": "PremiumContentMenu"
+          },
+          {
+            "id": 43,
+            "name": "DedicatedServer"
+          },
+          {
+            "id": 44,
+            "name": "MainMenu"
+          },
+          {
+            "id": 45,
+            "name": "FrontEndPopup"
+          },
+          {
+            "id": 46,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 47,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 48,
+            "name": "FrontEnd"
+          }
+        ],
+        "app": "Civ5 | Sid Meier's Civilization V | C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\Debug | Eric Jordan | Jon Shafer | Brian Wade",
+        "closing": false,
+        "last_error": null,
+        "last_event": null,
+        "unsolicited_frames": 713
+      }
+    },
+    "status": {
+      "game": "civilization-v",
+      "configured": true,
+      "running": true,
+      "starting": false,
+      "operation": "idle",
+      "last_error": null,
+      "firetuner": {
+        "connected": true,
+        "ready": true,
+        "ingame_available": false
+      }
+    },
+    "frontend_wait": "timeout after 60 seconds"
+  },
+  "actual_mod_browser": {
+    "selected": {
+      "mods": []
+    },
+    "installed": {
+      "mods": [
+        {
+          "enabled": false,
+          "version": 151,
+          "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+          "state": "Installed",
+          "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+          "name": "(1) Community Patch"
+        },
+        {
+          "enabled": false,
+          "version": 17,
+          "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+          "state": "Installed",
+          "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+          "name": "(2) Vox Populi"
+        },
+        {
+          "enabled": false,
+          "version": 1,
+          "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+          "state": "Installed",
+          "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+          "name": "(3a) VP - EUI Compatibility Files"
+        },
+        {
+          "enabled": false,
+          "version": 1,
+          "id": "3645dbca-bdfb-4d86-bdc5-46cb5a426cc2",
+          "state": "Installed",
+          "teaser": "(5.4.8) RTS Style Control Groups and Group Movement",
+          "name": "(4a) Squads for VP"
+        },
+        {
+          "enabled": false,
+          "version": 1,
+          "id": "eb8f6ed3-109d-4f2f-a81d-516c8d2f91c1",
+          "state": "Installed",
+          "teaser": "(5.4.8) Modpack Maker for VP",
+          "name": "(5) Modpack Maker for VP"
+        },
+        {
+          "enabled": false,
+          "version": 1,
+          "id": "6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1",
+          "state": "Installed",
+          "teaser": "",
+          "name": "ICV Remastered for VP-EUI"
+        },
+        {
+          "enabled": false,
+          "version": 21,
+          "id": "6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1",
+          "state": "Installed",
+          "teaser": "More compact and concise City View (for Vox Populi with EUI), Version 21.0.",
+          "name": "(UI) - Improved City View (Vox Populi EUI)"
+        },
+        {
+          "enabled": false,
+          "version": 46,
+          "id": "170c8ed1-b516-4fe2-b571-befeac39d220",
+          "state": "Installed",
+          "teaser": "[COLOR_GREEN]Change terrain, units, cities, ...[ENDCOLOR]",
+          "name": "InGame Editor+"
+        },
+        {
+          "enabled": false,
+          "version": 1,
+          "id": "b2eb6d1e-1fcb-4a0d-iipc-51691aa312da",
+          "state": "Installed",
+          "teaser": "",
+          "name": "IPC Enabler"
+        }
+      ]
+    }
+  },
+  "mod_selection_actions": [
+    {
+      "name": "(1) Community Patch",
+      "result": {
+        "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+        "version": 151,
+        "requested": true
+      }
+    },
+    {
+      "name": "(2) Vox Populi",
+      "result": {
+        "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+        "version": 17,
+        "requested": true
+      }
+    },
+    {
+      "name": "(3a) VP - EUI Compatibility Files",
+      "result": {
+        "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+        "version": 1,
+        "requested": true
+      }
+    }
+  ],
+  "verified_selection_before_start": {
+    "mods": [
+      {
+        "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+        "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+        "version": 151,
+        "name": "(1) Community Patch"
+      },
+      {
+        "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+        "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+        "version": 17,
+        "name": "(2) Vox Populi"
+      },
+      {
+        "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+        "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+        "version": 1,
+        "name": "(3a) VP - EUI Compatibility Files"
+      }
+    ]
+  },
+  "states_after_vp_attempt": {
+    "backend": "firetuner",
+    "connected": true,
+    "session_ready": true,
+    "states": [
+      {
+        "id": 0,
+        "name": "Main State"
+      },
+      {
+        "id": 2,
+        "name": "Automation Monitor"
+      },
+      {
+        "id": 3,
+        "name": "ToolTips"
+      },
+      {
+        "id": 4,
+        "name": "LegalScreen"
+      },
+      {
+        "id": 5,
+        "name": "OptionsMenu"
+      },
+      {
+        "id": 6,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 7,
+        "name": "LoadTutorial"
+      },
+      {
+        "id": 8,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 9,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 10,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 11,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 12,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 13,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 14,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 15,
+        "name": "ScenariosMenu"
+      },
+      {
+        "id": 16,
+        "name": "SinglePlayer"
+      },
+      {
+        "id": 17,
+        "name": "MultiplayerSelect"
+      },
+      {
+        "id": 18,
+        "name": "InstalledPanel"
+      },
+      {
+        "id": 19,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 20,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 21,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 22,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 23,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 24,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 25,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 26,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 27,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 28,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 29,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 30,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 31,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 32,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 33,
+        "name": "CustomMod"
+      },
+      {
+        "id": 34,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 35,
+        "name": "ModsSinglePlayer"
+      },
+      {
+        "id": 36,
+        "name": "ModsMultiplayer"
+      },
+      {
+        "id": 37,
+        "name": "ModsMenu"
+      },
+      {
+        "id": 38,
+        "name": "ModsBrowser"
+      },
+      {
+        "id": 39,
+        "name": "EULA"
+      },
+      {
+        "id": 40,
+        "name": "OtherMenu"
+      },
+      {
+        "id": 41,
+        "name": "JoiningRoom"
+      },
+      {
+        "id": 42,
+        "name": "PremiumContentMenu"
+      },
+      {
+        "id": 43,
+        "name": "DedicatedServer"
+      },
+      {
+        "id": 44,
+        "name": "MainMenu"
+      },
+      {
+        "id": 45,
+        "name": "FrontEndPopup"
+      },
+      {
+        "id": 46,
+        "name": "ExitConfirm"
+      },
+      {
+        "id": 47,
+        "name": "ContentSwitch"
+      },
+      {
+        "id": 48,
+        "name": "FrontEnd"
+      }
+    ],
+    "default_state": {
+      "name": "InGame",
+      "available": false,
+      "count": 0,
+      "ambiguous": false,
+      "state_id": null
+    },
+    "last_error": null
+  },
+  "activation_diagnostic": {
+    "health": {
+      "relay": "ok",
+      "backend": "firetuner",
+      "bridge": {
+        "reachable": false,
+        "dll_connected": null
+      },
+      "log_directory": {
+        "exists": true
+      },
+      "logs": {
+        "lua": true,
+        "database": true,
+        "xml": true,
+        "connection": true,
+        "connection-pipe": false
+      },
+      "firetuner": {
+        "connected": true,
+        "session_ready": true,
+        "ready": false,
+        "default_state_name": "InGame",
+        "default_state_available": false,
+        "default_state_count": 0,
+        "default_state_ambiguous": false,
+        "default_state_id": null,
+        "state_id": null,
+        "state_name": null,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 50,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 51,
+            "name": "LegalScreen"
+          },
+          {
+            "id": 52,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 53,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 54,
+            "name": "LoadTutorial"
+          },
+          {
+            "id": 55,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 56,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 57,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 58,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 59,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 60,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 61,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 62,
+            "name": "ScenariosMenu"
+          },
+          {
+            "id": 63,
+            "name": "SinglePlayer"
+          },
+          {
+            "id": 64,
+            "name": "MultiplayerSelect"
+          },
+          {
+            "id": 65,
+            "name": "InstalledPanel"
+          },
+          {
+            "id": 66,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 67,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 68,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 69,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 70,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 71,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 72,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 73,
+            "name": "SelectCivilization"
+          },
+          {
+            "id": 74,
+            "name": "SelectGameSpeed"
+          },
+          {
+            "id": 75,
+            "name": "SelectDifficulty"
+          },
+          {
+            "id": 76,
+            "name": "SelectMapType"
+          },
+          {
+            "id": 77,
+            "name": "SelectMapSize"
+          },
+          {
+            "id": 78,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 79,
+            "name": "GameSetupScreen"
+          },
+          {
+            "id": 80,
+            "name": "CustomMod"
+          },
+          {
+            "id": 81,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 82,
+            "name": "ModsSinglePlayer"
+          },
+          {
+            "id": 83,
+            "name": "ModsMultiplayer"
+          },
+          {
+            "id": 84,
+            "name": "ModsMenu"
+          },
+          {
+            "id": 85,
+            "name": "ModsBrowser"
+          },
+          {
+            "id": 86,
+            "name": "EULA"
+          },
+          {
+            "id": 87,
+            "name": "OtherMenu"
+          },
+          {
+            "id": 88,
+            "name": "JoiningRoom"
+          },
+          {
+            "id": 89,
+            "name": "PremiumContentMenu"
+          },
+          {
+            "id": 90,
+            "name": "DedicatedServer"
+          },
+          {
+            "id": 91,
+            "name": "MainMenu"
+          },
+          {
+            "id": 92,
+            "name": "FrontEndPopup"
+          },
+          {
+            "id": 93,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 94,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 95,
+            "name": "FrontEnd"
+          }
+        ],
+        "app": "Civ5 | Sid Meier's Civilization V | C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\Debug | Eric Jordan | Jon Shafer | Brian Wade",
+        "closing": false,
+        "last_error": null,
+        "last_event": "LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...",
+        "unsolicited_frames": 832
+      }
+    },
+    "game": {
+      "game": "civilization-v",
+      "configured": true,
+      "running": true,
+      "starting": false,
+      "operation": "idle",
+      "last_error": null,
+      "firetuner": {
+        "connected": true,
+        "ready": true,
+        "ingame_available": false
+      }
+    },
+    "logs": {
+      "lua": {
+        "log": "lua",
+        "cursor": 10529,
+        "reset": false,
+        "text": "[617826.421] EULA: @@HJ@@true\r\n[617826.453] EULA: @@HJ@@{\"requested\":true}\r\n[617826.453] InstalledPanel: Refreshing Mods\r\n[617826.468] InstalledPanel: GetModBrowserListings()\r\n[617826.484] InstalledPanel: Refreshing Mods\r\n[617826.484] InstalledPanel: GetModBrowserListings()\r\n[617826.531] ModsBrowser: @@HJ@@true\r\n[617826.578] ModsBrowser: @@HJ@@true\r\n[617826.609] ModsBrowser: @@HJ@@{\"mods\":[]}\r\n[617826.671] InstalledPanel: @@HJ@@true\r\n[617826.718] InstalledPanel: @@HJ@@{\"mods\":[{\"enabled\":false,\"version\":151,\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V\",\"name\":\"(1) Community Patch\"},{\"enabled\":false,\"version\":17,\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World\",\"name\":\"(2) Vox Populi\"},{\"enabled\":false,\"version\":1,\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Vox Populi Compatibility and LUA (EUI Version)\",\"name\":\"(3a) VP - EUI Compatibility Files\"},{\"enabled\":false,\"version\":1,\"id\":\"3645dbca-bdfb-4d86-bdc5-46cb5a426cc2\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) RTS Style Control Groups and Group Movement\",\"name\":\"(4a) Squads for VP\"},{\"enabled\":false,\"version\":1,\"id\":\"eb8f6ed3-109d-4f2f-a81d-516c8d2f91c1\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Modpack Maker for VP\",\"name\":\"(5) Modpack Maker for VP\"},{\"enabled\":false,\"version\":1,\"id\":\"6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1\",\"state\":\"Installed\",\"teaser\":\"\",\"name\":\"ICV Remastered for VP-EUI\"},{\"enabled\":false,\"version\":21,\"id\":\"6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1\",\"state\":\"Installed\",\"teaser\":\"More compact and concise City View (for Vox Populi with EUI), Version 21.0.\",\"name\":\"(UI) - Improved City View (Vox Populi EUI)\"},{\"enabled\":false,\"version\":46,\"id\":\"170c8ed1-b516-4fe2-b571-befeac39d220\",\"state\":\"Installed\",\"teaser\":\"[COLOR_GREEN]Change terrain, units, cities, ...[ENDCOLOR]\",\"name\":\"InGame Editor+\"},{\"enabled\":false,\"version\":1,\"id\":\"b2eb6d1e-1fcb-4a0d-iipc-51691aa312da\",\"state\":\"Installed\",\"teaser\":\"\",\"name\":\"IPC Enabler\"}]}\r\n[617867.609] InstalledPanel: @@HJ@@true\r\n[617867.640] InstalledPanel: @@HJ@@{\"mods\":[{\"enabled\":false,\"version\":151,\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V\",\"name\":\"(1) Community Patch\"},{\"enabled\":false,\"version\":17,\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World\",\"name\":\"(2) Vox Populi\"},{\"enabled\":false,\"version\":1,\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Vox Populi Compatibility and LUA (EUI Version)\",\"name\":\"(3a) VP - EUI Compatibility Files\"},{\"enabled\":false,\"version\":1,\"id\":\"3645dbca-bdfb-4d86-bdc5-46cb5a426cc2\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) RTS Style Control Groups and Group Movement\",\"name\":\"(4a) Squads for VP\"},{\"enabled\":false,\"version\":1,\"id\":\"eb8f6ed3-109d-4f2f-a81d-516c8d2f91c1\",\"state\":\"Installed\",\"teaser\":\"(5.4.8) Modpack Maker for VP\",\"name\":\"(5) Modpack Maker for VP\"},{\"enabled\":false,\"version\":1,\"id\":\"6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1\",\"state\":\"Installed\",\"teaser\":\"\",\"name\":\"ICV Remastered for VP-EUI\"},{\"enabled\":false,\"version\":21,\"id\":\"6df65e6b-6aa4-4da2-a7fd-084d0e9c84c1\",\"state\":\"Installed\",\"teaser\":\"More compact and concise City View (for Vox Populi with EUI), Version 21.0.\",\"name\":\"(UI) - Improved City View (Vox Populi EUI)\"},{\"enabled\":false,\"version\":46,\"id\":\"170c8ed1-b516-4fe2-b571-befeac39d220\",\"state\":\"Installed\",\"teaser\":\"[COLOR_GREEN]Change terrain, units, cities, ...[ENDCOLOR]\",\"name\":\"InGame Editor+\"},{\"enabled\":false,\"version\":1,\"id\":\"b2eb6d1e-1fcb-4a0d-iipc-51691aa312da\",\"state\":\"Installed\",\"teaser\":\"\",\"name\":\"IPC Enabler\"}]}\r\n[617867.687] InstalledPanel: @@HJ@@true\r\n[617867.718] InstalledPanel: Refreshing Mods\r\n[617867.734] InstalledPanel: GetModBrowserListings()\r\n[617867.734] InstalledPanel: @@HJ@@{\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"version\":151,\"requested\":true}\r\n[617867.781] InstalledPanel: @@HJ@@true\r\n[617867.843] InstalledPanel: Refreshing Mods\r\n[617867.843] InstalledPanel: GetModBrowserListings()\r\n[617867.843] InstalledPanel: @@HJ@@{\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"version\":17,\"requested\":true}\r\n[617867.890] InstalledPanel: @@HJ@@true\r\n[617867.937] InstalledPanel: Refreshing Mods\r\n[617867.937] InstalledPanel: GetModBrowserListings()\r\n[617867.953] InstalledPanel: @@HJ@@{\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"version\":1,\"requested\":true}\r\n[617868.000] ModsBrowser: @@HJ@@true\r\n[617868.046] ModsBrowser: @@HJ@@{\"mods\":[{\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"teaser\":\"(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V\",\"version\":151,\"name\":\"(1) Community Patch\"},{\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"teaser\":\"(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World\",\"version\":17,\"name\":\"(2) Vox Populi\"},{\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"teaser\":\"(5.4.8) Vox Populi Compatibility and LUA (EUI Version)\",\"version\":1,\"name\":\"(3a) VP - EUI Compatibility Files\"}]}\r\n[617868.093] EULA: @@HJ@@true\r\n[617868.140] EULA: @@HJ@@true\r\n[617868.203] EULA: @@HJ@@{\"requested\":true}\r\n[617868.250] ModsBrowser: @@HJ@@true\r\n[617868.296] ModsBrowser: @@HJ@@true\r\n[617868.359] ModsBrowser: @@HJ@@{\"mods\":[{\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"teaser\":\"(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V\",\"version\":151,\"name\":\"(1) Community Patch\"},{\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"teaser\":\"(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World\",\"version\":17,\"name\":\"(2) Vox Populi\"},{\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"teaser\":\"(5.4.8) Vox Populi Compatibility and LUA (EUI Version)\",\"version\":1,\"name\":\"(3a) VP - EUI Compatibility Files\"}]}\r\n[617868.406] ModsBrowser: @@HJ@@true\r\n[617875.578] VP_LUAAPI: Embedded script ran without errors!\r\n[617875.593] VP_LUAAPI: Ignoring exe thread!\r\n[617875.593] VPUI - Populating VP core library\r\n[617875.625] VPUI - Populating VP core library\r\n[617875.640] VPUI - Populating VP core library\r\n[617875.656] VPUI - Populating VP core library\r\n[617875.671] VPUI - Populating VP core library\r\n[617875.687] VPUI - Populating VP core library\r\n[617875.703] VPUI - Populating VP core library\r\n[617875.718] VPUI - Populating VP core library\r\n[617875.734] VPUI - Populating VP core library\r\n[617875.750] VPUI - Populating VP core library\r\n[617875.765] VPUI - Populating VP core library\r\n[617875.781] VPUI - Populating VP core library\r\n[617875.796] VPUI - Populating VP core library\r\n[617875.796] GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617875.953] VPUI - Populating VP core library\r\n[617875.968] VPUI - Populating VP core library\r\n[617875.984] VPUI - Populating VP core library\r\n[617876.000] VPUI - Populating VP core library\r\n[617876.015] VPUI - Populating VP core library\r\n[617876.031] VPUI - Populating VP core library\r\n[617876.046] VPUI - Populating VP core library\r\n[617876.062] VPUI - Populating VP core library\r\n[617876.078] VPUI - Populating VP core library\r\n[617876.093] VPUI - Populating VP core library\r\n[617876.109] VPUI - Populating VP core library\r\n[617887.140] ModsBrowser: @@HJ@@{\"requested\":true}\r\n[617887.406] VP_LUAAPI: Ignoring ToolTips context!\r\n[617887.406] VP_LUAAPI: ################################################################################\r\n[617887.406] VP_LUAAPI: (Re-)Loading api context!\r\n[617887.421] ToolTips: <-Switching context! ContextPtr:\tLuaContext: 0CCA6FE8\r\n[617887.421] File Error: VPUI_loader.lua\r\n[617887.421] Runtime Error: Error loading VPUI_loader.lua.\r\n[617887.421] VP_LUAAPI: New api context created! ContextPtr:\tLuaContext: 22301650\r\n[617887.421] VP_LUAAPI: ################################################################################\r\n[617887.484] LoadMenu: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.484] LoadMenu: VPUI - Populating VP core library\r\n[617887.484] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617887.531] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.531] SelectCivilization: VPUI - Populating VP core library\r\n[617887.546] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617887.671] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.671] GameSetupScreen: VPUI - Populating VP core library\r\n[617887.671] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617887.703] InstalledPanel: Refreshing Mods\r\n[617887.703] InstalledPanel: GetModBrowserListings()\r\n[617887.703] InstalledPanel: Refreshing Mods\r\n[617887.718] InstalledPanel: GetModBrowserListings()\r\n[617887.734] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.734] SelectCivilization: VPUI - Populating VP core library\r\n[617887.734] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617887.843] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.859] GameSetupScreen: VPUI - Populating VP core library\r\n[617887.859] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617887.890] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[617887.890] SelectCivilization: VPUI - Populating VP core library\r\n[617887.890] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617888.015] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[617888.015] GameSetupScreen: VPUI - Populating VP core library\r\n[617888.015] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[617888.062] LoadMenu: This is the modded InfoTooltipInclude from Community Patch\r\n[617888.062] LoadMenu: VPUI - Populating VP core library\r\n[617888.062] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...\r\n"
+      },
+      "database": {
+        "log": "database",
+        "cursor": 1921,
+        "reset": false,
+        "text": "[617868.484] columns StrategicViewType, TileType are not unique\r\n[617868.484] While executing - 'INSERT INTO ArtDefine_StrategicView(StrategicViewType, TileType, Asset) VALUES(?,?,?)'\r\n[617875.562] \r\n-- SQLite Memory Statistics --\r\nMemory Usage:\r\n\t\t[Cur]\t\t[Max]\r\nMalloc:\t\t12209520\t\t75860664\r\nPageCache:\t10\t\t26\r\nLookAside:\t0\t\t0\r\nScratch:\t0\t\t1\r\n\r\nStatic Buffer Overflows:\r\n\t\t[TooLarge]\t[NoSpace]\r\nPageCache:\t11346048\t\t63015960\r\nScratch:\t0\t\t7072\r\n\r\nLargest Allocations:\r\nMalloc:\t\t522240\r\nPageCache:\t1172\r\nScratch:\t7072\r\n\r\nPrepared Statements:\r\nCurrent:\t\t10\r\n------------------------------\r\n"
+      },
+      "xml": {
+        "log": "xml",
+        "cursor": 3769,
+        "reset": false,
+        "text": "[617874.218] **** Remapping IDs in Game Database *****\r\n[617874.218] Table AICityStrategies: Remapping 20 incorrect IDs, starting with 37 -> 36. \r\n[617874.218] Table AIEconomicStrategies: Remapping 21 incorrect IDs, starting with 17 -> 16. \r\n[617874.218] Table CitySpecializations: Remapping 3 incorrect IDs, starting with 9 -> 8. \r\n[617874.218] Table Concepts: Remapping 477 incorrect IDs, starting with 6 -> 5. \r\n[617874.234] Table BuildingClasses: Remapping 142 incorrect IDs, starting with 82 -> 81. \r\n[617874.234] Table Buildings: Remapping 284 incorrect IDs, starting with 1 -> 0. \r\n[617874.234] Table MinorCivilizations: Remapping 120 incorrect IDs, starting with 1 -> 0. \r\n[617874.234] Table Colors: Remapping 54 incorrect IDs, starting with 192 -> 190. \r\n[617874.234] Table PlayerColors: Remapping 58 incorrect IDs, starting with 93 -> 92. \r\n[617874.234] Table Beliefs: Remapping 83 incorrect IDs, starting with 3 -> 2. \r\n[617874.234] Table Natural_Wonder_Placement: Remapping 7 incorrect IDs, starting with 14 -> 10. \r\n[617874.234] Table CivilianAttackPriorities: Negative IDs found, no remapping\r\n[617874.234] Table Units: Remapping 114 incorrect IDs, starting with 102 -> 101. \r\n[617874.234] Table UnitClasses: Remapping 64 incorrect IDs, starting with 74 -> 60. \r\n[617874.234] Table UnitPromotions: Remapping 418 incorrect IDs, starting with 55 -> 1. \r\n[617874.250] Table GreatWorkSlots: Remapping 3 incorrect IDs, starting with 1 -> 0. \r\n[617874.250] Table GreatWorkArtifactClasses: Remapping 7 incorrect IDs, starting with 1 -> 0. \r\n[617874.250] Table GreatWorks: Remapping 549 incorrect IDs, starting with 1 -> 0. \r\n[617874.250] Table Leaders: Remapping 44 incorrect IDs, starting with 1 -> 0. \r\n[617874.250] Remapping took 0.026145 seconds\r\n[617874.250] *** SKIPPING Game Database Validation. ****\r\n[617874.250] You can enable it by setting 'ValidateGameDatabase = 1' in config.ini\r\n[617875.453] **** Validating Prefetch Process *****\r\n[617875.453] **** Validation Success *****\r\n[617875.453] SetGlobalActionInfo\r\n[617875.562] \r\n-- SQLite Memory Statistics --\r\nMemory Usage:\r\n\t\t[Cur]\t\t[Max]\r\nMalloc:\t\t12209520\t\t75860664\r\nPageCache:\t10\t\t26\r\nLookAside:\t0\t\t0\r\nScratch:\t0\t\t1\r\n\r\nStatic Buffer Overflows:\r\n\t\t[TooLarge]\t[NoSpace]\r\nPageCache:\t11346048\t\t63015960\r\nScratch:\t0\t\t7072\r\n\r\nLargest Allocations:\r\nMalloc:\t\t522240\r\nPageCache:\t1172\r\nScratch:\t7072\r\n\r\nPrepared Statements:\r\nCurrent:\t\t10\r\n------------------------------\r\n"
+      }
+    }
+  },
+  "identity_vp": {
+    "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+    "engine": "1.0.3.279 (403694)",
+    "mods": [
+      {
+        "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+        "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+        "version": 151,
+        "name": "(1) Community Patch"
+      },
+      {
+        "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+        "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+        "version": 17,
+        "name": "(2) Vox Populi"
+      },
+      {
+        "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+        "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+        "version": 1,
+        "name": "(3a) VP - EUI Compatibility Files"
+      }
+    ]
+  },
+  "states_after_resume": {
+    "backend": "firetuner",
+    "connected": true,
+    "session_ready": true,
+    "states": [
+      {
+        "id": 0,
+        "name": "Main State"
+      },
+      {
+        "id": 2,
+        "name": "Automation Monitor"
+      },
+      {
+        "id": 49,
+        "name": "ToolTips"
+      },
+      {
+        "id": 97,
+        "name": "VPUI_loader"
+      },
+      {
+        "id": 98,
+        "name": "WaitingForPlayers"
+      },
+      {
+        "id": 99,
+        "name": "LoadScreen"
+      },
+      {
+        "id": 100,
+        "name": "EUI_context"
+      },
+      {
+        "id": 101,
+        "name": "VPUI_common"
+      },
+      {
+        "id": 102,
+        "name": "CivilopediaScreen"
+      },
+      {
+        "id": 103,
+        "name": "YieldIconManager"
+      },
+      {
+        "id": 104,
+        "name": "PlotHelpManager"
+      },
+      {
+        "id": 105,
+        "name": "ResourceIconManager"
+      },
+      {
+        "id": 106,
+        "name": "GenericWorldAnchor"
+      },
+      {
+        "id": 107,
+        "name": "UnitFlagManager"
+      },
+      {
+        "id": 108,
+        "name": "CityBannerManager"
+      },
+      {
+        "id": 109,
+        "name": "PathHelpManager"
+      },
+      {
+        "id": 110,
+        "name": "NewTurn"
+      },
+      {
+        "id": 111,
+        "name": "TurnProcessing"
+      },
+      {
+        "id": 112,
+        "name": "PlotHelpText"
+      },
+      {
+        "id": 113,
+        "name": "MPTurnPanel"
+      },
+      {
+        "id": 114,
+        "name": "MiniMapPanel"
+      },
+      {
+        "id": 115,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 116,
+        "name": "NotificationPanel"
+      },
+      {
+        "id": 117,
+        "name": "ActionInfoPanel"
+      },
+      {
+        "id": 118,
+        "name": "EnemyUnitPanel"
+      },
+      {
+        "id": 119,
+        "name": "UnitPanel"
+      },
+      {
+        "id": 120,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 121,
+        "name": "MPList"
+      },
+      {
+        "id": 122,
+        "name": "UnitMemberOverlay"
+      },
+      {
+        "id": 123,
+        "name": "UnitList"
+      },
+      {
+        "id": 124,
+        "name": "CityList"
+      },
+      {
+        "id": 125,
+        "name": "ResourceList"
+      },
+      {
+        "id": 126,
+        "name": "GPList"
+      },
+      {
+        "id": 127,
+        "name": "TechPopup"
+      },
+      {
+        "id": 128,
+        "name": "TechPanel"
+      },
+      {
+        "id": 129,
+        "name": "InfoCorner"
+      },
+      {
+        "id": 130,
+        "name": "DiploList"
+      },
+      {
+        "id": 131,
+        "name": "SimpleDiploTrade"
+      },
+      {
+        "id": 132,
+        "name": "DiploCorner"
+      },
+      {
+        "id": 133,
+        "name": "TaskList"
+      },
+      {
+        "id": 134,
+        "name": "Advisors"
+      },
+      {
+        "id": 135,
+        "name": "Tutorial"
+      },
+      {
+        "id": 136,
+        "name": "WorldView"
+      },
+      {
+        "id": 137,
+        "name": "CityView"
+      },
+      {
+        "id": 138,
+        "name": "TechTree"
+      },
+      {
+        "id": 139,
+        "name": "ChangeSmtpPassword"
+      },
+      {
+        "id": 140,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 141,
+        "name": "ConfirmKick"
+      },
+      {
+        "id": 142,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 143,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 144,
+        "name": "StagingRoom"
+      },
+      {
+        "id": 145,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 146,
+        "name": "GenericPopup"
+      },
+      {
+        "id": 147,
+        "name": "DeclareWarPopup"
+      },
+      {
+        "id": 148,
+        "name": "TextPopup"
+      },
+      {
+        "id": 149,
+        "name": "SocialPolicyPopup"
+      },
+      {
+        "id": 150,
+        "name": "NotificationLogPopup"
+      },
+      {
+        "id": 151,
+        "name": "WhosWinningPopup"
+      },
+      {
+        "id": 152,
+        "name": "NewEraPopup"
+      },
+      {
+        "id": 153,
+        "name": "NaturalWonderPopup"
+      },
+      {
+        "id": 154,
+        "name": "GoodyHutPopup"
+      },
+      {
+        "id": 155,
+        "name": "BarbarianCampPopup"
+      },
+      {
+        "id": 156,
+        "name": "GoldenAgePopup"
+      },
+      {
+        "id": 157,
+        "name": "GreatPersonRewardPopup"
+      },
+      {
+        "id": 158,
+        "name": "CityStateGreetingPopup"
+      },
+      {
+        "id": 159,
+        "name": "CityStateDiploPopup"
+      },
+      {
+        "id": 160,
+        "name": "DiploVotePopup"
+      },
+      {
+        "id": 161,
+        "name": "VoteResultsPopup"
+      },
+      {
+        "id": 162,
+        "name": "TechAwardPopup"
+      },
+      {
+        "id": 163,
+        "name": "WonderPopup"
+      },
+      {
+        "id": 164,
+        "name": "AdvisorInfoPopup"
+      },
+      {
+        "id": 165,
+        "name": "AdvisorCounselPopup"
+      },
+      {
+        "id": 166,
+        "name": "AdvisorModal"
+      },
+      {
+        "id": 167,
+        "name": "EconomicGeneralInfo"
+      },
+      {
+        "id": 168,
+        "name": "HappinessInfo"
+      },
+      {
+        "id": 169,
+        "name": "EconomicOverview"
+      },
+      {
+        "id": 170,
+        "name": "DiploCurrentDeals"
+      },
+      {
+        "id": 171,
+        "name": "DiploRelationships"
+      },
+      {
+        "id": 172,
+        "name": "DiploGlobalRelationships"
+      },
+      {
+        "id": 173,
+        "name": "DiploOverview"
+      },
+      {
+        "id": 174,
+        "name": "MilitaryOverview"
+      },
+      {
+        "id": 175,
+        "name": "Ranking"
+      },
+      {
+        "id": 176,
+        "name": "Demographics"
+      },
+      {
+        "id": 177,
+        "name": "EndGameMenu"
+      },
+      {
+        "id": 178,
+        "name": "Demographics"
+      },
+      {
+        "id": 179,
+        "name": "VictoryProgress"
+      },
+      {
+        "id": 180,
+        "name": "ChooseFreeItem"
+      },
+      {
+        "id": 181,
+        "name": "ChoosePantheonPopup"
+      },
+      {
+        "id": 182,
+        "name": "ChooseReligionPopup"
+      },
+      {
+        "id": 183,
+        "name": "EmptyPopup"
+      },
+      {
+        "id": 184,
+        "name": "EspionageOverview"
+      },
+      {
+        "id": 185,
+        "name": "ReligionOverview"
+      },
+      {
+        "id": 186,
+        "name": "ChooseMayaBonus"
+      },
+      {
+        "id": 187,
+        "name": "ChooseFaithGreatPerson"
+      },
+      {
+        "id": 188,
+        "name": "SetUnitName"
+      },
+      {
+        "id": 189,
+        "name": "SetCityName"
+      },
+      {
+        "id": 190,
+        "name": "ProductionPopup"
+      },
+      {
+        "id": 191,
+        "name": "LeagueOverview"
+      },
+      {
+        "id": 192,
+        "name": "ChooseArchaeologyPopup"
+      },
+      {
+        "id": 193,
+        "name": "ChooseIdeologyPopup"
+      },
+      {
+        "id": 194,
+        "name": "ChooseInternationalTradeRoutePopup"
+      },
+      {
+        "id": 195,
+        "name": "CultureOverview"
+      },
+      {
+        "id": 196,
+        "name": "ChooseTradeUnitNewHome"
+      },
+      {
+        "id": 197,
+        "name": "GreatWorkPopup"
+      },
+      {
+        "id": 198,
+        "name": "TradeRouteOverview"
+      },
+      {
+        "id": 199,
+        "name": "LeagueProjectPopup"
+      },
+      {
+        "id": 200,
+        "name": "ChooseGoodyHutReward"
+      },
+      {
+        "id": 201,
+        "name": "ChooseAdmiralNewPort"
+      },
+      {
+        "id": 202,
+        "name": "LeagueSplash"
+      },
+      {
+        "id": 203,
+        "name": "TopPanel"
+      },
+      {
+        "id": 204,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 205,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 206,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 207,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 208,
+        "name": "OptionsMenu"
+      },
+      {
+        "id": 209,
+        "name": "GameMenu"
+      },
+      {
+        "id": 210,
+        "name": "ChangePassword"
+      },
+      {
+        "id": 211,
+        "name": "SaveMapMenu"
+      },
+      {
+        "id": 212,
+        "name": "SaveMenu"
+      },
+      {
+        "id": 213,
+        "name": "PlayerChange"
+      },
+      {
+        "id": 214,
+        "name": "ContentSwitch"
+      },
+      {
+        "id": 215,
+        "name": "ExitConfirm"
+      },
+      {
+        "id": 216,
+        "name": "DebugMode"
+      },
+      {
+        "id": 217,
+        "name": "GraphicsPanel"
+      },
+      {
+        "id": 218,
+        "name": "TerrainPanel"
+      },
+      {
+        "id": 219,
+        "name": "HexDebugTextPanel"
+      },
+      {
+        "id": 220,
+        "name": "ColorKey"
+      },
+      {
+        "id": 221,
+        "name": "FluidFOW"
+      },
+      {
+        "id": 222,
+        "name": "DebugMenu"
+      },
+      {
+        "id": 223,
+        "name": "NetworkDebug"
+      },
+      {
+        "id": 224,
+        "name": "CameraView"
+      },
+      {
+        "id": 225,
+        "name": "EventChoicePopupCity"
+      },
+      {
+        "id": 226,
+        "name": "CityEventPopup"
+      },
+      {
+        "id": 227,
+        "name": "Destination"
+      },
+      {
+        "id": 228,
+        "name": "EspionageChoicePopup"
+      },
+      {
+        "id": 229,
+        "name": "EventPopup"
+      },
+      {
+        "id": 230,
+        "name": "EventChoicePopup"
+      },
+      {
+        "id": 231,
+        "name": "PlayerEventsInfo"
+      },
+      {
+        "id": 232,
+        "name": "CityEventsInfo"
+      },
+      {
+        "id": 233,
+        "name": "RecentEventsInfo"
+      },
+      {
+        "id": 234,
+        "name": "CityRecentEventsInfo"
+      },
+      {
+        "id": 235,
+        "name": "EventOverview"
+      },
+      {
+        "id": 236,
+        "name": "GlobalCityBombardRange"
+      },
+      {
+        "id": 237,
+        "name": "CBP_IncaFunctions"
+      },
+      {
+        "id": 238,
+        "name": "CorporationsOverview"
+      },
+      {
+        "id": 239,
+        "name": "GlobalArchaeologistDigSites"
+      },
+      {
+        "id": 240,
+        "name": "OverlayAntiquities_MiniMapOverlayHook"
+      },
+      {
+        "id": 241,
+        "name": "OverlayAntiquities"
+      },
+      {
+        "id": 242,
+        "name": "RandomVCPopup"
+      },
+      {
+        "id": 243,
+        "name": "VassalageOverview"
+      },
+      {
+        "id": 244,
+        "name": "InGame"
+      },
+      {
+        "id": 245,
+        "name": "DiscussLeader"
+      },
+      {
+        "id": 246,
+        "name": "DiscussionDialog"
+      },
+      {
+        "id": 247,
+        "name": "DiploTrade"
+      },
+      {
+        "id": 248,
+        "name": "LeaderHeadRoot"
+      }
+    ],
+    "default_state": {
+      "name": "InGame",
+      "available": true,
+      "count": 1,
+      "ambiguous": false,
+      "state_id": 244
+    },
+    "last_error": null
+  },
+  "vp548_checks": [
+    {
+      "recipe": "turn",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "active_player": 0,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "player.gold",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "gold_times100": 0,
+        "player": 0,
+        "gold": 0,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "player": {
+          "turn_active": true,
+          "alive": true,
+          "gold": 0,
+          "id": 0,
+          "human": true,
+          "cities": 0,
+          "gold_times100": 0
+        },
+        "vp_gold_api": true,
+        "turn": 0,
+        "pause_player": 0,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "recipe": "types.resolve",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "name": "TECH_POTTERY",
+        "id": 1
+      }
+    },
+    {
+      "recipe": "research.inspect",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "player": 0,
+        "queue": [],
+        "length": 0,
+        "current": -1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "gold.roundtrip",
+      "status": "RUNTIME_TESTED",
+      "result": {
+        "original": {
+          "gold_times100": 0,
+          "player": 0,
+          "gold": 0,
+          "turn": 0
+        },
+        "mutated": {
+          "gold_times100": 1700,
+          "player": 0,
+          "gold": 17,
+          "turn": 0
+        },
+        "restored": {
+          "gold_times100": 0,
+          "player": 0,
+          "gold": 0,
+          "turn": 0
+        },
+        "delta_passed": true,
+        "restoration_passed": true
+      }
+    }
+  ],
+  "logs_before_harmless_test": {
+    "lua": 73344,
+    "connection": 111
+  },
+  "native_error_smoke": {
+    "status": "RUNTIME_TESTED",
+    "code": "LUA_EXECUTION_ERROR",
+    "message": "ERR:Runtime Error: local __f = function() error(\"civ5 recipe validation error\") end; local __ok, __r = pcall(__f); if __ok then local __s = __hjson(__r); local __i = 1; local __n = #__s; while __i <= __n do local __j = math.min(__i + 3500 - 1, __n); print('@@HJ@@' .. __s:sub(__i, __j)); __i = __j + 1 end else error(__r, 0) end:1: civ5 recipe validation error"
+  },
+  "after_error_turn": {
+    "active_player": 0,
+    "turn": 0
+  },
+  "scalar_turn": 0,
+  "logs_after_harmless_test": {
+    "lua": {
+      "log": "lua",
+      "cursor": 74326,
+      "reset": false,
+      "text": "[618171.343] InGame: @@HJ@@{\"active_player\":0,\"turn\":0}\r\n[618171.390] InGame: @@HJ@@{\"gold_times100\":0,\"player\":0,\"gold\":0,\"turn\":0}\r\n[618171.437] InGame: @@HJ@@{\"player\":{\"turn_active\":true,\"alive\":true,\"gold\":0,\"id\":0,\"human\":true,\"cities\":0,\"gold_times100\":0},\"vp_gold_api\":true,\"turn\":0,\"pause_player\":0,\"active_player\":0,\"ready\":true}\r\n[618171.484] InGame: @@HJ@@{\"name\":\"TECH_POTTERY\",\"id\":1}\r\n[618171.531] InGame: @@HJ@@{\"player\":0,\"queue\":[],\"length\":0,\"current\":-1,\"turn\":0}\r\n[618171.578] InGame: @@HJ@@{\"gold_times100\":0,\"player\":0,\"gold\":0,\"turn\":0}\r\n[618171.625] InGame: @@HJ@@{\"requested\":true}\r\n[618171.671] InGame: @@HJ@@{\"gold_times100\":1700,\"player\":0,\"gold\":17,\"turn\":0}\r\n[618171.718] InGame: @@HJ@@{\"gold_times100\":1700,\"player\":0,\"gold\":17,\"turn\":0}\r\n[618171.765] InGame: @@HJ@@{\"requested\":true}\r\n[618171.812] InGame: @@HJ@@{\"gold_times100\":0,\"player\":0,\"gold\":0,\"turn\":0}\r\n[618171.937] InGame: @@HJ@@{\"active_player\":0,\"turn\":0}\r\n[618172.000] InGame: @@HJ@@0\r\n"
+    },
+    "connection": {
+      "log": "connection",
+      "cursor": 111,
+      "reset": false,
+      "text": ""
+    }
+  },
+  "health_after": {
+    "relay": "ok",
+    "backend": "firetuner",
+    "bridge": {
+      "reachable": false,
+      "dll_connected": null
+    },
+    "log_directory": {
+      "exists": true
+    },
+    "logs": {
+      "lua": true,
+      "database": true,
+      "xml": true,
+      "connection": true,
+      "connection-pipe": false
+    },
+    "firetuner": {
+      "connected": true,
+      "session_ready": true,
+      "ready": true,
+      "default_state_name": "InGame",
+      "default_state_available": true,
+      "default_state_count": 1,
+      "default_state_ambiguous": false,
+      "default_state_id": 244,
+      "state_id": 244,
+      "state_name": "InGame",
+      "states": [
+        {
+          "id": 0,
+          "name": "Main State"
+        },
+        {
+          "id": 2,
+          "name": "Automation Monitor"
+        },
+        {
+          "id": 49,
+          "name": "ToolTips"
+        },
+        {
+          "id": 97,
+          "name": "VPUI_loader"
+        },
+        {
+          "id": 99,
+          "name": "LoadScreen"
+        },
+        {
+          "id": 100,
+          "name": "EUI_context"
+        },
+        {
+          "id": 101,
+          "name": "VPUI_common"
+        },
+        {
+          "id": 102,
+          "name": "CivilopediaScreen"
+        },
+        {
+          "id": 103,
+          "name": "YieldIconManager"
+        },
+        {
+          "id": 104,
+          "name": "PlotHelpManager"
+        },
+        {
+          "id": 105,
+          "name": "ResourceIconManager"
+        },
+        {
+          "id": 106,
+          "name": "GenericWorldAnchor"
+        },
+        {
+          "id": 107,
+          "name": "UnitFlagManager"
+        },
+        {
+          "id": 108,
+          "name": "CityBannerManager"
+        },
+        {
+          "id": 109,
+          "name": "PathHelpManager"
+        },
+        {
+          "id": 110,
+          "name": "NewTurn"
+        },
+        {
+          "id": 111,
+          "name": "TurnProcessing"
+        },
+        {
+          "id": 112,
+          "name": "PlotHelpText"
+        },
+        {
+          "id": 113,
+          "name": "MPTurnPanel"
+        },
+        {
+          "id": 114,
+          "name": "MiniMapPanel"
+        },
+        {
+          "id": 115,
+          "name": "ConfirmKick"
+        },
+        {
+          "id": 116,
+          "name": "NotificationPanel"
+        },
+        {
+          "id": 117,
+          "name": "ActionInfoPanel"
+        },
+        {
+          "id": 118,
+          "name": "EnemyUnitPanel"
+        },
+        {
+          "id": 119,
+          "name": "UnitPanel"
+        },
+        {
+          "id": 120,
+          "name": "ConfirmKick"
+        },
+        {
+          "id": 121,
+          "name": "MPList"
+        },
+        {
+          "id": 122,
+          "name": "UnitMemberOverlay"
+        },
+        {
+          "id": 123,
+          "name": "UnitList"
+        },
+        {
+          "id": 124,
+          "name": "CityList"
+        },
+        {
+          "id": 125,
+          "name": "ResourceList"
+        },
+        {
+          "id": 126,
+          "name": "GPList"
+        },
+        {
+          "id": 127,
+          "name": "TechPopup"
+        },
+        {
+          "id": 128,
+          "name": "TechPanel"
+        },
+        {
+          "id": 129,
+          "name": "InfoCorner"
+        },
+        {
+          "id": 130,
+          "name": "DiploList"
+        },
+        {
+          "id": 131,
+          "name": "SimpleDiploTrade"
+        },
+        {
+          "id": 132,
+          "name": "DiploCorner"
+        },
+        {
+          "id": 133,
+          "name": "TaskList"
+        },
+        {
+          "id": 134,
+          "name": "Advisors"
+        },
+        {
+          "id": 135,
+          "name": "Tutorial"
+        },
+        {
+          "id": 136,
+          "name": "WorldView"
+        },
+        {
+          "id": 137,
+          "name": "CityView"
+        },
+        {
+          "id": 138,
+          "name": "TechTree"
+        },
+        {
+          "id": 139,
+          "name": "ChangeSmtpPassword"
+        },
+        {
+          "id": 140,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 141,
+          "name": "ConfirmKick"
+        },
+        {
+          "id": 142,
+          "name": "SaveMapMenu"
+        },
+        {
+          "id": 143,
+          "name": "SaveMenu"
+        },
+        {
+          "id": 144,
+          "name": "StagingRoom"
+        },
+        {
+          "id": 145,
+          "name": "EmptyPopup"
+        },
+        {
+          "id": 146,
+          "name": "GenericPopup"
+        },
+        {
+          "id": 147,
+          "name": "DeclareWarPopup"
+        },
+        {
+          "id": 148,
+          "name": "TextPopup"
+        },
+        {
+          "id": 149,
+          "name": "SocialPolicyPopup"
+        },
+        {
+          "id": 150,
+          "name": "NotificationLogPopup"
+        },
+        {
+          "id": 151,
+          "name": "WhosWinningPopup"
+        },
+        {
+          "id": 152,
+          "name": "NewEraPopup"
+        },
+        {
+          "id": 153,
+          "name": "NaturalWonderPopup"
+        },
+        {
+          "id": 154,
+          "name": "GoodyHutPopup"
+        },
+        {
+          "id": 155,
+          "name": "BarbarianCampPopup"
+        },
+        {
+          "id": 156,
+          "name": "GoldenAgePopup"
+        },
+        {
+          "id": 157,
+          "name": "GreatPersonRewardPopup"
+        },
+        {
+          "id": 158,
+          "name": "CityStateGreetingPopup"
+        },
+        {
+          "id": 159,
+          "name": "CityStateDiploPopup"
+        },
+        {
+          "id": 160,
+          "name": "DiploVotePopup"
+        },
+        {
+          "id": 161,
+          "name": "VoteResultsPopup"
+        },
+        {
+          "id": 162,
+          "name": "TechAwardPopup"
+        },
+        {
+          "id": 163,
+          "name": "WonderPopup"
+        },
+        {
+          "id": 164,
+          "name": "AdvisorInfoPopup"
+        },
+        {
+          "id": 165,
+          "name": "AdvisorCounselPopup"
+        },
+        {
+          "id": 166,
+          "name": "AdvisorModal"
+        },
+        {
+          "id": 167,
+          "name": "EconomicGeneralInfo"
+        },
+        {
+          "id": 168,
+          "name": "HappinessInfo"
+        },
+        {
+          "id": 169,
+          "name": "EconomicOverview"
+        },
+        {
+          "id": 170,
+          "name": "DiploCurrentDeals"
+        },
+        {
+          "id": 171,
+          "name": "DiploRelationships"
+        },
+        {
+          "id": 172,
+          "name": "DiploGlobalRelationships"
+        },
+        {
+          "id": 173,
+          "name": "DiploOverview"
+        },
+        {
+          "id": 174,
+          "name": "MilitaryOverview"
+        },
+        {
+          "id": 175,
+          "name": "Ranking"
+        },
+        {
+          "id": 176,
+          "name": "Demographics"
+        },
+        {
+          "id": 177,
+          "name": "EndGameMenu"
+        },
+        {
+          "id": 178,
+          "name": "Demographics"
+        },
+        {
+          "id": 179,
+          "name": "VictoryProgress"
+        },
+        {
+          "id": 180,
+          "name": "ChooseFreeItem"
+        },
+        {
+          "id": 181,
+          "name": "ChoosePantheonPopup"
+        },
+        {
+          "id": 182,
+          "name": "ChooseReligionPopup"
+        },
+        {
+          "id": 183,
+          "name": "EmptyPopup"
+        },
+        {
+          "id": 184,
+          "name": "EspionageOverview"
+        },
+        {
+          "id": 185,
+          "name": "ReligionOverview"
+        },
+        {
+          "id": 186,
+          "name": "ChooseMayaBonus"
+        },
+        {
+          "id": 187,
+          "name": "ChooseFaithGreatPerson"
+        },
+        {
+          "id": 188,
+          "name": "SetUnitName"
+        },
+        {
+          "id": 189,
+          "name": "SetCityName"
+        },
+        {
+          "id": 190,
+          "name": "ProductionPopup"
+        },
+        {
+          "id": 191,
+          "name": "LeagueOverview"
+        },
+        {
+          "id": 192,
+          "name": "ChooseArchaeologyPopup"
+        },
+        {
+          "id": 193,
+          "name": "ChooseIdeologyPopup"
+        },
+        {
+          "id": 194,
+          "name": "ChooseInternationalTradeRoutePopup"
+        },
+        {
+          "id": 195,
+          "name": "CultureOverview"
+        },
+        {
+          "id": 196,
+          "name": "ChooseTradeUnitNewHome"
+        },
+        {
+          "id": 197,
+          "name": "GreatWorkPopup"
+        },
+        {
+          "id": 198,
+          "name": "TradeRouteOverview"
+        },
+        {
+          "id": 199,
+          "name": "LeagueProjectPopup"
+        },
+        {
+          "id": 200,
+          "name": "ChooseGoodyHutReward"
+        },
+        {
+          "id": 201,
+          "name": "ChooseAdmiralNewPort"
+        },
+        {
+          "id": 202,
+          "name": "LeagueSplash"
+        },
+        {
+          "id": 203,
+          "name": "TopPanel"
+        },
+        {
+          "id": 204,
+          "name": "LoadMenu"
+        },
+        {
+          "id": 205,
+          "name": "SaveMapMenu"
+        },
+        {
+          "id": 206,
+          "name": "SaveMenu"
+        },
+        {
+          "id": 207,
+          "name": "SaveMapMenu"
+        },
+        {
+          "id": 208,
+          "name": "OptionsMenu"
+        },
+        {
+          "id": 209,
+          "name": "GameMenu"
+        },
+        {
+          "id": 210,
+          "name": "ChangePassword"
+        },
+        {
+          "id": 211,
+          "name": "SaveMapMenu"
+        },
+        {
+          "id": 212,
+          "name": "SaveMenu"
+        },
+        {
+          "id": 213,
+          "name": "PlayerChange"
+        },
+        {
+          "id": 214,
+          "name": "ContentSwitch"
+        },
+        {
+          "id": 215,
+          "name": "ExitConfirm"
+        },
+        {
+          "id": 216,
+          "name": "DebugMode"
+        },
+        {
+          "id": 217,
+          "name": "GraphicsPanel"
+        },
+        {
+          "id": 218,
+          "name": "TerrainPanel"
+        },
+        {
+          "id": 219,
+          "name": "HexDebugTextPanel"
+        },
+        {
+          "id": 220,
+          "name": "ColorKey"
+        },
+        {
+          "id": 221,
+          "name": "FluidFOW"
+        },
+        {
+          "id": 222,
+          "name": "DebugMenu"
+        },
+        {
+          "id": 223,
+          "name": "NetworkDebug"
+        },
+        {
+          "id": 224,
+          "name": "CameraView"
+        },
+        {
+          "id": 225,
+          "name": "EventChoicePopupCity"
+        },
+        {
+          "id": 226,
+          "name": "CityEventPopup"
+        },
+        {
+          "id": 227,
+          "name": "Destination"
+        },
+        {
+          "id": 228,
+          "name": "EspionageChoicePopup"
+        },
+        {
+          "id": 229,
+          "name": "EventPopup"
+        },
+        {
+          "id": 230,
+          "name": "EventChoicePopup"
+        },
+        {
+          "id": 231,
+          "name": "PlayerEventsInfo"
+        },
+        {
+          "id": 232,
+          "name": "CityEventsInfo"
+        },
+        {
+          "id": 233,
+          "name": "RecentEventsInfo"
+        },
+        {
+          "id": 234,
+          "name": "CityRecentEventsInfo"
+        },
+        {
+          "id": 235,
+          "name": "EventOverview"
+        },
+        {
+          "id": 236,
+          "name": "GlobalCityBombardRange"
+        },
+        {
+          "id": 237,
+          "name": "CBP_IncaFunctions"
+        },
+        {
+          "id": 238,
+          "name": "CorporationsOverview"
+        },
+        {
+          "id": 239,
+          "name": "GlobalArchaeologistDigSites"
+        },
+        {
+          "id": 240,
+          "name": "OverlayAntiquities_MiniMapOverlayHook"
+        },
+        {
+          "id": 241,
+          "name": "OverlayAntiquities"
+        },
+        {
+          "id": 242,
+          "name": "RandomVCPopup"
+        },
+        {
+          "id": 243,
+          "name": "VassalageOverview"
+        },
+        {
+          "id": 244,
+          "name": "InGame"
+        },
+        {
+          "id": 245,
+          "name": "DiscussLeader"
+        },
+        {
+          "id": 246,
+          "name": "DiscussionDialog"
+        },
+        {
+          "id": 247,
+          "name": "DiploTrade"
+        },
+        {
+          "id": 248,
+          "name": "LeaderHeadRoot"
+        }
+      ],
+      "app": "Civ5 | Sid Meier's Civilization V | C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\Debug | Eric Jordan | Jon Shafer | Brian Wade",
+      "closing": false,
+      "last_error": null,
+      "last_event": "TopPanel: Finished loading EUI top panel\t441.588",
+      "unsolicited_frames": 1719
+    }
+  },
+  "ended_utc": "2026-10-25T03:25:44.947378+00:00",
+  "confirmed_begin_gate": {
+    "player": {
+      "turn_active": true,
+      "alive": true,
+      "gold": 0,
+      "id": 0,
+      "human": true,
+      "cities": 0,
+      "gold_times100": 0
+    },
+    "vp_gold_api": true,
+    "turn": 0,
+    "pause_player": -1,
+    "active_player": 0,
+    "ready": true,
+    "load_gate_completed": true
+  },
+  "return_menu_dispatch": {
+    "requested": true
+  },
+  "return_menu_verified": {
+    "status": "INTERRUPTED",
+    "states": {
+      "backend": "firetuner",
+      "connected": true,
+      "session_ready": true,
+      "states": [
+        {
+          "id": 0,
+          "name": "Main State"
+        },
+        {
+          "id": 2,
+          "name": "Automation Monitor"
+        },
+        {
+          "id": 49,
+          "name": "ToolTips"
+        },
+        {
+          "id": 249,
+          "name": "VPUI_loader"
+        },
+        {
+          "id": 250,
+          "name": "LegalScreen"
+        },
+        {
+          "id": 251,
+          "name": "OptionsMenu"
+        },
+        {
+          "id": 252,
+          "name": "LoadMenu"
+        },
+        {
+          "id": 253,
+          "name": "LoadTutorial"
+        },
+        {
+          "id": 254,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 255,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 256,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 257,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 258,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 259,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 260,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 261,
+          "name": "ScenariosMenu"
+        },
+        {
+          "id": 262,
+          "name": "SinglePlayer"
+        },
+        {
+          "id": 263,
+          "name": "MultiplayerSelect"
+        },
+        {
+          "id": 264,
+          "name": "InstalledPanel"
+        },
+        {
+          "id": 265,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 266,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 267,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 268,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 269,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 270,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 271,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 272,
+          "name": "SelectCivilization"
+        },
+        {
+          "id": 273,
+          "name": "SelectGameSpeed"
+        },
+        {
+          "id": 274,
+          "name": "SelectDifficulty"
+        },
+        {
+          "id": 275,
+          "name": "SelectMapType"
+        },
+        {
+          "id": 276,
+          "name": "SelectMapSize"
+        },
+        {
+          "id": 277,
+          "name": "SetCivNames"
+        },
+        {
+          "id": 278,
+          "name": "GameSetupScreen"
+        },
+        {
+          "id": 279,
+          "name": "CustomMod"
+        },
+        {
+          "id": 280,
+          "name": "LoadMenu"
+        },
+        {
+          "id": 281,
+          "name": "ModsSinglePlayer"
+        },
+        {
+          "id": 282,
+          "name": "ModsMultiplayer"
+        },
+        {
+          "id": 283,
+          "name": "ModsMenu"
+        },
+        {
+          "id": 284,
+          "name": "ModsBrowser"
+        },
+        {
+          "id": 285,
+          "name": "EULA"
+        },
+        {
+          "id": 286,
+          "name": "OtherMenu"
+        },
+        {
+          "id": 287,
+          "name": "JoiningRoom"
+        },
+        {
+          "id": 288,
+          "name": "PremiumContentMenu"
+        },
+        {
+          "id": 289,
+          "name": "DedicatedServer"
+        },
+        {
+          "id": 290,
+          "name": "MainMenu"
+        },
+        {
+          "id": 291,
+          "name": "FrontEndPopup"
+        },
+        {
+          "id": 292,
+          "name": "ExitConfirm"
+        },
+        {
+          "id": 293,
+          "name": "ContentSwitch"
+        },
+        {
+          "id": 294,
+          "name": "FrontEnd"
+        }
+      ],
+      "default_state": {
+        "name": "InGame",
+        "available": false,
+        "count": 0,
+        "ambiguous": false,
+        "state_id": null
+      },
+      "last_error": null
+    },
+    "note": "Return callback acknowledged and frontend states transiently observed; subsequent database-module AV under severe sub-2GB pressure interrupts verification. Callback/transport causation is not established."
+  },
+  "final_full_workflow": {
+    "status": "INTERRUPTED",
+    "error": {
+      "code": "WAIT_TIMEOUT",
+      "message": "Timed out waiting for frontend.mods-open",
+      "details": {
+        "error": "RELAY_UNREACHABLE"
+      }
+    },
+    "contexts": [],
+    "note": "Native database-module crash interrupted return-to-frontend before a new startup action was dispatched; operation causation not established."
+  },
+  "final_states": {
+    "backend": "firetuner",
+    "connected": true,
+    "session_ready": true,
+    "states": [
+      {
+        "id": 0,
+        "name": "Main State"
+      },
+      {
+        "id": 2,
+        "name": "Automation Monitor"
+      },
+      {
+        "id": 49,
+        "name": "ToolTips"
+      },
+      {
+        "id": 249,
+        "name": "VPUI_loader"
+      },
+      {
+        "id": 250,
+        "name": "LegalScreen"
+      },
+      {
+        "id": 251,
+        "name": "OptionsMenu"
+      },
+      {
+        "id": 252,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 253,
+        "name": "LoadTutorial"
+      },
+      {
+        "id": 254,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 255,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 256,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 257,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 258,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 259,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 260,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 261,
+        "name": "ScenariosMenu"
+      },
+      {
+        "id": 262,
+        "name": "SinglePlayer"
+      },
+      {
+        "id": 263,
+        "name": "MultiplayerSelect"
+      },
+      {
+        "id": 264,
+        "name": "InstalledPanel"
+      },
+      {
+        "id": 265,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 266,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 267,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 268,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 269,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 270,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 271,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 272,
+        "name": "SelectCivilization"
+      },
+      {
+        "id": 273,
+        "name": "SelectGameSpeed"
+      },
+      {
+        "id": 274,
+        "name": "SelectDifficulty"
+      },
+      {
+        "id": 275,
+        "name": "SelectMapType"
+      },
+      {
+        "id": 276,
+        "name": "SelectMapSize"
+      },
+      {
+        "id": 277,
+        "name": "SetCivNames"
+      },
+      {
+        "id": 278,
+        "name": "GameSetupScreen"
+      },
+      {
+        "id": 279,
+        "name": "CustomMod"
+      },
+      {
+        "id": 280,
+        "name": "LoadMenu"
+      },
+      {
+        "id": 281,
+        "name": "ModsSinglePlayer"
+      },
+      {
+        "id": 282,
+        "name": "ModsMultiplayer"
+      },
+      {
+        "id": 283,
+        "name": "ModsMenu"
+      },
+      {
+        "id": 284,
+        "name": "ModsBrowser"
+      },
+      {
+        "id": 285,
+        "name": "EULA"
+      },
+      {
+        "id": 286,
+        "name": "OtherMenu"
+      },
+      {
+        "id": 287,
+        "name": "JoiningRoom"
+      },
+      {
+        "id": 288,
+        "name": "PremiumContentMenu"
+      },
+      {
+        "id": 289,
+        "name": "DedicatedServer"
+      },
+      {
+        "id": 290,
+        "name": "MainMenu"
+      },
+      {
+        "id": 291,
+        "name": "FrontEndPopup"
+      },
+      {
+        "id": 292,
+        "name": "ExitConfirm"
+      },
+      {
+        "id": 293,
+        "name": "ContentSwitch"
+      },
+      {
+        "id": 294,
+        "name": "FrontEnd"
+      }
+    ],
+    "default_state": {
+      "name": "InGame",
+      "available": false,
+      "count": 0,
+      "ambiguous": false,
+      "state_id": null
+    },
+    "last_error": null
+  },
+  "crash_observation": {
+    "reported_by_user": "Civ V crashed during return-to-menu/final frontend attempt",
+    "utc": "2026-10-25T03:11:42.605540+00:00",
+    "health": {
+      "relay": "ok",
+      "backend": "firetuner",
+      "bridge": {
+        "reachable": false,
+        "dll_connected": null
+      },
+      "log_directory": {
+        "exists": true
+      },
+      "logs": {
+        "lua": true,
+        "database": true,
+        "xml": true,
+        "connection": true,
+        "connection-pipe": false
+      },
+      "firetuner": {
+        "connected": false,
+        "session_ready": false,
+        "ready": false,
+        "default_state_name": "InGame",
+        "default_state_available": false,
+        "default_state_count": 0,
+        "default_state_ambiguous": false,
+        "default_state_id": null,
+        "state_id": null,
+        "state_name": null,
+        "states": [],
+        "app": null,
+        "closing": false,
+        "last_error": "FireTuner is unavailable: timed out",
+        "last_event": null,
+        "unsolicited_frames": 1909
+      }
+    },
+    "game": {
+      "game": "civilization-v",
+      "configured": true,
+      "running": false,
+      "starting": false,
+      "operation": "idle",
+      "last_error": null,
+      "firetuner": {
+        "connected": false,
+        "ready": false,
+        "ingame_available": false
+      }
+    },
+    "lua_log": {
+      "log": "lua",
+      "cursor": 77690,
+      "reset": false,
+      "text": "[618232.968] LoadScreen: @@HJ@@true\r\n[618233.015] LoadScreen: @@HJ@@true\r\n[618233.046] InGame: @@HJ@@{\"player\":{\"turn_active\":true,\"alive\":true,\"gold\":0,\"id\":0,\"human\":true,\"cities\":0,\"gold_times100\":0},\"vp_gold_api\":true,\"turn\":0,\"pause_player\":-1,\"active_player\":0,\"ready\":true}\r\n[618285.656] PlotHelpManager: GameInfo.Improvements[-1] is undefined\r\n[618391.515] GameMenu: @@HJ@@true\r\n[618391.562] GameMenu: @@HJ@@{\"requested\":true}\r\n[618391.687] InGame: Shutting down InGame.lua\r\n[618392.968] EUI_context: Shutdown\tLuaContext: 224D8170\r\n[618393.218] VP_LUAAPI: ################################################################################\r\n[618393.218] VP_LUAAPI: (Re-)Loading api context!\r\n[618393.234] ToolTips: <-Switching context! ContextPtr:\tLuaContext: 0CCA6FE8\r\n[618393.234] ToolTips: Releasing previous api context! ContextPtr:\tLuaContext: 22301650\r\n[618393.234] File Error: VPUI_loader.lua\r\n[618393.250] Runtime Error: Error loading VPUI_loader.lua.\r\n[618393.250] VP_LUAAPI: New api context created! ContextPtr:\tLuaContext: 22301650\r\n[618393.250] VP_LUAAPI: ################################################################################\r\n[618393.343] LoadMenu: This is the modded InfoTooltipInclude from Community Patch\r\n[618393.359] LoadMenu: VPUI - Populating VP core library\r\n[618393.359] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618393.468] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[618393.468] SelectCivilization: VPUI - Populating VP core library\r\n[618393.468] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618393.843] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[618393.859] GameSetupScreen: VPUI - Populating VP core library\r\n[618393.859] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618394.000] InstalledPanel: Refreshing Mods\r\n[618394.000] InstalledPanel: GetModBrowserListings()\r\n[618394.015] InstalledPanel: Refreshing Mods\r\n[618394.015] InstalledPanel: GetModBrowserListings()\r\n[618394.046] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[618394.062] SelectCivilization: VPUI - Populating VP core library\r\n[618394.062] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618394.171] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[618394.171] GameSetupScreen: VPUI - Populating VP core library\r\n[618394.171] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618394.218] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch\r\n[618394.218] SelectCivilization: VPUI - Populating VP core library\r\n[618394.218] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618394.328] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch\r\n[618394.328] GameSetupScreen: VPUI - Populating VP core library\r\n[618394.328] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...\r\n[618394.406] LoadMenu: This is the modded InfoTooltipInclude from Community Patch\r\n[618394.406] LoadMenu: VPUI - Populating VP core library\r\n[618394.406] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...\r\n"
+    }
+  },
+  "crash_preceding_logs": {
+    "database": {
+      "log": "database",
+      "cursor": 2228,
+      "reset": false,
+      "text": "[618110.031] no such column: Type\r\n[618110.031] In Query - select * from Natural_Wonder_Placement where Type = ? LIMIT 1\r\n[618395.109] columns StrategicViewType, TileType are not unique\r\n[618395.109] While executing - 'INSERT INTO ArtDefine_StrategicView(StrategicViewType, TileType, Asset) VALUES(?,?,?)'\r\n"
+    },
+    "xml": {
+      "log": "xml",
+      "cursor": 3769,
+      "reset": false,
+      "text": ""
+    }
+  },
+  "crash_artifacts": {
+    "crashlog": "~/work/vp/crashlogs/crashes.log",
+    "minidump": "~/work/vp/crashlogs/CvMiniDump_20261025_041014_5.4.8-0-g3dc5bea6e_Release.dmp",
+    "classification": "INTERRUPTED; cause not established",
+    "runtime_build": "Release-5.4.8-0-g3dc5bea6e Clean"
+  },
+  "read_test_ended_utc": "2026-10-25T03:06:32.814511+00:00",
+  "fresh_session_acceptance_2026_10_25": {
+    "date": "2026-10-25",
+    "environment": {
+      "relay_backend": "firetuner",
+      "firetuner_connected": true,
+      "session_ready": true,
+      "initial_state_count": 48,
+      "initial_ingame_present": false,
+      "ingame_id": 244,
+      "ingame_unique": true,
+      "engine": "1.0.3.279 (403694)",
+      "active_mod_teasers": [
+        "Community Patch / Vox Populi (5.4.8)",
+        "EUI Teasers (5.4.8)"
+      ],
+      "loaded_binary_build": "Release-5.4.8-0-g3dc5bea6e Clean",
+      "approved_vp_source_commit": "7307aefdf985a4f401a7996a896283557b896e2b",
+      "binary_source_commit_equivalence_proven": false
+    },
+    "game_start": {
+      "result": "PASS",
+      "route": [
+        "ModsBrowser",
+        "ModsMenu",
+        "Single Player",
+        "modded setup",
+        "normal Start",
+        "Begin/load gate",
+        "InGame"
+      ],
+      "ready": true,
+      "pause_player": -1,
+      "turn": 0,
+      "active_human_player": 0,
+      "alive": true,
+      "selected_and_activated_mods_checked_separately": true,
+      "dynamic_ingame_id": 244
+    },
+    "baseline_before_settlement": {
+      "turn": 0,
+      "active_player": 0,
+      "team": 0,
+      "alive": true,
+      "gold": 0,
+      "current_research": -1,
+      "research_queue_length": 0,
+      "known_techs": [
+        {
+          "type": "TECH_AGRICULTURE",
+          "id": 0
+        }
+      ],
+      "cities": 0,
+      "units": 4,
+      "city_production": "not applicable: no city yet"
+    },
+    "normal_settlement": {
+      "result": "PASS",
+      "player": 0,
+      "unit": 1001,
+      "unit_type": "UNIT_SETTLER",
+      "plot": {
+        "x": 20,
+        "y": 29
+      },
+      "city": 1032,
+      "city_name": "Kyoto",
+      "owner": 0,
+      "city_count_after": 1,
+      "unit_count_after": 3
+    },
+    "snapshot_validation": {
+      "result": "PASS for exercised views",
+      "views": {
+        "player": "schema=1, player=0, turn 0/1; explicit team=0, alive=true, human=true, gold100=0 before turn and 700 after turn; current research TECH_POTTERY ID 1.",
+        "cities": "Explicit player 0 city page returned no cities before normal founding, then city 1032 Kyoto, owner 0, capital=true, at (20,29), population 1.",
+        "units": "Explicit player 0 returned unit IDs 1001-1004 before founding and 1002-1004 after; full Types UNIT_SETTLER, UNIT_WARRIOR, UNIT_SHOSHONE_PATHFINDER; coordinates and raw movement values plausible.",
+        "city": "Explicit city 1032 returned yields100 SCIENCE=634, CULTURE=100, FOOD=244, FAITH=0, GOLD=700, PRODUCTION=600, and production summary. After turn capture reported Monument with 10 turns remaining.",
+        "city.plots": "City 1032 page 1 returned 20 plots with more=true/next_after=19; page 2 returned 17 plots with more=false. IDs, coordinates, worked flags and yield fields were explicit.",
+        "city.buildings": "City 1032 returned BUILDING_PALACE ID 51 with real=1/free=0; after Monument queue it remained the sole built building.",
+        "unit.promotions": "Unit 1002 UNIT_WARRIOR returned an empty membership list; unit 1004 UNIT_SHOSHONE_PATHFINDER returned PROMOTION_RECONNAISSANCE ID 315. Nonexistent unit ID 999999 returned LUA_EXECUTION_ERROR rather than a fabricated empty list.",
+        "techs": "Player 0/team 0 returned known TECH_AGRICULTURE ID 0; queued Pottery was not incorrectly reported as known.",
+        "resources": "Player 0 page 1 returned IDs 0-19 (20 rows, more=true, next_after=19); page 2 returned IDs 20-41 (more=true, next_after=41). Full RESOURCE_* Types and explicit balances were present.",
+        "empire": "Combined capture returned schema=1, atomic=false, same_turn_and_context=true, context_before/context_after=[244], and matching turn before/after; first resource page is bounded and carries continuation metadata."
+      },
+      "bounded_pagination": {
+        "city_plots": {
+          "page1": 20,
+          "next_after": 19,
+          "page2": 17,
+          "more_after_page2": false
+        },
+        "resources": {
+          "page1": 20,
+          "next_after": 19,
+          "page2": 22,
+          "next_after_page2": 41,
+          "more_after_page2": true
+        }
+      },
+      "capture_consistency": {
+        "atomic": false,
+        "same_turn_and_context": true,
+        "context_before": [
+          244
+        ],
+        "context_after": [
+          244
+        ],
+        "turn_before": 1,
+        "turn_after": 1
+      },
+      "missing_target_error": "Nonexistent unit 999999 yielded LUA_EXECUTION_ERROR; an actually unavailable getter was not induced because runtime APIs were present."
+    },
+    "gameplay": {
+      "research_queue": "PASS",
+      "building_production": "PASS",
+      "turn_skip_blocker": "PASS",
+      "turn_advance": {
+        "result": "PASS",
+        "before": 0,
+        "after": 1,
+        "active_player": 0
+      },
+      "post_turn": {
+        "gold": 700,
+        "research_type": "TECH_POTTERY",
+        "research_id": 1,
+        "research_queue_length": 1,
+        "city": 1032,
+        "building": "BUILDING_MONUMENT",
+        "building_id": 25,
+        "production_turns": 10,
+        "known_techs": [
+          {
+            "type": "TECH_AGRICULTURE",
+            "id": 0
+          }
+        ]
+      },
+      "lua_error_recovery": {
+        "result": "PASS",
+        "code": "LUA_EXECUTION_ERROR",
+        "marker": "civ5 recipe validation error",
+        "immediate_read": {
+          "active_player": 0,
+          "turn": 1
+        },
+        "same_session": true
+      },
+      "logs": {
+        "result": "PASS",
+        "lua_initial_cursor": 62406,
+        "lua_final_cursor": 104664,
+        "lua_reset": false,
+        "lua_error_warning_matches_in_incremental_slice": 0,
+        "connection_initial_cursor": 111,
+        "connection_final_cursor": 111,
+        "connection_reset": false,
+        "connection_text": ""
+      }
+    },
+    "startup_log_note": "Previously recorded startup/frontend VPUI_loader.lua File Error/Runtime Error lines are retained as startup diagnostics, not attributed to gameplay mutations. The current incremental Lua slice after cursor 62406 had no Error/Warning marker; the connection log remained empty.",
+    "recipe_statuses_promoted": [
+      "frontend.start-modded",
+      "production.inspect",
+      "production.queue",
+      "relay.error-smoke",
+      "research.queue",
+      "scenario.unit.inspect",
+      "scenario.unit.xp",
+      "snapshot.cities",
+      "snapshot.city",
+      "snapshot.city.buildings",
+      "snapshot.city.plots",
+      "snapshot.empire",
+      "snapshot.player",
+      "snapshot.resources",
+      "snapshot.techs",
+      "snapshot.unit.promotions",
+      "snapshot.units",
+      "turn.blocking",
+      "turn.end",
+      "turn.units-skip",
+      "turn.wait",
+      "unit.found-city"
+    ],
+    "not_promoted": {
+      "city.exit": "Dispatch was acknowledged, but no independent screen-visibility observation was available; left NOT_TESTED.",
+      "turn.end": "Promoted only after successful dispatch with blocker cleared and independent turn 1 observation.",
+      "scenario_setup": "Only scenario.unit.inspect and scenario.unit.xp were exercised; all other setup recipes remain NOT_TESTED."
+    },
+    "source_archaeology": [
+      {
+        "point": "Normal settler city founding, because no normal MISSION_FOUND recipe existed; inspected current CanFound/PushMission/foundCity path in CvLuaUnit.cpp, CvUnit.cpp, CvUnitMission.cpp.",
+        "classification": "genuinely new capability for the automation recipe layer; source work was necessary to distinguish normal founding from scenario InitCity."
+      },
+      {
+        "point": "End-turn blocker and ready-unit skip path; inspected current ActionInfoPanel.lua, CvLuaPlayer.cpp, CvPlayer.cpp, CvUnitMission.cpp, CvGame.cpp, CvEnums.h.",
+        "classification": "missing recipe; no source inspection was performed for known research/production/snapshot mechanics."
+      },
+      {
+        "point": "Normal CityView exit event; inspected both current VP and EUI CityView Lua paths.",
+        "classification": "missing recipe; event dispatch recipe added, but runtime screen-close assertion remains unverified."
+      }
+    ],
+    "efficiency": {
+      "major_waits": [
+        "Civ V process launch/FireTuner reconnect approximately 50 seconds",
+        "modded frontend progression approximately 36 seconds",
+        "turn wait completed in under 3 seconds"
+      ],
+      "automatic_mutation_retries": 0,
+      "known_frontend_actions_executed_directly": true,
+      "source_research_for_known_recipes": 0,
+      "elapsed_operational_time": "Not instrumented end-to-end; most measured wait was initial FireTuner/process startup."
+    }
+  }
+}

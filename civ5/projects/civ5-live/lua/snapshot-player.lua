@@ -1,0 +1,4 @@
+-- MIT adaptation; copyright/changes/provenance: THIRD_PARTY_NOTICES.md, helper-sources.json.
+local id=P.player or Game.GetActivePlayer();local p=assert(Players[id],"player unavailable")
+local n=p:GetCurrentResearch();local r=n>=0 and GameInfo.Technologies[n]
+return {schema=1,turn=Game.GetGameTurn(),player=id,active_player=Game.GetActivePlayer(),team=p:GetTeam(),alive=p:IsAlive(),human=p:IsHuman(),turn_active=p:IsTurnActive(),name=p:GetName(),civilization=p:GetCivilizationShortDescription(),gold100=p:GetGoldTimes100(),gold_rate100=p:CalculateGoldRateTimes100(),science_rate100=p:GetScienceTimes100(),culture=p:GetJONSCulture(),culture_rate=p:GetTotalJONSCulturePerTurn(),faith=p:GetFaith(),faith_rate=p:GetTotalFaithPerTurn(),excess_happiness=p:GetExcessHappiness(),cities=p:GetNumCities(),units=p:GetNumUnits(),research=n,research_type=r and r.Type or nil}

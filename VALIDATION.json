@@ -1,0 +1,58 @@
+{
+  "scope": "Static and mocked verification of the cleaned publication copy; no new Civ V actions or DLL compilation.",
+  "privacy_and_packaging": {
+    "status": "PASS",
+    "checks": [
+      "manifest hashes",
+      "relative Markdown links",
+      "UTF-8 text only",
+      "1 MiB per-file budget",
+      "excluded artifact patterns",
+      "personal home paths",
+      "credential formats",
+      "account metadata",
+      "email addresses",
+      "exact locally configured relay token absent",
+      "personal local alias absent"
+    ]
+  },
+  "source_preservation": {
+    "status": "PASS",
+    "original_files_checked": 255
+  },
+  "runtime_helper_mock_suite": {
+    "status": "PASS",
+    "tests": 142,
+    "command": "python3 -m unittest discover -s civ5/projects/civ5-live/tests -v"
+  },
+  "source_validator": {
+    "status": "STATIC_VALIDATED",
+    "recipes": 90,
+    "lua_templates": 77,
+    "lua51_compilation": "passed",
+    "source_revision": "7307aefdf985a4f401a7996a896283557b896e2b",
+    "scope_limit": "Uses the existing external source corpus and installed skill files. The export independently checks its copied links and manifest. External source files are not included."
+  },
+  "relay_mock_suite": {
+    "status": "PARTIAL",
+    "tests_passed": 50,
+    "blocked_class": "test_vp_test_relay.RelayTests",
+    "reason": "Sandbox denies creation of the local HTTP server socket (PermissionError, operation not permitted).",
+    "working_directory": "civ5/projects/vp-test-relay",
+    "command": "python3 -m unittest discover -s tests -v"
+  },
+  "installer": {
+    "status": "PASS",
+    "checks": [
+      "plan writes nothing",
+      "allowlisted apply",
+      "idempotence",
+      "conflict prevents all writes",
+      "explicit overwrite",
+      "symlink rejection"
+    ]
+  },
+  "dll_compilation": "NOT_TESTED",
+  "fresh_gameplay_runtime": "NOT_TESTED",
+  "historical_runtime_evidence": "Retains original per-recipe scope and limitations; publication normalization does not rerun or expand that evidence."
+}

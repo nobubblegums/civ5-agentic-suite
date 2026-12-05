@@ -1,0 +1,120 @@
+{
+  "classification": "RETAINED_PRIOR_OBSERVATION",
+  "date": "2026-11-16",
+  "new_helper_runtime_status": "NOT_TESTED",
+  "scope": "Historical VP 5.4.8/EUI + Envoy Rework session, Civ V 1.0.3.279. No installed Lua/DLL byte identity established. This task did not run gameplay.",
+  "original_report": {
+    "path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-live-testing.md",
+    "sha256": "59d12475bc46f78d248d2c29ca52eb82a9093bbc9907986fcb8818f99f65ba2a"
+  },
+  "sequence": "End Turn at 107 was acknowledged once. Child report/script records OnButton1() in DiscussionDialog state 247 (accept friendship), followed by a wait timeout. Root retained inspection then showed a button-free Fantastic. acknowledgement. Accepted report records normal Back resolution; root-close shows hidden=true and root-turn shows 108. No second End Turn.",
+  "caveats": [
+    "The initial before.json contains expected_text but omits button1_text; raw GridButton.GetText did not preserve the actual label. New inspection reads Button1Label/Button2Label instead.",
+    "The raw close result does not include callback text. OnBack is supported by the accepted report and current source, not a preserved root-dispatch script.",
+    "No prior evidence tests the new decline recipe or a separate LeaderHeadRoot Goodbye helper. OnButton1 acceptance is consequential and is deliberately not exposed."
+  ],
+  "records": [
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/before.json",
+      "sha256": "0c347bd004f42563eafd7cac2e686d291cff204e6ad18bc4181f5722a5c3ced8",
+      "data": {
+        "expected_text": "Yes, let us work together.",
+        "context_hidden": false,
+        "button1_hidden": false,
+        "button1_disabled": false,
+        "context_id": "DiscussionDialog"
+      }
+    },
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/after.json",
+      "sha256": "2e6e84dd5eb2c185427c3086fc17ce6d647a9c861f65ee5292705d2e8aebad0b",
+      "data": {
+        "player": {
+          "capital": {
+            "id": 1043,
+            "name": "Honolulu"
+          },
+          "turn_active": false,
+          "alive": true,
+          "gold": 107,
+          "id": 0,
+          "human": true,
+          "cities": 3,
+          "gold_times100": 10770
+        },
+        "vp_gold_api": true,
+        "turn": 107,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/followup_before.json",
+      "sha256": "7ec4cccb4412a9c12cae3faaf7f753667d25a1242f1e79f773d99cd22e389ee3",
+      "data": {
+        "leader_root": {
+          "back_hidden": false,
+          "context_hidden": true,
+          "back_text": "Goodbye",
+          "back_disabled": false,
+          "context_id": "LeaderHeadRoot"
+        },
+        "discussion_dialog": {
+          "context_hidden": false,
+          "context_id": "DiscussionDialog"
+        }
+      }
+    },
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/root-inspect.json",
+      "sha256": "277251d03bbc07f1beeefc3fff89c81eee81abb953aab3d15bfa5ea90bfa6401",
+      "data": {
+        "success": true,
+        "result": {
+          "controls": {
+            "BackButton": {
+              "hidden": false,
+              "disabled": false
+            },
+            "LeaderSpeech": {
+              "text": "Fantastic.",
+              "hidden": false,
+              "disabled": false
+            },
+            "Button2": {
+              "hidden": true,
+              "disabled": false
+            },
+            "Button1": {
+              "hidden": true,
+              "disabled": false
+            }
+          },
+          "onback": "function",
+          "hidden": false,
+          "turn": 107
+        }
+      }
+    },
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/root-close.json",
+      "sha256": "4fcee14ea0f16669908244c714808da287e350523dcf822b7172590757e8accd",
+      "data": {
+        "success": true,
+        "result": {
+          "hidden": true,
+          "turn": 107
+        }
+      }
+    },
+    {
+      "original_path": "~/civ5/docs/handoffs/2026-11-16-envoy-rework-evidence/dialogue/root-turn.json",
+      "sha256": "5ddbe3681f0841cdaf0ea47573c3dbd50a3deb3f2318abbda0a291c53cd9923a",
+      "data": {
+        "active_player": 0,
+        "turn": 108
+      }
+    }
+  ]
+}

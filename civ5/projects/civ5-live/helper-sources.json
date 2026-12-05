@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "scope": "Focused snapshot reuse; no external runtime/framework dependency. License labels describe the inspected local files, not legal advice.",
+  "repositories": {
+    "civ5_mcp": {
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "mode": "ADAPTED_WITH_NOTICE",
+      "selected": [
+        {
+          "path": "bridge/src/Civ5MCP_GameState.lua",
+          "symbols": [
+            "function Civ5MCP.GetInfoByPlayer",
+            "function Civ5MCP.GetCitiesByPlayer",
+            "function Civ5MCP.GetUnits",
+            "function Civ5MCP.GetCityPlots",
+            "function Civ5MCP.GetTechInfoByPlayer",
+            "function Civ5MCP.GetGameState"
+          ],
+          "sha256": "49c3e4086a2b76479ce1fb8fdcbc512a56f19672b5a56f2e4476c42b2ac4d15b"
+        }
+      ],
+      "assumptions": [
+        "Global Civ5MCP/MapUtilities/SQLite bridge removed.",
+        "Original human-only/fog policy removed: explicit debug snapshots may expose hidden state.",
+        "Use exact VP hundredths; add IDs, bounded pages and deterministic order.",
+        "GetSpecialistCount() requires a specialist ID in current VP; use GetTotalSpecialistCount().",
+        "Original visible-plot loop dereferences a possibly nil plot before checking it; not imported."
+      ],
+      "root": "civ5_mcp",
+      "license_sha256": "1779ae47a3c88038a2e9dab5c502b9facf33182935ceb8b1bdbf708c2d4ceaaa",
+      "revision": "91ac3ca81aa08573233e68fcdb0cb35720b8ee96",
+      "origin": "https://github.com/corytodd/civ5-mcp"
+    },
+    "linux_mcp": {
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "mode": "ADAPTED_WITH_NOTICE",
+      "selected": [
+        {
+          "path": "harness/lua/runtime/city_views.lua",
+          "symbols": [
+            "function H.cities",
+            "local function production_turns_and_note"
+          ],
+          "sha256": "508a87e083c75916b5a18ed2f3837cfeee9ded35dd7c0bbac514148c0b1073b8"
+        },
+        {
+          "path": "harness/lua/runtime/units.lua",
+          "symbols": [
+            "function H.units",
+            "function H.unit_promotions"
+          ],
+          "sha256": "14b3127131e20efde4fe57fa1f71f11d6d1d599147edf0e97bc6a500204c4d1a"
+        },
+        {
+          "path": "harness/lua/runtime/empire.lua",
+          "symbols": [
+            "function H.player_summary",
+            "local function resource_amounts"
+          ],
+          "sha256": "210856e6c13a3751e09c77ad6fdd8c3944a2cec6968d3c3156d242b70e7043ad"
+        },
+        {
+          "path": "harness/lua/runtime/research.lua",
+          "symbols": [
+            "if p:CanResearch(id) then"
+          ],
+          "sha256": "6dbe83838f5e32a05dcd93811a18c83a11f11ad39e4ebb2c550c7ad8b6c10249"
+        },
+        {
+          "path": "harness/lua/runtime/production.lua",
+          "symbols": [
+            "function H.available_production"
+          ],
+          "sha256": "5e936703b56124de7536432679de7d7c259a19deec3b0469748309e4883e1757"
+        }
+      ],
+      "assumptions": [
+        "Remove H/H._ns manifest/bootstrap and Linux/MP/seat selection.",
+        "Preserve growth and production sentinel handling; current VP food rate is net food after consumption/growth effects.",
+        "Use full Type strings, exact XP, movement raw units plus denominator; no abbreviated keys or guessed missing-getter zeroes.",
+        "No global runtime injection, pcall swallowing missing APIs or agent decision policy.",
+        "Operator legality helpers adapt only native CanResearch/CanConstruct/CanCreate/CanTrain filters; retain full Types and explicit city IDs, remove purchase policy, tooltip parsing and prerequisite explanations. Unit-action reconstruction was reviewed but not copied: current VP UnitPanel selected-unit semantics are used."
+      ],
+      "root": "linux_mcp",
+      "license_sha256": "25cd621336fa951b9ce2ca3544207ceceb996cc77d5e3598867cc826f87342de",
+      "revision": "63a25badfe67ece575fa3390edf6a07a85f237a1",
+      "origin": "https://gitlab.com/Tyler-Meador/civ-v-linux-mcp.git"
+    },
+    "deorum": {
+      "license": "CC-BY-NC-SA-4.0",
+      "license_file": "LICENSE.md",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "selected": [
+        {
+          "path": "mcp-server/lua/get-city-information.lua",
+          "symbols": [
+            "local function getProductionName",
+            "Key = city:GetID()"
+          ],
+          "sha256": "08987f4ec2af384cfcadfed796f1c4c493d7505d7d303ff677e948b7cbcbbb33"
+        },
+        {
+          "path": "mcp-server/lua/summarize-units.lua",
+          "symbols": [
+            "local unitsByOwner = {}"
+          ],
+          "sha256": "a6d7f27276a774d663740c5c54ea3c36c1e99852b53fd76e9c1fd0444a101da4"
+        }
+      ],
+      "assumptions": [
+        "City production-kind and HP patterns useful, but clean MIT equivalents already solve the chosen capabilities.",
+        "Do not import createFunction/MutableKnowledge, AI grouping, spy visibility or agent-specific DLL methods.",
+        "No VD code or adapted expression copied into these new helpers."
+      ],
+      "root": "deorum",
+      "license_sha256": "49ffe3c8a047211ccbebad625832a63788fd8b0cfe329ac95dd8d5fe44b8cbf9",
+      "revision": "e2d1cf2c2a32c3b469da04147b446122cf3edea2",
+      "origin": "https://github.com/vox-deorum/vox-deorum.git"
+    },
+    "vern": {
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "selected": [
+        {
+          "path": "autoplay/runner/state.py",
+          "symbols": [
+            "def snapshot(self)"
+          ],
+          "sha256": "2af580a3ccb3e0570d0c076d610043908c50af336849c61382153c11fa53d80d"
+        },
+        {
+          "path": "autoplay/runner/civ_io.py",
+          "symbols": [
+            "def read_current_turn(",
+            "def read_current_turn_sqlite("
+          ],
+          "sha256": "fb29206ebd9dc841eb87f8c67f261e1d849a15ae526cfabfc0b4e1c41609802f"
+        }
+      ],
+      "assumptions": [
+        "Process/heartbeat snapshot is not a Civ V Lua snapshot.",
+        "CSV/SQLite turn readers need Windows log/cache access beyond the current whitelist; not imported.",
+        "Retain explicit progress observations conceptually; do not add file harvesting, patching or process access."
+      ],
+      "root": "vern",
+      "license_sha256": "bf656936e09fd66dcec31125239bf6227832fe6a537a20170d4c99756ea7c435",
+      "revision": "97c88651d6b8a72bce37d55abcfd622fa3c15642",
+      "origin": "https://github.com/artemigkh/Verns-Civ5-VP-Toolkit"
+    },
+    "ige": {
+      "license": "GPL-3.0 (source headers)",
+      "license_file": "IGE_API_All.lua",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "selected": [
+        {
+          "path": "IGE_API_Terrain.lua",
+          "symbols": [
+            "function BackupPlot",
+            "function RestorePlot"
+          ],
+          "sha256": "8e786764869d74edadcd0f690dc431a87f893f075b8dfe89fc0b5c8e2d1d266d"
+        },
+        {
+          "path": "IGE_API_Data.lua",
+          "symbols": [
+            "function SetUnitsData"
+          ],
+          "sha256": "6d68042bebf5c40cd393238de94bfef1569262bbf56f92f9430905c3f34e7579"
+        },
+        {
+          "path": "Panels/IGE_CitiesPanel.lua",
+          "symbols": [
+            "local function UpdateCityUI"
+          ],
+          "sha256": "16f1d0e4da20a5c0355887c0396294879e3fcdef13746960aa29966c436fb00c"
+        }
+      ],
+      "assumptions": [
+        "IGE requires its own controls/current selection/IGE globals; no UI framework imported.",
+        "Existing scenario recipes already cover useful mutations. Terrain backup is incomplete for whole-game rollback.",
+        "No new IGE code copied; full GPL license file not supplied in this folder, but explicit GPLv3 notices are present."
+      ],
+      "root": "ige",
+      "license_sha256": "32e818103dc36eba50fbaaf4b55f72e9a2adf7bf689ee66c7bfecacf7712de27",
+      "revision": "local mod version 46",
+      "origin": "Local supplied IGE+ v46; authors DonQuiche and N.Core in modinfo"
+    }
+  }
+}

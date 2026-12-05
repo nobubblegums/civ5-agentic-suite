@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-16",
+  "repository": "~/civ5/projects/civ5-live",
+  "attempts": [
+    {
+      "command": "python3 civ5_live.py health --compact",
+      "sandbox": "default",
+      "stdout": "Cannot open netlink socket: Operation not permitted\n{\"success\": false, \"error\": {\"code\": \"HOST_DISCOVERY_FAILED\", \"message\": \"Cannot discover the Windows host from the WSL default route\", \"details\": null}}",
+      "exit_code": null
+    },
+    {
+      "command": "python3 civ5_live.py health --compact",
+      "sandbox": "require_escalated",
+      "stdout": "{\n  \"relay\": \"ok\",\n  \"backend\": \"firetuner\",\n  \"firetuner\": {\n    \"connected\": true,\n    \"session_ready\": true,\n    \"ingame_available\": false\n  }\n}",
+      "exit_code": null
+    },
+    {
+      "command": "python3 civ5_live.py start-modded --timeout 120",
+      "sandbox": "require_escalated",
+      "justification": "May I use the authenticated relay to start the authorized disposable single-player CP/VP fixture?",
+      "functions_exec_capture": "The JavaScript called text(r.output) only; it did not emit exit_code or session_id. functions.exec yielded `Script running with cell ID g25:10` after about 31 seconds. functions.wait then returned `Script completed` with no output. Therefore stdout/stderr, exit code, and any nested exec_command session_id were not captured; the outer functions.exec cell_id was g25:10.",
+      "retry": false
+    },
+    {
+      "command": "python3 civ5_live.py health --compact",
+      "sandbox": "require_escalated",
+      "stdout": "{\n  \"relay\": \"ok\",\n  \"backend\": \"firetuner\",\n  \"firetuner\": {\n    \"connected\": true,\n    \"session_ready\": true,\n    \"ingame_available\": false\n  }\n}",
+      "exit_code": null
+    },
+    {
+      "command": "python3 civ5_live.py states",
+      "sandbox": "require_escalated",
+      "stdout_summary": "backend=firetuner, connected=true, session_ready=true. Reported state inventory included Main State (0), Automation Monitor (2), ToolTips (3), LegalScreen (4), OptionsMenu (5), LoadMenu (6), LoadTutorial (7), setup states, InstalledPanel, CustomMod, ModsSinglePlayer, ModsMenu, ModsBrowser, EULA, MainMenu, FrontEndPopup, ExitConfirm, ContentSwitch, and FrontEnd. default_state={name:InGame, available:false, count:0, ambiguous:false, state_id:null}; last_error=null. This is the literal output's state inventory summary; see the immediately following full health output for refreshed current IDs and exact status.",
+      "exit_code": null
+    },
+    {
+      "command": "python3 civ5_live.py game status",
+      "sandbox": "require_escalated",
+      "stdout": "{\n  \"game\": \"civilization-v\",\n  \"configured\": true,\n  \"running\": true,\n  \"starting\": false,\n  \"operation\": \"idle\",\n  \"last_error\": null,\n  \"firetuner\": {\n    \"connected\": true,\n    \"ready\": true,\n    \"ingame_available\": false\n  }\n}",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 civ5_live.py health",
+      "sandbox": "require_escalated",
+      "stdout": "{\n  \"relay\": \"ok\",\n  \"backend\": \"firetuner\",\n  \"bridge\": {\n    \"reachable\": false,\n    \"dll_connected\": null\n  },\n  \"log_directory\": {\n    \"exists\": true\n  },\n  \"logs\": {\n    \"lua\": true,\n    \"database\": true,\n    \"xml\": true,\n    \"connection\": false,\n    \"connection-pipe\": false\n  },\n  \"firetuner\": {\n    \"connected\": true,\n    \"session_ready\": true,\n    \"ready\": false,\n    \"default_state_name\": \"InGame\",\n    \"default_state_available\": false,\n    \"default_state_count\": 0,\n    \"default_state_ambiguous\": false,\n    \"default_state_id\": null,\n    \"state_id\": null,\n    \"state_name\": null,\n    \"states\": [\n      {\n        \"id\": 0,\n        \"name\": \"Main State\"\n      },\n      {\n        \"id\": 2,\n        \"name\": \"Automation Monitor\"\n      },\n      {\n        \"id\": 49,\n        \"name\": \"ToolTips\"\n      },\n      {\n        \"id\": 50,\n        \"name\": \"VPUI_loader\"\n      },\n      {\n        \"id\": 51,\n        \"name\": \"LegalScreen\"\n      },\n      {\n        \"id\": 52,\n        \"name\": \"OptionsMenu\"\n      },\n      {\n        \"id\": 53,\n        \"name\": \"LoadMenu\"\n      },\n      {\n        \"id\": 54,\n        \"name\": \"LoadTutorial\"\n      },\n      {\n        \"id\": 55,\n        \"name\": \"SelectCivilization\"\n      },\n      {\n        \"id\": 56,\n        \"name\": \"SelectGameSpeed\"\n      },\n      {\n        \"id\": 57,\n        \"name\": \"SelectDifficulty\"\n      },\n      {\n        \"id\": 58,\n        \"name\": \"SelectMapType\"\n      },\n      {\n        \"id\": 59,\n        \"name\": \"SelectMapSize\"\n      },\n      {\n        \"id\": 60,\n        \"name\": \"SetCivNames\"\n      },\n      {\n        \"id\": 61,\n        \"name\": \"GameSetupScreen\"\n      },\n      {\n        \"id\": 62,\n        \"name\": \"ScenariosMenu\"\n      },\n      {\n        \"id\": 63,\n        \"name\": \"SinglePlayer\"\n      },\n      {\n        \"id\": 64,\n        \"name\": \"MultiplayerSelect\"\n      },\n      {\n        \"id\": 65,\n        \"name\": \"InstalledPanel\"\n      },\n      {\n        \"id\": 66,\n        \"name\": \"SelectCivilization\"\n      },\n      {\n        \"id\": 67,\n        \"name\": \"SelectGameSpeed\"\n      },\n      {\n        \"id\": 68,\n        \"name\": \"SelectDifficulty\"\n      },\n      {\n        \"id\": 69,\n        \"name\": \"SelectMapType\"\n      },\n      {\n        \"id\": 70,\n        \"name\": \"SelectMapSize\"\n      },\n      {\n        \"id\": 71,\n        \"name\": \"SetCivNames\"\n      },\n      {\n        \"id\": 72,\n        \"name\": \"GameSetupScreen\"\n      },\n      {\n        \"id\": 73,\n        \"name\": \"SelectCivilization\"\n      },\n      {\n        \"id\": 74,\n        \"name\": \"SelectGameSpeed\"\n      },\n      {\n        \"id\": 75,\n        \"name\": \"SelectDifficulty\"\n      },\n      {\n        \"id\": 76,\n        \"name\": \"SelectMapType\"\n      },\n      {\n        \"id\": 77,\n        \"name\": \"SelectMapSize\"\n      },\n      {\n        \"id\": 78,\n        \"name\": \"SetCivNames\"\n      },\n      {\n        \"id\": 79,\n        \"name\": \"GameSetupScreen\"\n      },\n      {\n        \"id\": 80,\n        \"name\": \"CustomMod\"\n      },\n      {\n        \"id\": 81,\n        \"name\": \"LoadMenu\"\n      },\n      {\n        \"id\": 82,\n        \"name\": \"ModsSinglePlayer\"\n      },\n      {\n        \"id\": 83,\n        \"name\": \"ModsMultiplayer\"\n      },\n      {\n        \"id\": 84,\n        \"name\": \"ModsMenu\"\n      },\n      {\n        \"id\": 85,\n        \"name\": \"ModsBrowser\"\n      },\n      {\n        \"id\": 86,\n        \"name\": \"EULA\"\n      },\n      {\n        \"id\": 87,\n        \"name\": \"OtherMenu\"\n      },\n      {\n        \"id\": 88,\n        \"name\": \"JoiningRoom\"\n      },\n      {\n        \"id\": 89,\n        \"name\": \"PremiumContentMenu\"\n      },\n      {\n        \"id\": 90,\n        \"name\": \"DedicatedServer\"\n      },\n      {\n        \"id\": 91,\n        \"name\": \"MainMenu\"\n      },\n      {\n        \"id\": 92,\n        \"name\": \"FrontEndPopup\"\n      },\n      {\n        \"id\": 93,\n        \"name\": \"ExitConfirm\"\n      },\n      {\n        \"id\": 94,\n        \"name\": \"ContentSwitch\"\n      },\n      {\n        \"id\": 95,\n        \"name\": \"FrontEnd\"\n      }\n    ],\n    \"app\": \"[redacted: Windows installation path and application developer names; irrelevant to readiness]\",\n    \"closing\": false,\n    \"last_error\": null,\n    \"last_event\": \"LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...\",\n    \"unsolicited_frames\": 113\n  }\n}",
+      "exit_code": 0
+    }
+  ],
+  "not_obtained": [
+    "runtime identity",
+    "activated VP metadata",
+    "baseline snapshot",
+    "Lua log cursor",
+    "current player/object/plot reads",
+    "scenario writes and independent postconditions"
+  ],
+  "sanitization": "Before publication, normalized the repository home path and redacted the full-health firetuner.app string (installation path/application developer names). Readiness, state IDs, errors and startup capture limits are preserved. No token values were found."
+}

@@ -1,0 +1,231 @@
+{
+  "date": "2026-10-26",
+  "baseline": {
+    "log": "lua",
+    "cursor": 76230,
+    "reset": false
+  },
+  "baseline_command": "logs lua --cursor-only",
+  "operations": [
+    {
+      "args": [
+        "run",
+        "identity"
+      ],
+      "returncode": 0,
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          }
+        ]
+      }
+    },
+    {
+      "args": [
+        "run",
+        "snapshot"
+      ],
+      "returncode": 0,
+      "result": {
+        "player": {
+          "capital": {
+            "id": 1032,
+            "name": "Attila's Court"
+          },
+          "turn_active": true,
+          "alive": true,
+          "gold": 6,
+          "id": 0,
+          "human": true,
+          "cities": 1,
+          "gold_times100": 600
+        },
+        "vp_gold_api": true,
+        "turn": 1,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "args": [
+        "run",
+        "turn.blocking"
+      ],
+      "returncode": 0,
+      "result": {
+        "city_screen": false,
+        "notification_index": -1,
+        "turn_active": true,
+        "turn": 1,
+        "player": 0,
+        "blocking_name": "ENDTURN_BLOCKING_UNITS",
+        "ui_can_end": false,
+        "can_end": false,
+        "blocking_type": 3
+      }
+    },
+    {
+      "args": [
+        "run",
+        "turn.units-skip"
+      ],
+      "returncode": 0,
+      "result": {
+        "player": 0,
+        "linked_only": false,
+        "mission": "MISSION_SKIP",
+        "units": [
+          {
+            "id": 1002,
+            "type": "UNIT_WARRIOR",
+            "moves": 120
+          },
+          {
+            "id": 1003,
+            "type": "UNIT_WARRIOR",
+            "moves": 120
+          },
+          {
+            "id": 1004,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "moves": 180
+          }
+        ],
+        "turn": 1
+      }
+    },
+    {
+      "args": [
+        "run",
+        "turn.blocking"
+      ],
+      "returncode": 0,
+      "result": {
+        "city_screen": false,
+        "notification_index": -1,
+        "turn_active": true,
+        "turn": 1,
+        "player": 0,
+        "blocking_name": "NO_ENDTURN_BLOCKING_TYPE",
+        "ui_can_end": true,
+        "can_end": true,
+        "blocking_type": -1
+      }
+    },
+    {
+      "args": [
+        "run",
+        "snapshot"
+      ],
+      "returncode": 0,
+      "result": {
+        "player": {
+          "capital": {
+            "id": 1032,
+            "name": "Attila's Court"
+          },
+          "turn_active": true,
+          "alive": true,
+          "gold": 6,
+          "id": 0,
+          "human": true,
+          "cities": 1,
+          "gold_times100": 600
+        },
+        "vp_gold_api": true,
+        "turn": 1,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "args": [
+        "logs",
+        "lua",
+        "--cursor",
+        "76230"
+      ],
+      "returncode": 0,
+      "result": {
+        "log": "lua",
+        "cursor": 78064,
+        "reset": false,
+        "text": "[695873.031] InGame: @@HJ@@{\"dll_guid\":\"BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B\",\"engine\":\"1.0.3.279 (403694)\",\"mods\":[{\"id\":\"d1b6328c-ff44-4b0d-aad7-c657f83610cd\",\"teaser\":\"(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V\",\"version\":151,\"name\":\"(1) Community Patch\"},{\"id\":\"8411a7a8-dad3-4622-a18e-fcc18324c799\",\"teaser\":\"(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World\",\"version\":17,\"name\":\"(2) Vox Populi\"},{\"id\":\"24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2\",\"teaser\":\"(5.4.8) Vox Populi Compatibility and LUA (EUI Version)\",\"version\":1,\"name\":\"(3a) VP - EUI Compatibility Files\"}]}\r\n[695875.218] InGame: @@HJ@@{\"player\":{\"capital\":{\"id\":1032,\"name\":\"Attila's Court\"},\"turn_active\":true,\"alive\":true,\"gold\":6,\"id\":0,\"human\":true,\"cities\":1,\"gold_times100\":600},\"vp_gold_api\":true,\"turn\":1,\"pause_player\":-1,\"active_player\":0,\"ready\":true}\r\n[695877.375] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":-1,\"turn_active\":true,\"turn\":1,\"player\":0,\"blocking_name\":\"ENDTURN_BLOCKING_UNITS\",\"ui_can_end\":false,\"can_end\":false,\"blocking_type\":3}\r\n[695879.546] InGame: @@HJ@@{\"player\":0,\"linked_only\":false,\"mission\":\"MISSION_SKIP\",\"units\":[{\"id\":1002,\"type\":\"UNIT_WARRIOR\",\"moves\":120},{\"id\":1003,\"type\":\"UNIT_WARRIOR\",\"moves\":120},{\"id\":1004,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"moves\":180}],\"turn\":1}\r\n[695881.718] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":-1,\"turn_active\":true,\"turn\":1,\"player\":0,\"blocking_name\":\"NO_ENDTURN_BLOCKING_TYPE\",\"ui_can_end\":true,\"can_end\":true,\"blocking_type\":-1}\r\n[695883.875] InGame: @@HJ@@{\"player\":{\"capital\":{\"id\":1032,\"name\":\"Attila's Court\"},\"turn_active\":true,\"alive\":true,\"gold\":6,\"id\":0,\"human\":true,\"cities\":1,\"gold_times100\":600},\"vp_gold_api\":true,\"turn\":1,\"pause_player\":-1,\"active_player\":0,\"ready\":true}\r\n"
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "cursor baseline has no body",
+      "passed": true
+    },
+    {
+      "name": "CityView is closed before ready-unit handling",
+      "passed": true
+    },
+    {
+      "name": "skip independently clears units blocker",
+      "passed": true
+    },
+    {
+      "name": "smoke does not advance the turn",
+      "passed": true
+    },
+    {
+      "name": "incremental log content and cursor still returned",
+      "passed": true
+    },
+    {
+      "name": "known recipes invoked directly without catalog discovery",
+      "passed": true
+    },
+    {
+      "name": "one incremental log read",
+      "passed": true
+    }
+  ],
+  "blocker_before": {
+    "city_screen": false,
+    "notification_index": -1,
+    "turn_active": true,
+    "turn": 1,
+    "player": 0,
+    "blocking_name": "ENDTURN_BLOCKING_UNITS",
+    "ui_can_end": false,
+    "can_end": false,
+    "blocking_type": 3
+  },
+  "cityview_branch": "NOT_TESTED: CityView already closed; not opened artificially.",
+  "blocker_after": {
+    "city_screen": false,
+    "notification_index": -1,
+    "turn_active": true,
+    "turn": 1,
+    "player": 0,
+    "blocking_name": "NO_ENDTURN_BLOCKING_TYPE",
+    "ui_can_end": true,
+    "can_end": true,
+    "blocking_type": -1
+  },
+  "status": "RUNTIME_TESTED"
+}

@@ -1,0 +1,45 @@
+{
+  "task": "IGE+ scenario-setup extraction",
+  "consistency": {
+    "status": "STATIC_VALIDATED",
+    "recipes": 53,
+    "lua_templates": 44,
+    "source_revision": "7307aefdf985a4f401a7996a896283557b896e2b",
+    "lua51_compilation": "NOT_TESTED: luac5.1 unavailable",
+    "problems": []
+  },
+  "helper_tests": {
+    "passed": true,
+    "output": "----------------------------------------------------------------------\nRan 26 tests in 0.012s\n\nOK"
+  },
+  "python_compilation": {
+    "passed": true,
+    "output": ""
+  },
+  "scenario_setup": [
+    "scenario.unit.spawn",
+    "scenario.tech.set",
+    "scenario.building.set",
+    "scenario.city.found",
+    "scenario.city.population",
+    "scenario.unit.heal",
+    "scenario.city.heal",
+    "scenario.unit.moves",
+    "scenario.unit.attacks",
+    "scenario.unit.xp",
+    "scenario.unit.promotion",
+    "scenario.plot.terrain",
+    "scenario.plot.feature",
+    "scenario.plot.resource"
+  ],
+  "state_observations": [
+    "scenario.unit.inspect",
+    "scenario.city.inspect",
+    "scenario.tech.inspect",
+    "scenario.building.inspect",
+    "scenario.plot.inspect"
+  ],
+  "live_runtime": "NOT_TESTED: no live queries or mutations performed for this task",
+  "ige_runtime_dependency": false,
+  "vp_source_modified": false
+}

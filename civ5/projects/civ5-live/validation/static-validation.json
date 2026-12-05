@@ -1,0 +1,61 @@
+{
+  "consistency": {
+    "status": "STATIC_VALIDATED",
+    "recipes": 34,
+    "lua_templates": 25,
+    "source_revision": "7307aefdf985a4f401a7996a896283557b896e2b",
+    "lua51_compilation": "NOT_TESTED: luac5.1 unavailable",
+    "problems": []
+  },
+  "skills": [
+    {
+      "skill": "vp-live-test",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "civ5-lua-research",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "civ5-runtime-control",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "vp-audit",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "vp-db-validation",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "vp-final-verification",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "vp-modmod",
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "skill": "vp-upstream-change",
+      "passed": true,
+      "output": "Skill is valid!"
+    }
+  ],
+  "helper_tests": {
+    "passed": true,
+    "output": "----------------------------------------------------------------------\nRan 18 tests in 0.005s\n\nOK"
+  },
+  "python_compilation": {
+    "passed": true,
+    "output": ""
+  },
+  "windows_runtime": "See runtime-validation.json; interrupted acceptance is not marked passed."
+}

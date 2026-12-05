@@ -1,0 +1,5 @@
+[
+  {"recipe":"snapshot"},
+  {"recipe":"snapshot.units"},
+  {"recipe":"scenario.unit.inspect","params":{"player":0,"unit":1002,"promotions":true}}
+]

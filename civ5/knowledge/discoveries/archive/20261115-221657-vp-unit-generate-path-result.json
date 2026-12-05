@@ -1,0 +1,20 @@
+{
+  "id": "20261115-221657-vp-unit-generate-path-result",
+  "profile": "VP 5.4.8 source; not runtime-tested",
+  "category": "api_contract",
+  "claim": "VP registers Unit:GeneratePath(destinationPlot, maxTurns) and implements it through GC.GetPathFinder().GetPath using the unit's current coordinates, MOVEFLAG_IGNORE_STACKING_SELF and TC_UI. It returns a one-based table of nodes with X, Y, RemainingMovement, Turn, Flags, Invisible and AdjInvisible fields; Flags is written as zero and visibility fields are derived. It is not the base SDK NYI stub, and it does not issue a movement mission. Source inspection alone does not prove live path legality, failure interpretation, or a safe movement operator; validate a bounded live query first.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE by the coordinator in ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/Lua/CvLuaUnit.cpp: Method(GeneratePath) registration and full CvLuaUnit::lGeneratePath implementation construct the path-node table and return it. The child's NYI conclusion came from an inappropriate SDK reference; this VP-specific contract was not live-tested."
+    }
+  ],
+  "candidate_destination": "~/civ5/projects/civ5-live/recipes.json",
+  "review": {
+    "state": "PROMOTED",
+    "note": "Verified against pinned VP 5.4.8 bindings/registration and relevant native implementation. Promoted as a source-only reference with research-only dispatch and NOT_TESTED runtime status. No live probe or movement/production action was performed.",
+    "promoted_destination": "~/civ5/projects/civ5-live/recipes.json (unit.generate-path)",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

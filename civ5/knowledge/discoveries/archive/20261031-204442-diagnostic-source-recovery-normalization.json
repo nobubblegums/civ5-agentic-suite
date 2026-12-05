@@ -1,0 +1,20 @@
+{
+  "id": "20261031-204442-diagnostic-source-recovery-normalization",
+  "profile": "VP 5.4.8 / Task 2U static diagnostic source-recovery tooling",
+  "category": "failure_mode",
+  "claim": "A diagnostic source-recovery check that normalizes outer condition parentheses, arbitrary single-statement braces or scalar ++/-- forms can pass while abandoned wrapper-instrumentation residue remains in the VP baseline diff. Preserve those tokens when comparing recovered native code; recover only explicitly identified diagnostic transformations. Include negative controls for redundant outer grouping and added braces as well as precedence-changing regrouping. Token recovery remains static evidence, not DLL/runtime validation.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "Task 2U cleanup against VP 5.4.8 base 7307aefdf985a4f401a7996a896283557b896e2b: scratch/task-2u-validation/source-shape-preimage/source_safety.py normalized outer if/while groups, and whole_source_safety.py normalized arbitrary single-statement blocks. The source audit found surviving wrapper parentheses and unnecessary braces despite earlier checks. Current source_safety.py/whole_source_safety.py preserve grouping; grouping_validation.py now rejects those mutations and scalar-form changes. The complete static/synthetic runner passes; docs/handoffs/task-2u-source-shape-cleanup.md records scope. The existing vp-final-verification skill requires diff/minimality review but does not specify this recovery-check limitation."
+    }
+  ],
+  "candidate_destination": "~/.codex/skills/vp-final-verification/SKILL.md",
+  "review": {
+    "state": "PROMOTED",
+    "reviewed_at": "2026-10-31T21:18:02Z",
+    "note": "Inspected historical source-shape-preimage normalization and current recovery/negative-control implementations. Re-ran source_safety.py, whole_source_safety.py (21 participating CPP files with the explicit MilitarySummary exception), and grouping_validation.py using python3 -B: all passed. Isolated in-memory witnesses confirm old canonicalization hides redundant outer parentheses, single-statement braces and scalar -- versus -=1 while current comparison preserves them. Added a conditional diagnostic-recovery rule to the existing final-verification skill; no new framework. Skill validator and whitespace checks pass. This establishes a static source/minimality limitation, not DLL/runtime correctness.",
+    "promoted_destination": "~/.codex/skills/vp-final-verification/SKILL.md"
+  }
+}

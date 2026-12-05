@@ -1,0 +1,33 @@
+{
+  "classification": "SCENARIO_SETUP",
+  "action": {
+    "before": {
+      "used": 0,
+      "total": 0
+    },
+    "expected": {
+      "player": 0,
+      "resource": "RESOURCE_PAPER",
+      "available": 2,
+      "used": 0,
+      "total": 2,
+      "resource_id": 56,
+      "turn": 0
+    },
+    "observe": {
+      "resource": "RESOURCE_PAPER",
+      "player": 0
+    }
+  },
+  "observed": {
+    "player": 0,
+    "resource": "RESOURCE_PAPER",
+    "available": 2,
+    "used": 0,
+    "total": 2,
+    "resource_id": 56,
+    "turn": 0
+  },
+  "warning": "Direct scenario event-balance change bypasses resource generation, connection, buildings and trades. Does not place a resource on a plot or prove gameplay capacity can be earned.",
+  "rollback": "Never automatically retry or reverse. An inverse delta would not restore highest-resource history, instant yields, monopolies/corporations, siphoning or mod effects; discard the fixture."
+}

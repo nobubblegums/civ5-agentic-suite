@@ -1,0 +1,5196 @@
+{
+  "audit": "audit-20261102-task3a",
+  "note": "Documentation site families; not proof of implemented hooks. Grouped suboperations and runtime gate policy follow specification section13. Numeric source sites are not the current persisted site field.",
+  "sites": [
+    {
+      "site": "b001",
+      "catalog": "building-sanity.md",
+      "catalogLine": 9,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b002",
+      "catalog": "building-sanity.md",
+      "catalogLine": 10,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b003",
+      "catalog": "building-sanity.md",
+      "catalogLine": 11,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b004",
+      "catalog": "building-sanity.md",
+      "catalogLine": 12,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b005",
+      "catalog": "building-sanity.md",
+      "catalogLine": 13,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b006",
+      "catalog": "building-sanity.md",
+      "catalogLine": 14,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b007",
+      "catalog": "building-sanity.md",
+      "catalogLine": 15,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b008",
+      "catalog": "building-sanity.md",
+      "catalogLine": 16,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b009",
+      "catalog": "building-sanity.md",
+      "catalogLine": 17,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b010",
+      "catalog": "building-sanity.md",
+      "catalogLine": 18,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b011",
+      "catalog": "building-sanity.md",
+      "catalogLine": 19,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b012",
+      "catalog": "building-sanity.md",
+      "catalogLine": 20,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b013",
+      "catalog": "building-sanity.md",
+      "catalogLine": 21,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b014",
+      "catalog": "building-sanity.md",
+      "catalogLine": 22,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b015",
+      "catalog": "building-sanity.md",
+      "catalogLine": 23,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b016",
+      "catalog": "building-sanity.md",
+      "catalogLine": 24,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b017",
+      "catalog": "building-sanity.md",
+      "catalogLine": 25,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b018",
+      "catalog": "building-sanity.md",
+      "catalogLine": 26,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b019",
+      "catalog": "building-sanity.md",
+      "catalogLine": 27,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b020",
+      "catalog": "building-sanity.md",
+      "catalogLine": 28,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b021",
+      "catalog": "building-sanity.md",
+      "catalogLine": 29,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b022",
+      "catalog": "building-sanity.md",
+      "catalogLine": 30,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b023",
+      "catalog": "building-sanity.md",
+      "catalogLine": 31,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b024",
+      "catalog": "building-sanity.md",
+      "catalogLine": 32,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b025",
+      "catalog": "building-sanity.md",
+      "catalogLine": 33,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b026",
+      "catalog": "building-sanity.md",
+      "catalogLine": 34,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b027",
+      "catalog": "building-sanity.md",
+      "catalogLine": 35,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b028",
+      "catalog": "building-sanity.md",
+      "catalogLine": 36,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b029",
+      "catalog": "building-sanity.md",
+      "catalogLine": 37,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b030",
+      "catalog": "building-sanity.md",
+      "catalogLine": 38,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b031",
+      "catalog": "building-sanity.md",
+      "catalogLine": 39,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b032",
+      "catalog": "building-sanity.md",
+      "catalogLine": 40,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b033",
+      "catalog": "building-sanity.md",
+      "catalogLine": 41,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b034",
+      "catalog": "building-sanity.md",
+      "catalogLine": 42,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "b035",
+      "catalog": "building-sanity.md",
+      "catalogLine": 43,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y001",
+      "catalog": "building-yields.md",
+      "catalogLine": 24,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y002",
+      "catalog": "building-yields.md",
+      "catalogLine": 25,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y003",
+      "catalog": "building-yields.md",
+      "catalogLine": 26,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y004",
+      "catalog": "building-yields.md",
+      "catalogLine": 27,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y005",
+      "catalog": "building-yields.md",
+      "catalogLine": 28,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y006",
+      "catalog": "building-yields.md",
+      "catalogLine": 29,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y007",
+      "catalog": "building-yields.md",
+      "catalogLine": 30,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y008",
+      "catalog": "building-yields.md",
+      "catalogLine": 31,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y009",
+      "catalog": "building-yields.md",
+      "catalogLine": 32,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y010",
+      "catalog": "building-yields.md",
+      "catalogLine": 33,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y011",
+      "catalog": "building-yields.md",
+      "catalogLine": 34,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y012",
+      "catalog": "building-yields.md",
+      "catalogLine": 35,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y013",
+      "catalog": "building-yields.md",
+      "catalogLine": 36,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y014",
+      "catalog": "building-yields.md",
+      "catalogLine": 37,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y015",
+      "catalog": "building-yields.md",
+      "catalogLine": 38,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y016",
+      "catalog": "building-yields.md",
+      "catalogLine": 39,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y017",
+      "catalog": "building-yields.md",
+      "catalogLine": 40,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y018",
+      "catalog": "building-yields.md",
+      "catalogLine": 41,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y019",
+      "catalog": "building-yields.md",
+      "catalogLine": 42,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y020",
+      "catalog": "building-yields.md",
+      "catalogLine": 43,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y021",
+      "catalog": "building-yields.md",
+      "catalogLine": 44,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y022",
+      "catalog": "building-yields.md",
+      "catalogLine": 45,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y023",
+      "catalog": "building-yields.md",
+      "catalogLine": 46,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y024",
+      "catalog": "building-yields.md",
+      "catalogLine": 47,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y025",
+      "catalog": "building-yields.md",
+      "catalogLine": 48,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y026",
+      "catalog": "building-yields.md",
+      "catalogLine": 49,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y027",
+      "catalog": "building-yields.md",
+      "catalogLine": 50,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y028",
+      "catalog": "building-yields.md",
+      "catalogLine": 51,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y029",
+      "catalog": "building-yields.md",
+      "catalogLine": 52,
+      "disposition": "NO_HOOK_DEAD_CODE"
+    },
+    {
+      "site": "y030",
+      "catalog": "building-yields.md",
+      "catalogLine": 53,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y031",
+      "catalog": "building-yields.md",
+      "catalogLine": 54,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y032",
+      "catalog": "building-yields.md",
+      "catalogLine": 55,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y033",
+      "catalog": "building-yields.md",
+      "catalogLine": 55,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y034",
+      "catalog": "building-yields.md",
+      "catalogLine": 56,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y035",
+      "catalog": "building-yields.md",
+      "catalogLine": 56,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y036",
+      "catalog": "building-yields.md",
+      "catalogLine": 57,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y037",
+      "catalog": "building-yields.md",
+      "catalogLine": 58,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y038",
+      "catalog": "building-yields.md",
+      "catalogLine": 58,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y039",
+      "catalog": "building-yields.md",
+      "catalogLine": 58,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y040",
+      "catalog": "building-yields.md",
+      "catalogLine": 58,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y041",
+      "catalog": "building-yields.md",
+      "catalogLine": 58,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y042",
+      "catalog": "building-yields.md",
+      "catalogLine": 59,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y043",
+      "catalog": "building-yields.md",
+      "catalogLine": 59,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y044",
+      "catalog": "building-yields.md",
+      "catalogLine": 60,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y045",
+      "catalog": "building-yields.md",
+      "catalogLine": 60,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y046",
+      "catalog": "building-yields.md",
+      "catalogLine": 61,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y047",
+      "catalog": "building-yields.md",
+      "catalogLine": 62,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y048",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y049",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y050",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y051",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y052",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y053",
+      "catalog": "building-yields.md",
+      "catalogLine": 63,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y054",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y055",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y056",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y057",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y058",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y059",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y060",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y061",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y062",
+      "catalog": "building-yields.md",
+      "catalogLine": 64,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y063",
+      "catalog": "building-yields.md",
+      "catalogLine": 65,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y064",
+      "catalog": "building-yields.md",
+      "catalogLine": 65,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y065",
+      "catalog": "building-yields.md",
+      "catalogLine": 66,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y066",
+      "catalog": "building-yields.md",
+      "catalogLine": 67,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y067",
+      "catalog": "building-yields.md",
+      "catalogLine": 67,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y068",
+      "catalog": "building-yields.md",
+      "catalogLine": 75,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y069",
+      "catalog": "building-yields.md",
+      "catalogLine": 75,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y070",
+      "catalog": "building-yields.md",
+      "catalogLine": 76,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y071",
+      "catalog": "building-yields.md",
+      "catalogLine": 77,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y072",
+      "catalog": "building-yields.md",
+      "catalogLine": 77,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y073",
+      "catalog": "building-yields.md",
+      "catalogLine": 78,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y074",
+      "catalog": "building-yields.md",
+      "catalogLine": 79,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y075",
+      "catalog": "building-yields.md",
+      "catalogLine": 80,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y076",
+      "catalog": "building-yields.md",
+      "catalogLine": 80,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y077",
+      "catalog": "building-yields.md",
+      "catalogLine": 81,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y078",
+      "catalog": "building-yields.md",
+      "catalogLine": 81,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y079",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y080",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y081",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y082",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y083",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y084",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y085",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y086",
+      "catalog": "building-yields.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y087",
+      "catalog": "building-yields.md",
+      "catalogLine": 83,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y088",
+      "catalog": "building-yields.md",
+      "catalogLine": 83,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y089",
+      "catalog": "building-yields.md",
+      "catalogLine": 83,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y090",
+      "catalog": "building-yields.md",
+      "catalogLine": 83,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y091",
+      "catalog": "building-yields.md",
+      "catalogLine": 84,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y092",
+      "catalog": "building-yields.md",
+      "catalogLine": 84,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y093",
+      "catalog": "building-yields.md",
+      "catalogLine": 85,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y094",
+      "catalog": "building-yields.md",
+      "catalogLine": 86,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y095",
+      "catalog": "building-yields.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y096",
+      "catalog": "building-yields.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y097",
+      "catalog": "building-yields.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y098",
+      "catalog": "building-yields.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y099",
+      "catalog": "building-yields.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y100",
+      "catalog": "building-yields.md",
+      "catalogLine": 88,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y101",
+      "catalog": "building-yields.md",
+      "catalogLine": 88,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y102",
+      "catalog": "building-yields.md",
+      "catalogLine": 88,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y103",
+      "catalog": "building-yields.md",
+      "catalogLine": 89,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y104",
+      "catalog": "building-yields.md",
+      "catalogLine": 89,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y105",
+      "catalog": "building-yields.md",
+      "catalogLine": 89,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y106",
+      "catalog": "building-yields.md",
+      "catalogLine": 90,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y107",
+      "catalog": "building-yields.md",
+      "catalogLine": 90,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y108",
+      "catalog": "building-yields.md",
+      "catalogLine": 91,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y109",
+      "catalog": "building-yields.md",
+      "catalogLine": 91,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y110",
+      "catalog": "building-yields.md",
+      "catalogLine": 91,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y111",
+      "catalog": "building-yields.md",
+      "catalogLine": 92,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y112",
+      "catalog": "building-yields.md",
+      "catalogLine": 93,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y113",
+      "catalog": "building-yields.md",
+      "catalogLine": 93,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y114",
+      "catalog": "building-yields.md",
+      "catalogLine": 93,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y115",
+      "catalog": "building-yields.md",
+      "catalogLine": 94,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y116",
+      "catalog": "building-yields.md",
+      "catalogLine": 94,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y117",
+      "catalog": "building-yields.md",
+      "catalogLine": 94,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y118",
+      "catalog": "building-yields.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y119",
+      "catalog": "building-yields.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y120",
+      "catalog": "building-yields.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y121",
+      "catalog": "building-yields.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y122",
+      "catalog": "building-yields.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y123",
+      "catalog": "building-yields.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y124",
+      "catalog": "building-yields.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y125",
+      "catalog": "building-yields.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y126",
+      "catalog": "building-yields.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y127",
+      "catalog": "building-yields.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y128",
+      "catalog": "building-yields.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y129",
+      "catalog": "building-yields.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y130",
+      "catalog": "building-yields.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y131",
+      "catalog": "building-yields.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y132",
+      "catalog": "building-yields.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y133",
+      "catalog": "building-yields.md",
+      "catalogLine": 103,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y134",
+      "catalog": "building-yields.md",
+      "catalogLine": 104,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y135",
+      "catalog": "building-yields.md",
+      "catalogLine": 104,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y136",
+      "catalog": "building-yields.md",
+      "catalogLine": 105,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y137",
+      "catalog": "building-yields.md",
+      "catalogLine": 105,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y138",
+      "catalog": "building-yields.md",
+      "catalogLine": 106,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y139",
+      "catalog": "building-yields.md",
+      "catalogLine": 106,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y140",
+      "catalog": "building-yields.md",
+      "catalogLine": 107,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y141",
+      "catalog": "building-yields.md",
+      "catalogLine": 108,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y142",
+      "catalog": "building-yields.md",
+      "catalogLine": 109,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y143",
+      "catalog": "building-yields.md",
+      "catalogLine": 110,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y144",
+      "catalog": "building-yields.md",
+      "catalogLine": 110,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y145",
+      "catalog": "building-yields.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y146",
+      "catalog": "building-yields.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y147",
+      "catalog": "building-yields.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y148",
+      "catalog": "building-yields.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y149",
+      "catalog": "building-yields.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y150",
+      "catalog": "building-yields.md",
+      "catalogLine": 112,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y151",
+      "catalog": "building-yields.md",
+      "catalogLine": 112,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y152",
+      "catalog": "building-yields.md",
+      "catalogLine": 113,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y153",
+      "catalog": "building-yields.md",
+      "catalogLine": 114,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y154",
+      "catalog": "building-yields.md",
+      "catalogLine": 115,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y155",
+      "catalog": "building-yields.md",
+      "catalogLine": 116,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y156",
+      "catalog": "building-yields.md",
+      "catalogLine": 116,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y157",
+      "catalog": "building-yields.md",
+      "catalogLine": 117,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y158",
+      "catalog": "building-yields.md",
+      "catalogLine": 117,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y159",
+      "catalog": "building-yields.md",
+      "catalogLine": 117,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y160",
+      "catalog": "building-yields.md",
+      "catalogLine": 118,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y161",
+      "catalog": "building-yields.md",
+      "catalogLine": 118,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y162",
+      "catalog": "building-yields.md",
+      "catalogLine": 119,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y163",
+      "catalog": "building-yields.md",
+      "catalogLine": 120,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y164",
+      "catalog": "building-yields.md",
+      "catalogLine": 121,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y165",
+      "catalog": "building-yields.md",
+      "catalogLine": 121,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y166",
+      "catalog": "building-yields.md",
+      "catalogLine": 121,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y167",
+      "catalog": "building-yields.md",
+      "catalogLine": 122,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y168",
+      "catalog": "building-yields.md",
+      "catalogLine": 123,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y169",
+      "catalog": "building-yields.md",
+      "catalogLine": 124,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y170",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y171",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y172",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y173",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y174",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y175",
+      "catalog": "building-yields.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y176",
+      "catalog": "building-yields.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y177",
+      "catalog": "building-yields.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y178",
+      "catalog": "building-yields.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y179",
+      "catalog": "building-yields.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "y180",
+      "catalog": "building-yields.md",
+      "catalogLine": 127,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "yc001",
+      "catalog": "building-yields.md",
+      "catalogLine": 139,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc002",
+      "catalog": "building-yields.md",
+      "catalogLine": 140,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc003",
+      "catalog": "building-yields.md",
+      "catalogLine": 141,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc004",
+      "catalog": "building-yields.md",
+      "catalogLine": 142,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc005",
+      "catalog": "building-yields.md",
+      "catalogLine": 143,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc006",
+      "catalog": "building-yields.md",
+      "catalogLine": 144,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc007",
+      "catalog": "building-yields.md",
+      "catalogLine": 145,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc008",
+      "catalog": "building-yields.md",
+      "catalogLine": 146,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc009",
+      "catalog": "building-yields.md",
+      "catalogLine": 147,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc010",
+      "catalog": "building-yields.md",
+      "catalogLine": 148,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc011",
+      "catalog": "building-yields.md",
+      "catalogLine": 149,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc012",
+      "catalog": "building-yields.md",
+      "catalogLine": 150,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc013",
+      "catalog": "building-yields.md",
+      "catalogLine": 151,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc014",
+      "catalog": "building-yields.md",
+      "catalogLine": 152,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc015",
+      "catalog": "building-yields.md",
+      "catalogLine": 153,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc016",
+      "catalog": "building-yields.md",
+      "catalogLine": 154,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc017",
+      "catalog": "building-yields.md",
+      "catalogLine": 155,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc018",
+      "catalog": "building-yields.md",
+      "catalogLine": 156,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc019",
+      "catalog": "building-yields.md",
+      "catalogLine": 157,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc020",
+      "catalog": "building-yields.md",
+      "catalogLine": 158,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc021",
+      "catalog": "building-yields.md",
+      "catalogLine": 159,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc022",
+      "catalog": "building-yields.md",
+      "catalogLine": 160,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc023",
+      "catalog": "building-yields.md",
+      "catalogLine": 161,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc024",
+      "catalog": "building-yields.md",
+      "catalogLine": 162,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc025",
+      "catalog": "building-yields.md",
+      "catalogLine": 163,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc026",
+      "catalog": "building-yields.md",
+      "catalogLine": 164,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc027",
+      "catalog": "building-yields.md",
+      "catalogLine": 165,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc028",
+      "catalog": "building-yields.md",
+      "catalogLine": 166,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc029",
+      "catalog": "building-yields.md",
+      "catalogLine": 167,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc030",
+      "catalog": "building-yields.md",
+      "catalogLine": 168,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc031",
+      "catalog": "building-yields.md",
+      "catalogLine": 169,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc032",
+      "catalog": "building-yields.md",
+      "catalogLine": 170,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc033",
+      "catalog": "building-yields.md",
+      "catalogLine": 171,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc034",
+      "catalog": "building-yields.md",
+      "catalogLine": 172,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc035",
+      "catalog": "building-yields.md",
+      "catalogLine": 173,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc036",
+      "catalog": "building-yields.md",
+      "catalogLine": 174,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc037",
+      "catalog": "building-yields.md",
+      "catalogLine": 175,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc038",
+      "catalog": "building-yields.md",
+      "catalogLine": 176,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc039",
+      "catalog": "building-yields.md",
+      "catalogLine": 177,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc040",
+      "catalog": "building-yields.md",
+      "catalogLine": 178,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc041",
+      "catalog": "building-yields.md",
+      "catalogLine": 179,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc042",
+      "catalog": "building-yields.md",
+      "catalogLine": 180,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc043",
+      "catalog": "building-yields.md",
+      "catalogLine": 181,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc044",
+      "catalog": "building-yields.md",
+      "catalogLine": 182,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc045",
+      "catalog": "building-yields.md",
+      "catalogLine": 183,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc046",
+      "catalog": "building-yields.md",
+      "catalogLine": 184,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc047",
+      "catalog": "building-yields.md",
+      "catalogLine": 185,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc048",
+      "catalog": "building-yields.md",
+      "catalogLine": 186,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc049",
+      "catalog": "building-yields.md",
+      "catalogLine": 187,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc050",
+      "catalog": "building-yields.md",
+      "catalogLine": 188,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc051",
+      "catalog": "building-yields.md",
+      "catalogLine": 189,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc052",
+      "catalog": "building-yields.md",
+      "catalogLine": 190,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc053",
+      "catalog": "building-yields.md",
+      "catalogLine": 191,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc054",
+      "catalog": "building-yields.md",
+      "catalogLine": 192,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc055",
+      "catalog": "building-yields.md",
+      "catalogLine": 193,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc056",
+      "catalog": "building-yields.md",
+      "catalogLine": 194,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc057",
+      "catalog": "building-yields.md",
+      "catalogLine": 195,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc058",
+      "catalog": "building-yields.md",
+      "catalogLine": 196,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc059",
+      "catalog": "building-yields.md",
+      "catalogLine": 197,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc060",
+      "catalog": "building-yields.md",
+      "catalogLine": 198,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc061",
+      "catalog": "building-yields.md",
+      "catalogLine": 199,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc062",
+      "catalog": "building-yields.md",
+      "catalogLine": 200,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc063",
+      "catalog": "building-yields.md",
+      "catalogLine": 201,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc064",
+      "catalog": "building-yields.md",
+      "catalogLine": 202,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc065",
+      "catalog": "building-yields.md",
+      "catalogLine": 203,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc066",
+      "catalog": "building-yields.md",
+      "catalogLine": 204,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc067",
+      "catalog": "building-yields.md",
+      "catalogLine": 205,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc068",
+      "catalog": "building-yields.md",
+      "catalogLine": 206,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc069",
+      "catalog": "building-yields.md",
+      "catalogLine": 207,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc070",
+      "catalog": "building-yields.md",
+      "catalogLine": 208,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc071",
+      "catalog": "building-yields.md",
+      "catalogLine": 209,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc072",
+      "catalog": "building-yields.md",
+      "catalogLine": 210,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc073",
+      "catalog": "building-yields.md",
+      "catalogLine": 211,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc074",
+      "catalog": "building-yields.md",
+      "catalogLine": 212,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc075",
+      "catalog": "building-yields.md",
+      "catalogLine": 213,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc076",
+      "catalog": "building-yields.md",
+      "catalogLine": 214,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc077",
+      "catalog": "building-yields.md",
+      "catalogLine": 215,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc078",
+      "catalog": "building-yields.md",
+      "catalogLine": 216,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc079",
+      "catalog": "building-yields.md",
+      "catalogLine": 217,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc080",
+      "catalog": "building-yields.md",
+      "catalogLine": 218,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc081",
+      "catalog": "building-yields.md",
+      "catalogLine": 219,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc082",
+      "catalog": "building-yields.md",
+      "catalogLine": 220,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc083",
+      "catalog": "building-yields.md",
+      "catalogLine": 221,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc084",
+      "catalog": "building-yields.md",
+      "catalogLine": 222,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc085",
+      "catalog": "building-yields.md",
+      "catalogLine": 223,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc086",
+      "catalog": "building-yields.md",
+      "catalogLine": 224,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc087",
+      "catalog": "building-yields.md",
+      "catalogLine": 225,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc088",
+      "catalog": "building-yields.md",
+      "catalogLine": 226,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc089",
+      "catalog": "building-yields.md",
+      "catalogLine": 227,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc090",
+      "catalog": "building-yields.md",
+      "catalogLine": 228,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc091",
+      "catalog": "building-yields.md",
+      "catalogLine": 229,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc092",
+      "catalog": "building-yields.md",
+      "catalogLine": 230,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc093",
+      "catalog": "building-yields.md",
+      "catalogLine": 231,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc094",
+      "catalog": "building-yields.md",
+      "catalogLine": 232,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc095",
+      "catalog": "building-yields.md",
+      "catalogLine": 233,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc096",
+      "catalog": "building-yields.md",
+      "catalogLine": 234,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc097",
+      "catalog": "building-yields.md",
+      "catalogLine": 235,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc098",
+      "catalog": "building-yields.md",
+      "catalogLine": 236,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc099",
+      "catalog": "building-yields.md",
+      "catalogLine": 237,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc100",
+      "catalog": "building-yields.md",
+      "catalogLine": 238,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc101",
+      "catalog": "building-yields.md",
+      "catalogLine": 239,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc102",
+      "catalog": "building-yields.md",
+      "catalogLine": 240,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc103",
+      "catalog": "building-yields.md",
+      "catalogLine": 241,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc104",
+      "catalog": "building-yields.md",
+      "catalogLine": 242,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc105",
+      "catalog": "building-yields.md",
+      "catalogLine": 243,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc106",
+      "catalog": "building-yields.md",
+      "catalogLine": 244,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc107",
+      "catalog": "building-yields.md",
+      "catalogLine": 245,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc108",
+      "catalog": "building-yields.md",
+      "catalogLine": 246,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc109",
+      "catalog": "building-yields.md",
+      "catalogLine": 247,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc110",
+      "catalog": "building-yields.md",
+      "catalogLine": 248,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc111",
+      "catalog": "building-yields.md",
+      "catalogLine": 249,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc112",
+      "catalog": "building-yields.md",
+      "catalogLine": 250,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc113",
+      "catalog": "building-yields.md",
+      "catalogLine": 251,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc114",
+      "catalog": "building-yields.md",
+      "catalogLine": 252,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc115",
+      "catalog": "building-yields.md",
+      "catalogLine": 253,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc116",
+      "catalog": "building-yields.md",
+      "catalogLine": 254,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc117",
+      "catalog": "building-yields.md",
+      "catalogLine": 255,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc118",
+      "catalog": "building-yields.md",
+      "catalogLine": 256,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc119",
+      "catalog": "building-yields.md",
+      "catalogLine": 257,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc120",
+      "catalog": "building-yields.md",
+      "catalogLine": 258,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc121",
+      "catalog": "building-yields.md",
+      "catalogLine": 259,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc122",
+      "catalog": "building-yields.md",
+      "catalogLine": 260,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc123",
+      "catalog": "building-yields.md",
+      "catalogLine": 261,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc124",
+      "catalog": "building-yields.md",
+      "catalogLine": 262,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc125",
+      "catalog": "building-yields.md",
+      "catalogLine": 263,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc126",
+      "catalog": "building-yields.md",
+      "catalogLine": 264,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc127",
+      "catalog": "building-yields.md",
+      "catalogLine": 265,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc128",
+      "catalog": "building-yields.md",
+      "catalogLine": 266,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc129",
+      "catalog": "building-yields.md",
+      "catalogLine": 267,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc130",
+      "catalog": "building-yields.md",
+      "catalogLine": 268,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc131",
+      "catalog": "building-yields.md",
+      "catalogLine": 269,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc132",
+      "catalog": "building-yields.md",
+      "catalogLine": 270,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "yc133",
+      "catalog": "building-yields.md",
+      "catalogLine": 271,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "r001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 23,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 24,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 25,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 26,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 27,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 28,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 29,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 30,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 31,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 32,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 33,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 34,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 35,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 36,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 37,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 38,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "r017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 39,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "rg001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 43,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 44,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 45,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 46,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 47,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 48,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 49,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 50,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 51,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 52,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 53,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 54,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 55,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 56,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 57,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 58,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 59,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 60,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "rg019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 61,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gs001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 69,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 70,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 71,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 72,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 73,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 74,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 75,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 76,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 77,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 78,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 79,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 80,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 81,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 82,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 83,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 84,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 85,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 86,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 88,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 89,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 90,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 91,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 92,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 93,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 94,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 98,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 99,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 100,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 101,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 102,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 103,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 104,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 105,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 106,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 107,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 108,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 109,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 110,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 111,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 112,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs045",
+      "catalog": "building-helpers.md",
+      "catalogLine": 113,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs046",
+      "catalog": "building-helpers.md",
+      "catalogLine": 114,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs047",
+      "catalog": "building-helpers.md",
+      "catalogLine": 115,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs048",
+      "catalog": "building-helpers.md",
+      "catalogLine": 116,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs049",
+      "catalog": "building-helpers.md",
+      "catalogLine": 117,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs050",
+      "catalog": "building-helpers.md",
+      "catalogLine": 118,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs051",
+      "catalog": "building-helpers.md",
+      "catalogLine": 119,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs052",
+      "catalog": "building-helpers.md",
+      "catalogLine": 120,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs053",
+      "catalog": "building-helpers.md",
+      "catalogLine": 121,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs054",
+      "catalog": "building-helpers.md",
+      "catalogLine": 122,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs055",
+      "catalog": "building-helpers.md",
+      "catalogLine": 123,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs056",
+      "catalog": "building-helpers.md",
+      "catalogLine": 124,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs057",
+      "catalog": "building-helpers.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs058",
+      "catalog": "building-helpers.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs059",
+      "catalog": "building-helpers.md",
+      "catalogLine": 127,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs060",
+      "catalog": "building-helpers.md",
+      "catalogLine": 128,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs061",
+      "catalog": "building-helpers.md",
+      "catalogLine": 129,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs062",
+      "catalog": "building-helpers.md",
+      "catalogLine": 130,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs063",
+      "catalog": "building-helpers.md",
+      "catalogLine": 131,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs064",
+      "catalog": "building-helpers.md",
+      "catalogLine": 132,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs065",
+      "catalog": "building-helpers.md",
+      "catalogLine": 133,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs066",
+      "catalog": "building-helpers.md",
+      "catalogLine": 134,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs067",
+      "catalog": "building-helpers.md",
+      "catalogLine": 135,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs068",
+      "catalog": "building-helpers.md",
+      "catalogLine": 136,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs069",
+      "catalog": "building-helpers.md",
+      "catalogLine": 137,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gs070",
+      "catalog": "building-helpers.md",
+      "catalogLine": 138,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "gsg001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 142,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 143,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 144,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 145,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 146,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 147,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 148,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 149,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 150,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 151,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 152,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 153,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 154,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 155,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 156,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 157,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 158,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 159,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 160,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 161,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 162,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 163,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 164,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 165,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 166,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 167,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 168,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 169,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 170,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 171,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 172,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 173,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 174,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 175,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 176,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 177,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 178,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 179,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 180,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 181,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 182,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 183,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 184,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 185,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg045",
+      "catalog": "building-helpers.md",
+      "catalogLine": 186,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg046",
+      "catalog": "building-helpers.md",
+      "catalogLine": 187,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg047",
+      "catalog": "building-helpers.md",
+      "catalogLine": 188,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg048",
+      "catalog": "building-helpers.md",
+      "catalogLine": 189,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg049",
+      "catalog": "building-helpers.md",
+      "catalogLine": 190,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg050",
+      "catalog": "building-helpers.md",
+      "catalogLine": 191,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg051",
+      "catalog": "building-helpers.md",
+      "catalogLine": 192,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg052",
+      "catalog": "building-helpers.md",
+      "catalogLine": 193,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg053",
+      "catalog": "building-helpers.md",
+      "catalogLine": 194,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg054",
+      "catalog": "building-helpers.md",
+      "catalogLine": 195,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg055",
+      "catalog": "building-helpers.md",
+      "catalogLine": 196,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg056",
+      "catalog": "building-helpers.md",
+      "catalogLine": 197,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg057",
+      "catalog": "building-helpers.md",
+      "catalogLine": 198,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg058",
+      "catalog": "building-helpers.md",
+      "catalogLine": 199,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg059",
+      "catalog": "building-helpers.md",
+      "catalogLine": 200,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg060",
+      "catalog": "building-helpers.md",
+      "catalogLine": 201,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg061",
+      "catalog": "building-helpers.md",
+      "catalogLine": 202,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg062",
+      "catalog": "building-helpers.md",
+      "catalogLine": 203,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg063",
+      "catalog": "building-helpers.md",
+      "catalogLine": 204,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg064",
+      "catalog": "building-helpers.md",
+      "catalogLine": 205,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg065",
+      "catalog": "building-helpers.md",
+      "catalogLine": 206,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg066",
+      "catalog": "building-helpers.md",
+      "catalogLine": 207,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg067",
+      "catalog": "building-helpers.md",
+      "catalogLine": 208,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg068",
+      "catalog": "building-helpers.md",
+      "catalogLine": 209,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg069",
+      "catalog": "building-helpers.md",
+      "catalogLine": 210,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "gsg070",
+      "catalog": "building-helpers.md",
+      "catalogLine": 211,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "pol001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 219,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 220,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 221,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 222,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 223,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 224,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 225,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 226,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 227,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 228,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 229,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 230,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 231,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 232,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 233,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 234,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 235,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 236,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 237,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 238,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 239,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 240,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 241,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 242,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 243,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 244,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 245,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 246,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 247,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 248,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 249,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 250,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 251,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 252,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 253,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 254,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 255,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 256,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 257,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 258,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 259,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 260,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 261,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 262,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol045",
+      "catalog": "building-helpers.md",
+      "catalogLine": 263,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol046",
+      "catalog": "building-helpers.md",
+      "catalogLine": 264,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol047",
+      "catalog": "building-helpers.md",
+      "catalogLine": 265,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol048",
+      "catalog": "building-helpers.md",
+      "catalogLine": 266,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol049",
+      "catalog": "building-helpers.md",
+      "catalogLine": 267,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol050",
+      "catalog": "building-helpers.md",
+      "catalogLine": 268,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol051",
+      "catalog": "building-helpers.md",
+      "catalogLine": 269,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pol052",
+      "catalog": "building-helpers.md",
+      "catalogLine": 270,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "polg001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 274,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 275,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 276,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 277,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 278,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 279,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 280,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 281,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 282,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 283,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 284,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 285,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 286,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 287,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 288,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 289,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 290,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 291,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 292,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 293,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 294,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 295,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 296,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 297,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 298,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 299,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 300,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 301,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 302,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 303,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 304,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 305,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 306,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 307,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 308,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 309,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 310,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 311,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 312,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 313,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 314,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 315,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 316,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 317,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg045",
+      "catalog": "building-helpers.md",
+      "catalogLine": 318,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg046",
+      "catalog": "building-helpers.md",
+      "catalogLine": 319,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg047",
+      "catalog": "building-helpers.md",
+      "catalogLine": 320,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg048",
+      "catalog": "building-helpers.md",
+      "catalogLine": 321,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg049",
+      "catalog": "building-helpers.md",
+      "catalogLine": 322,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg050",
+      "catalog": "building-helpers.md",
+      "catalogLine": 323,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg051",
+      "catalog": "building-helpers.md",
+      "catalogLine": 324,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg052",
+      "catalog": "building-helpers.md",
+      "catalogLine": 325,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg053",
+      "catalog": "building-helpers.md",
+      "catalogLine": 326,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg054",
+      "catalog": "building-helpers.md",
+      "catalogLine": 327,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg055",
+      "catalog": "building-helpers.md",
+      "catalogLine": 328,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg056",
+      "catalog": "building-helpers.md",
+      "catalogLine": 329,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg057",
+      "catalog": "building-helpers.md",
+      "catalogLine": 330,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg058",
+      "catalog": "building-helpers.md",
+      "catalogLine": 331,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg059",
+      "catalog": "building-helpers.md",
+      "catalogLine": 332,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg060",
+      "catalog": "building-helpers.md",
+      "catalogLine": 333,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg061",
+      "catalog": "building-helpers.md",
+      "catalogLine": 334,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg062",
+      "catalog": "building-helpers.md",
+      "catalogLine": 335,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg063",
+      "catalog": "building-helpers.md",
+      "catalogLine": 336,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "polg064",
+      "catalog": "building-helpers.md",
+      "catalogLine": 337,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bs001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 345,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 346,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 347,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 348,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 349,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 350,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 351,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 352,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 353,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 354,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 355,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 356,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 357,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 358,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 359,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 360,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 361,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 362,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 363,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 364,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 365,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 366,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 367,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 368,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 369,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 370,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 371,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 372,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 373,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 374,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 375,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 376,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 377,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 378,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 379,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 380,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 381,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 382,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 383,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 384,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 385,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 386,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 387,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bs044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 388,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "bsg001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 392,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 393,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 394,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 395,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 396,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 397,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 398,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 399,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 400,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 401,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 402,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 403,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 404,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 405,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 406,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 407,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 408,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 409,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 410,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 411,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 412,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 413,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 414,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 415,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 416,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 417,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 418,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 419,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 420,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 421,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 422,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 423,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg033",
+      "catalog": "building-helpers.md",
+      "catalogLine": 424,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg034",
+      "catalog": "building-helpers.md",
+      "catalogLine": 425,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg035",
+      "catalog": "building-helpers.md",
+      "catalogLine": 426,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg036",
+      "catalog": "building-helpers.md",
+      "catalogLine": 427,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg037",
+      "catalog": "building-helpers.md",
+      "catalogLine": 428,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg038",
+      "catalog": "building-helpers.md",
+      "catalogLine": 429,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg039",
+      "catalog": "building-helpers.md",
+      "catalogLine": 430,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg040",
+      "catalog": "building-helpers.md",
+      "catalogLine": 431,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg041",
+      "catalog": "building-helpers.md",
+      "catalogLine": 432,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg042",
+      "catalog": "building-helpers.md",
+      "catalogLine": 433,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg043",
+      "catalog": "building-helpers.md",
+      "catalogLine": 434,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg044",
+      "catalog": "building-helpers.md",
+      "catalogLine": 435,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg045",
+      "catalog": "building-helpers.md",
+      "catalogLine": 436,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg046",
+      "catalog": "building-helpers.md",
+      "catalogLine": 437,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg047",
+      "catalog": "building-helpers.md",
+      "catalogLine": 438,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg048",
+      "catalog": "building-helpers.md",
+      "catalogLine": 439,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg049",
+      "catalog": "building-helpers.md",
+      "catalogLine": 440,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg050",
+      "catalog": "building-helpers.md",
+      "catalogLine": 441,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg051",
+      "catalog": "building-helpers.md",
+      "catalogLine": 442,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg052",
+      "catalog": "building-helpers.md",
+      "catalogLine": 443,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg053",
+      "catalog": "building-helpers.md",
+      "catalogLine": 444,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg054",
+      "catalog": "building-helpers.md",
+      "catalogLine": 445,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "bsg055",
+      "catalog": "building-helpers.md",
+      "catalogLine": 446,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "tr001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 454,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 455,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 456,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 457,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 458,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 459,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 460,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 461,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 462,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 463,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 464,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 465,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 466,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 467,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 468,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 469,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 470,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 471,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 472,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 473,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 474,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 475,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 476,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 477,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 478,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 479,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 480,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 481,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "tr029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 482,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "trg001",
+      "catalog": "building-helpers.md",
+      "catalogLine": 486,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg002",
+      "catalog": "building-helpers.md",
+      "catalogLine": 487,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg003",
+      "catalog": "building-helpers.md",
+      "catalogLine": 488,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg004",
+      "catalog": "building-helpers.md",
+      "catalogLine": 489,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg005",
+      "catalog": "building-helpers.md",
+      "catalogLine": 490,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg006",
+      "catalog": "building-helpers.md",
+      "catalogLine": 491,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg007",
+      "catalog": "building-helpers.md",
+      "catalogLine": 492,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg008",
+      "catalog": "building-helpers.md",
+      "catalogLine": 493,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg009",
+      "catalog": "building-helpers.md",
+      "catalogLine": 494,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg010",
+      "catalog": "building-helpers.md",
+      "catalogLine": 495,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg011",
+      "catalog": "building-helpers.md",
+      "catalogLine": 496,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg012",
+      "catalog": "building-helpers.md",
+      "catalogLine": 497,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg013",
+      "catalog": "building-helpers.md",
+      "catalogLine": 498,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg014",
+      "catalog": "building-helpers.md",
+      "catalogLine": 499,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg015",
+      "catalog": "building-helpers.md",
+      "catalogLine": 500,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg016",
+      "catalog": "building-helpers.md",
+      "catalogLine": 501,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg017",
+      "catalog": "building-helpers.md",
+      "catalogLine": 502,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg018",
+      "catalog": "building-helpers.md",
+      "catalogLine": 503,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg019",
+      "catalog": "building-helpers.md",
+      "catalogLine": 504,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg020",
+      "catalog": "building-helpers.md",
+      "catalogLine": 505,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg021",
+      "catalog": "building-helpers.md",
+      "catalogLine": 506,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg022",
+      "catalog": "building-helpers.md",
+      "catalogLine": 507,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg023",
+      "catalog": "building-helpers.md",
+      "catalogLine": 508,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg024",
+      "catalog": "building-helpers.md",
+      "catalogLine": 509,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg025",
+      "catalog": "building-helpers.md",
+      "catalogLine": 510,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg026",
+      "catalog": "building-helpers.md",
+      "catalogLine": 511,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg027",
+      "catalog": "building-helpers.md",
+      "catalogLine": 512,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg028",
+      "catalog": "building-helpers.md",
+      "catalogLine": 513,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg029",
+      "catalog": "building-helpers.md",
+      "catalogLine": 514,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg030",
+      "catalog": "building-helpers.md",
+      "catalogLine": 515,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg031",
+      "catalog": "building-helpers.md",
+      "catalogLine": 516,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "trg032",
+      "catalog": "building-helpers.md",
+      "catalogLine": 517,
+      "disposition": "CONTROL_LEDGER"
+    },
+    {
+      "site": "pr001",
+      "catalog": "projects-processes.md",
+      "catalogLine": 85,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr002",
+      "catalog": "projects-processes.md",
+      "catalogLine": 86,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr003",
+      "catalog": "projects-processes.md",
+      "catalogLine": 87,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr004",
+      "catalog": "projects-processes.md",
+      "catalogLine": 88,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr005",
+      "catalog": "projects-processes.md",
+      "catalogLine": 89,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr006",
+      "catalog": "projects-processes.md",
+      "catalogLine": 90,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr007",
+      "catalog": "projects-processes.md",
+      "catalogLine": 91,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr008",
+      "catalog": "projects-processes.md",
+      "catalogLine": 92,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr009",
+      "catalog": "projects-processes.md",
+      "catalogLine": 93,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr010",
+      "catalog": "projects-processes.md",
+      "catalogLine": 94,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr011",
+      "catalog": "projects-processes.md",
+      "catalogLine": 95,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr012",
+      "catalog": "projects-processes.md",
+      "catalogLine": 96,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr013",
+      "catalog": "projects-processes.md",
+      "catalogLine": 97,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr014",
+      "catalog": "projects-processes.md",
+      "catalogLine": 98,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr015",
+      "catalog": "projects-processes.md",
+      "catalogLine": 99,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr016",
+      "catalog": "projects-processes.md",
+      "catalogLine": 100,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr017",
+      "catalog": "projects-processes.md",
+      "catalogLine": 101,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr018",
+      "catalog": "projects-processes.md",
+      "catalogLine": 102,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr019",
+      "catalog": "projects-processes.md",
+      "catalogLine": 103,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr020",
+      "catalog": "projects-processes.md",
+      "catalogLine": 104,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr021",
+      "catalog": "projects-processes.md",
+      "catalogLine": 105,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr022",
+      "catalog": "projects-processes.md",
+      "catalogLine": 106,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr023",
+      "catalog": "projects-processes.md",
+      "catalogLine": 107,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pr024",
+      "catalog": "projects-processes.md",
+      "catalogLine": 108,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc001",
+      "catalog": "projects-processes.md",
+      "catalogLine": 116,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc002",
+      "catalog": "projects-processes.md",
+      "catalogLine": 117,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc003",
+      "catalog": "projects-processes.md",
+      "catalogLine": 118,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc004",
+      "catalog": "projects-processes.md",
+      "catalogLine": 119,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc005",
+      "catalog": "projects-processes.md",
+      "catalogLine": 120,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc006",
+      "catalog": "projects-processes.md",
+      "catalogLine": 121,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc007",
+      "catalog": "projects-processes.md",
+      "catalogLine": 122,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc008",
+      "catalog": "projects-processes.md",
+      "catalogLine": 123,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc009",
+      "catalog": "projects-processes.md",
+      "catalogLine": 124,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc010",
+      "catalog": "projects-processes.md",
+      "catalogLine": 125,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc011",
+      "catalog": "projects-processes.md",
+      "catalogLine": 126,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc012",
+      "catalog": "projects-processes.md",
+      "catalogLine": 127,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc013",
+      "catalog": "projects-processes.md",
+      "catalogLine": 128,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc014",
+      "catalog": "projects-processes.md",
+      "catalogLine": 129,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc015",
+      "catalog": "projects-processes.md",
+      "catalogLine": 130,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc016",
+      "catalog": "projects-processes.md",
+      "catalogLine": 131,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc017",
+      "catalog": "projects-processes.md",
+      "catalogLine": 132,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc018",
+      "catalog": "projects-processes.md",
+      "catalogLine": 133,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc019",
+      "catalog": "projects-processes.md",
+      "catalogLine": 134,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc020",
+      "catalog": "projects-processes.md",
+      "catalogLine": 135,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc021",
+      "catalog": "projects-processes.md",
+      "catalogLine": 136,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc022",
+      "catalog": "projects-processes.md",
+      "catalogLine": 137,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc023",
+      "catalog": "projects-processes.md",
+      "catalogLine": 138,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc024",
+      "catalog": "projects-processes.md",
+      "catalogLine": 139,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc025",
+      "catalog": "projects-processes.md",
+      "catalogLine": 140,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc026",
+      "catalog": "projects-processes.md",
+      "catalogLine": 141,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc027",
+      "catalog": "projects-processes.md",
+      "catalogLine": 142,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc028",
+      "catalog": "projects-processes.md",
+      "catalogLine": 143,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "pc029",
+      "catalog": "projects-processes.md",
+      "catalogLine": 144,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w001",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 9,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w002",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 10,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w003",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 11,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w004",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 12,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w005",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 13,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "w006",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 14,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc001",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 30,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc002",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 31,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc003",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 32,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc004",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 33,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc005",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 34,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    },
+    {
+      "site": "wc006",
+      "catalog": "wonder-roots.md",
+      "catalogLine": 35,
+      "disposition": "SCORING_OR_BOUNDARY_FAMILY"
+    }
+  ]
+}

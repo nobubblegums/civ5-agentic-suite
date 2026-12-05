@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "counting": "One source rg/sed invocation, including filename discovery and failed paths, is one source lookup. Runtime count is high-level read attempts (including expected refusals), not every internal relay probe. Known action dispatches/startup internals are excluded. Helper/skill authoring reads and automated maintenance-validator source-symbol checks are not operational archaeology.",
+  "source_lookups": [
+    {
+      "id": 1,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg action/selection/legality calls",
+      "paths": [
+        "VPUI/InGame/WorldView/UnitPanel.lua (missing)",
+        "UI_bc1/UnitPanel/UnitPanel.lua",
+        "VPUI/InGame/TechTree/TechTree.lua (missing)",
+        "VPUI/InGame/Popups/ProductionPopup.lua (missing)"
+      ],
+      "notes": "Guessed VPUI subpaths were unnecessary misses; EUI panel identified in same search."
+    },
+    {
+      "id": 2,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg --files matching CityView/UnitPanel/WorldView/Production/Tech",
+      "paths": [
+        "VPUI",
+        "UI_bc1",
+        "(3a) VP - EUI Compatibility Files"
+      ]
+    },
+    {
+      "id": 3,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 880\u20131060: panel action generation and click",
+      "paths": [
+        "UI_bc1/UnitPanel/UnitPanel.lua"
+      ]
+    },
+    {
+      "id": 4,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 935\u20131040: VP EUI action click",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/UnitPanel.lua"
+      ]
+    },
+    {
+      "id": 5,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg legality calls",
+      "paths": [
+        "UI_bc1/TechTree/TechTree.lua",
+        "UI_bc1/CityView/ProductionPopup.lua"
+      ]
+    },
+    {
+      "id": 6,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg exit/selection callbacks and XML controls",
+      "paths": [
+        "UI_bc1/CityView/CityView.lua",
+        "UI_bc1/CityView/CityView.xml",
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ]
+    },
+    {
+      "id": 7,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg --files non-EUI panel/city variants",
+      "paths": [
+        "(1) Community Patch",
+        "(2) Vox Populi"
+      ]
+    },
+    {
+      "id": 8,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "one targeted rg for action/selection/legality/blocker APIs",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua",
+        "civ5-mcp/bridge/src",
+        "vox-deorum/mcp-server/lua",
+        "InGame Editor+ (v 46)/Panels",
+        "Verns-Civ5-VP-Toolkit/autoplay/runner"
+      ],
+      "notes": "Only live-query APIs searched; no framework review."
+    },
+    {
+      "id": 9,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg non-EUI action checks",
+      "paths": [
+        "(2) Vox Populi/LUA/UnitPanel.lua"
+      ]
+    },
+    {
+      "id": 10,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg city production legality calls",
+      "paths": [
+        "(1) Community Patch/LUA/CityView.lua",
+        "UI_bc1/CityView/CityView.lua",
+        "UI_bc1/CityView/ProductionPopup.lua"
+      ]
+    },
+    {
+      "id": 11,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg city exit callback and control",
+      "paths": [
+        "(1) Community Patch/LUA/CityView.lua",
+        "(1) Community Patch/LUA/CityView.xml",
+        "UI_bc1/CityView/CityView.xml"
+      ]
+    },
+    {
+      "id": 12,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 360\u2013395: local exit callback",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ]
+    },
+    {
+      "id": 13,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 2634\u20132653: ReturnToMap registration",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ]
+    },
+    {
+      "id": 14,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 188\u2013252: arbitrary-unit action implementation",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/unit_actions.lua"
+      ]
+    },
+    {
+      "id": 15,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 85\u2013178: legality filters",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/production.lua"
+      ]
+    },
+    {
+      "id": 16,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 415\u2013443: CanResearch filter",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/research.lua"
+      ]
+    },
+    {
+      "id": 17,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 1\u201355: native diagnosis",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/turn.lua"
+      ]
+    },
+    {
+      "id": 18,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 60\u201385: selected-unit identity",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/helpers.lua"
+      ]
+    },
+    {
+      "id": 19,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg live enum names/ready-unit handling",
+      "paths": [
+        "(1) Community Patch/Core Files/Overrides/ActionInfoPanel.lua"
+      ]
+    },
+    {
+      "id": 20,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 210\u2013245: non-EUI visible action loop",
+      "paths": [
+        "(2) Vox Populi/LUA/UnitPanel.lua"
+      ]
+    },
+    {
+      "id": 21,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 1140\u20131220: city production setup",
+      "paths": [
+        "UI_bc1/CityView/CityView.lua"
+      ],
+      "notes": "Range was earlier than the legality-call block; not needed to execute."
+    },
+    {
+      "id": 22,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg legality calls in guessed production paths",
+      "paths": [
+        "(2) Vox Populi/LUA/ProductionPopup.lua (missing)",
+        "(1) Community Patch/Core Files/Overrides/ProductionPopup.lua (missing)"
+      ],
+      "notes": "Unnecessary missed lookup; existing EUI/native examples sufficed."
+    },
+    {
+      "id": 23,
+      "phase": "helper construction",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg action calls with incorrectly quoted game path",
+      "paths": [
+        "shipped UnitPanel.lua (path miss)"
+      ],
+      "notes": "Unnecessary failed lookup; current VP panels already established semantics."
+    },
+    {
+      "id": 24,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 101\u2013118",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/research.lua"
+      ],
+      "notes": "Additional narrow context reads; research decoration/comparison detail was not necessary for the adopted legality filter."
+    },
+    {
+      "id": 25,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 200\u2013215",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/research.lua"
+      ],
+      "notes": "Additional narrow context reads; research decoration/comparison detail was not necessary for the adopted legality filter."
+    },
+    {
+      "id": 26,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 1\u201322",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/production.lua"
+      ],
+      "notes": "Additional narrow context reads; research decoration/comparison detail was not necessary for the adopted legality filter."
+    },
+    {
+      "id": 27,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 1\u201325",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/research.lua"
+      ],
+      "notes": "Additional narrow context reads; research decoration/comparison detail was not necessary for the adopted legality filter."
+    },
+    {
+      "id": 28,
+      "phase": "helper construction",
+      "layer": "external implementation",
+      "operation": "sed 605\u2013623",
+      "paths": [
+        "civ-v-linux-mcp/harness/lua/runtime/comparisons.lua"
+      ],
+      "notes": "Additional narrow context reads; research decoration/comparison detail was not necessary for the adopted legality filter."
+    },
+    {
+      "id": 29,
+      "phase": "live validation",
+      "layer": "exact active-context Lua/XML",
+      "operation": "sed 2638\u20132649 ReturnToMap registration",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ],
+      "notes": "Current session exposed CityView context 137. Its exact pair established close/open without UI engine internals."
+    },
+    {
+      "id": 30,
+      "phase": "live validation",
+      "layer": "exact active-context Lua/XML",
+      "operation": "sed 382\u2013387 exit event",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ],
+      "notes": "Current session exposed CityView context 137. Its exact pair established close/open without UI engine internals."
+    },
+    {
+      "id": 31,
+      "phase": "live validation",
+      "layer": "exact active-context Lua/XML",
+      "operation": "rg ReturnToMapButton",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.xml"
+      ],
+      "notes": "Current session exposed CityView context 137. Its exact pair established close/open without UI engine internals."
+    },
+    {
+      "id": 32,
+      "phase": "live validation",
+      "layer": "exact active-context Lua/XML",
+      "operation": "sed 2812\u20132833 normal open",
+      "paths": [
+        "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+      ],
+      "notes": "Current session exposed CityView context 137. Its exact pair established close/open without UI engine internals."
+    },
+    {
+      "id": 33,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg GameMenu controls/callbacks",
+      "paths": [
+        "Assets/UI/InGame/Menus/GameMenu.lua"
+      ]
+    },
+    {
+      "id": 34,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg menu/exit XML controls",
+      "paths": [
+        "Assets/UI/InGame/Menus/GameMenu.xml",
+        "Assets/UI/FrontEnd/ExitConfirm.xml"
+      ]
+    },
+    {
+      "id": 35,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg ExitConfirm callback/action",
+      "paths": [
+        "Assets/UI/FrontEnd/ExitConfirm.lua"
+      ]
+    },
+    {
+      "id": 36,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg mod frontend callbacks",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/ModsBrowser.lua",
+        "Assets/UI/FrontEnd/Modding/ModsMenu.lua",
+        "Assets/UI/FrontEnd/Modding/ModsSinglePlayer.lua"
+      ]
+    },
+    {
+      "id": 37,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg mod frontend XML controls/context IDs",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/ModsBrowser.xml",
+        "Assets/UI/FrontEnd/Modding/ModsMenu.xml",
+        "Assets/UI/FrontEnd/Modding/ModsSinglePlayer.xml"
+      ]
+    },
+    {
+      "id": 38,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg EULA callbacks",
+      "paths": [
+        "VPUI/FrontEnd/EULA.lua"
+      ]
+    },
+    {
+      "id": 39,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg load gate callback/action",
+      "paths": [
+        "VPUI/GameSetup/LoadScreen.lua",
+        "UI_bc1/GameSetup/LoadScreen.lua"
+      ]
+    },
+    {
+      "id": 40,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg --files load/setup XML pairs",
+      "paths": [
+        "VPUI",
+        "UI_bc1",
+        "(2) Vox Populi/Core Files/Overrides"
+      ]
+    },
+    {
+      "id": 41,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg setup Start callback",
+      "paths": [
+        "(2) Vox Populi/Core Files/Overrides/GameSetupScreen.lua",
+        "UI_bc1/GameSetup/GameSetupScreen.lua"
+      ]
+    },
+    {
+      "id": 42,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 88\u2013125 menu return callback",
+      "paths": [
+        "Assets/UI/InGame/Menus/GameMenu.lua"
+      ]
+    },
+    {
+      "id": 43,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 465\u2013487 menu confirmation callback",
+      "paths": [
+        "Assets/UI/InGame/Menus/GameMenu.lua"
+      ]
+    },
+    {
+      "id": 44,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 46\u201370 mods Next",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/ModsBrowser.lua"
+      ]
+    },
+    {
+      "id": 45,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 22\u201331 mods Single Player",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/ModsMenu.lua"
+      ]
+    },
+    {
+      "id": 46,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "sed 15\u201338 modded setup/load controls",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/ModsSinglePlayer.lua"
+      ]
+    },
+    {
+      "id": 47,
+      "phase": "context-reference maintenance",
+      "layer": "shipped/VP Lua example",
+      "operation": "rg EULA/ModsBrowser exact XML controls",
+      "paths": [
+        "Assets/UI/FrontEnd/Modding/EULA.xml",
+        "Assets/UI/FrontEnd/Modding/ModsBrowser.xml"
+      ]
+    }
+  ],
+  "runtime_queries": [
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 0,
+      "operation": "identity",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 1,
+      "operation": "snapshot",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 2,
+      "operation": "states",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 3,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 4,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 5,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 6,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 7,
+      "operation": "unit.actions",
+      "error": "LUA_EXECUTION_ERROR"
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 8,
+      "operation": "identity",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 9,
+      "operation": "snapshot",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 10,
+      "operation": "states",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 11,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 12,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 13,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 14,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 15,
+      "operation": "unit.actions",
+      "error": "LUA_EXECUTION_ERROR"
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 16,
+      "operation": "identity",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 17,
+      "operation": "snapshot",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 18,
+      "operation": "states",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 19,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 20,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 21,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 22,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 23,
+      "operation": "unit.actions",
+      "error": "LUA_EXECUTION_ERROR"
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 24,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 25,
+      "operation": "research.available",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 27,
+      "operation": "snapshot.cities",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 28,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 29,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 30,
+      "operation": "states",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 31,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 33,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 35,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 36,
+      "operation": "states",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 38,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 39,
+      "operation": "research.available",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 40,
+      "operation": "city.constructible",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 41,
+      "operation": "city.constructible",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 42,
+      "operation": "city.trainable",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 43,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 44,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 45,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 46,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 47,
+      "operation": "city.constructible",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 49,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 50,
+      "operation": "research.available",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 52,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 53,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 54,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 56,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 57,
+      "operation": "snapshot.units",
+      "error": null
+    },
+    {
+      "artifact": "operator-runtime.json",
+      "observation_index": 58,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 0,
+      "operation": "identity",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 1,
+      "operation": "snapshot",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 2,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 3,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 4,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 5,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 6,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 7,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 8,
+      "operation": "unit.actions",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 9,
+      "operation": "ui.selection",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 10,
+      "operation": "research.available",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 11,
+      "operation": "turn.blocking",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 12,
+      "operation": "independent UnitPanel-shaped query",
+      "error": null
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "observation_index": 13,
+      "operation": "snapshot",
+      "error": null
+    },
+    {
+      "artifact": "operator-probe.json",
+      "operation": "selected action metadata, live blocker enum and UI capabilities"
+    },
+    {
+      "artifact": "operator-fresh.json",
+      "operation": "states",
+      "field": "contexts"
+    },
+    {
+      "operation": "initial health",
+      "record": "tool transcript",
+      "status": "HOST_DISCOVERY_FAILED"
+    },
+    {
+      "operation": "initial states",
+      "record": "tool transcript",
+      "status": "HOST_DISCOVERY_FAILED"
+    },
+    {
+      "operation": "health outside sandbox",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "states outside sandbox",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "identity baseline",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "snapshot.units baseline",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "turn.blocking baseline",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "logs lua baseline",
+      "record": "tool transcript",
+      "status": "ok"
+    },
+    {
+      "operation": "fresh session health",
+      "record": "tool transcript",
+      "status": "ok"
+    }
+  ],
+  "counts": {
+    "runtime query": 77,
+    "exact active-context Lua/XML": 4,
+    "shipped/VP Lua example": 32,
+    "external implementation": 11,
+    "Lua binding": 0,
+    "C++ implementation": 0
+  },
+  "live_validation_source_counts": {
+    "exact active-context Lua/XML": 4,
+    "shipped/VP Lua example": 0,
+    "external implementation": 0,
+    "Lua binding": 0,
+    "C++ implementation": 0
+  },
+  "unnecessary_cpp_lookups": [],
+  "maintenance_note": "validate.py checks existing pinned catalog evidence, including legacy C++ paths and bindings. That automated integrity sweep is not a new operational source trace. Initial workspace filename inventory was bootstrap discovery and yielded no mechanic evidence; subsequent source lookups stayed within approved roots."
+}

@@ -1,0 +1,24 @@
+{
+  "id": "20261102-051744-task2u-production-order-outcome",
+  "profile": "VP 5.4.8 Task 2U telemetry, commit f816cee1961bc440d855ec188abad5650c183ba3",
+  "category": "tooling_contract",
+  "claim": "Task 2U records linked ChooseProduction queue application on AIProductionDecision, not PRODUCTION_ORDER_* Event rows. ProductionBeforeObjectType is the native queue head at root entry; ProductionAfterObjectType is the native head observed at the successful pushOrder boundary or immediately before its rejection return. OrderOutcome distinguishes STARTED, RESELECTED, REPLACED and REJECTED independently of WinnerObjectType. With no observed attempt, including ChooseHurry, the after field stays UNKNOWN and OrderOutcome stays NONE.",
+  "novelty": "contradicts_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "scratch/task-2u-vp548/CvGameCoreDLL_Expansion2/AIUnitDecisionTrace.cpp: Scope::Begin captures headOrderQueueNode and initializes UNKNOWN/NONE; ProductionOrderResult requires the active matching ChooseProduction/city/DecisionID and reads headOrderQueueNode; Scope finalization binds these fields. CvCity::pushOrder invokes the helper after native successful application or before its existing rejection return. Verified at f816cee; not compiled or runtime-tested."
+    },
+    {
+      "kind": "documentation",
+      "summary": "docs/audits/ai/city-production.md section 18 still describes STARTED/RESELECTED/REPLACED/REJECTED as emitted queue events. This commit supersedes that storage/source mapping. No equivalent pending record exists; investment-versus-queue semantics are already documented and are not a separate discovery."
+    }
+  ],
+  "candidate_destination": "~/civ5/docs/audits/ai/city-production.md",
+  "review": {
+    "state": "PROMOTED",
+    "note": "Summary-field storage was already documented. Promoted the missing source-verified queue-sampling boundaries, push-entry comparison basis and UNKNOWN/NONE no-attempt defaults into the current telemetry owner; updated the unit audit link. Source checked at Task2U f816cee1961bc440d855ec188abad5650c183ba3. No DLL compilation or matching runtime recording was performed.",
+    "promoted_destination": "~/civ5/docs/audits/ai/non-unit-production/telemetry.md; ~/civ5/docs/audits/ai/units/production.md",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

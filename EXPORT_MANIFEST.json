@@ -1,0 +1,2320 @@
+{
+  "schema": 1,
+  "source_roots": {
+    "codex": "~/.codex",
+    "workspace": "~/civ5"
+  },
+  "source_revisions": {
+    "civ5-live": "649e94f70591dc2f319c591e4282a9318886408d",
+    "audits_initial_commit": "46a265c2aa3ccf5c991833ef429b4158101c90ca",
+    "vp_runtime_profile": "7307aefdf985a4f401a7996a896283557b896e2b"
+  },
+  "scope": "Current authored policy, custom skills, references, maintained tools, tracked runtime evidence, maintained audit working tree, and discovery records. No inherited Git history.",
+  "historical_hashes": "Hashes inside historical evidence refer to original private artifacts. export_sha256 below identifies the normalized publication bytes. Sanitization does not revalidate historical behavior.",
+  "files": [
+    {
+      "path": ".codex/AGENTS.md",
+      "source": "codex:AGENTS.md",
+      "source_sha256": "19a933f87d69ee2864450d7124792bb70c3559745dc362f05086217549e782bb",
+      "export_sha256": "19a933f87d69ee2864450d7124792bb70c3559745dc362f05086217549e782bb",
+      "source_bytes": 11791,
+      "export_bytes": 11791,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-knowledge-capture/SKILL.md",
+      "source": "codex:skills/civ5-knowledge-capture/SKILL.md",
+      "source_sha256": "771a9b7dfccb28d59d3417015779a58c01af9c7edf52089cc56760e45f9ac635",
+      "export_sha256": "771a9b7dfccb28d59d3417015779a58c01af9c7edf52089cc56760e45f9ac635",
+      "source_bytes": 2841,
+      "export_bytes": 2841,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-knowledge-capture/references/candidate-format.md",
+      "source": "codex:skills/civ5-knowledge-capture/references/candidate-format.md",
+      "source_sha256": "50e176ce85157c0bfe6e2932e2bd3e81496efe47cbfb6a8aa4ffea203be26df3",
+      "export_sha256": "50e176ce85157c0bfe6e2932e2bd3e81496efe47cbfb6a8aa4ffea203be26df3",
+      "source_bytes": 1604,
+      "export_bytes": 1604,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-knowledge-review/SKILL.md",
+      "source": "codex:skills/civ5-knowledge-review/SKILL.md",
+      "source_sha256": "0ace9ed67410cf973dd8b7f75dd39b352933949629381e7f8a63f7af894487af",
+      "export_sha256": "0ace9ed67410cf973dd8b7f75dd39b352933949629381e7f8a63f7af894487af",
+      "source_bytes": 6146,
+      "export_bytes": 6146,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-knowledge-review/agents/openai.yaml",
+      "source": "codex:skills/civ5-knowledge-review/agents/openai.yaml",
+      "source_sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "export_sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "source_bytes": 43,
+      "export_bytes": 43,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-lua-research/SKILL.md",
+      "source": "codex:skills/civ5-lua-research/SKILL.md",
+      "source_sha256": "2f0e276ae1decf3cdd50f0c126b9c5a10e244fe2fce4d6adfb01a406cb24ae56",
+      "export_sha256": "2f0e276ae1decf3cdd50f0c126b9c5a10e244fe2fce4d6adfb01a406cb24ae56",
+      "source_bytes": 6212,
+      "export_bytes": 6212,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/civ5-runtime-control/SKILL.md",
+      "source": "codex:skills/civ5-runtime-control/SKILL.md",
+      "source_sha256": "915f5855a9aeb233b7a1489fff98cbcb985969d9d71314c34e228da6b8fbd10b",
+      "export_sha256": "915f5855a9aeb233b7a1489fff98cbcb985969d9d71314c34e228da6b8fbd10b",
+      "source_bytes": 7199,
+      "export_bytes": 7199,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-audit/SKILL.md",
+      "source": "codex:skills/vp-audit/SKILL.md",
+      "source_sha256": "7f0563ec60a86cfe76f6382039a16830473a6837eff4ca36076144626f0ba6cf",
+      "export_sha256": "7f0563ec60a86cfe76f6382039a16830473a6837eff4ca36076144626f0ba6cf",
+      "source_bytes": 7360,
+      "export_bytes": 7360,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-db-validation/SKILL.md",
+      "source": "codex:skills/vp-db-validation/SKILL.md",
+      "source_sha256": "b3372e4093fa6f068e3d92cf19fd4ed64004aac8a1af22365c3fa738e96e73fd",
+      "export_sha256": "b3372e4093fa6f068e3d92cf19fd4ed64004aac8a1af22365c3fa738e96e73fd",
+      "source_bytes": 5050,
+      "export_bytes": 5050,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-delegated-task/SKILL.md",
+      "source": "codex:skills/vp-delegated-task/SKILL.md",
+      "source_sha256": "42f1503fb540911fde7eef15ed4e40858c508a01315b6faedff45bd7bde07d46",
+      "export_sha256": "42f1503fb540911fde7eef15ed4e40858c508a01315b6faedff45bd7bde07d46",
+      "source_bytes": 2856,
+      "export_bytes": 2856,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-final-verification/SKILL.md",
+      "source": "codex:skills/vp-final-verification/SKILL.md",
+      "source_sha256": "2fdbb73d52dad9781c764ec2054d97f371c4457b9a9a64207004f4c0450f5ce5",
+      "export_sha256": "2fdbb73d52dad9781c764ec2054d97f371c4457b9a9a64207004f4c0450f5ce5",
+      "source_bytes": 6090,
+      "export_bytes": 6090,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-live-test/SKILL.md",
+      "source": "codex:skills/vp-live-test/SKILL.md",
+      "source_sha256": "9a620289a08ec4e5e272ec3be9615d94b60cc40794026dba013eba62a06001be",
+      "export_sha256": "9a620289a08ec4e5e272ec3be9615d94b60cc40794026dba013eba62a06001be",
+      "source_bytes": 12707,
+      "export_bytes": 12707,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-modmod/SKILL.md",
+      "source": "codex:skills/vp-modmod/SKILL.md",
+      "source_sha256": "8db0fb5497170768d2ab7919e40140103791f8bfbf513a531ef67812588a211d",
+      "export_sha256": "8db0fb5497170768d2ab7919e40140103791f8bfbf513a531ef67812588a211d",
+      "source_bytes": 5999,
+      "export_bytes": 5999,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-orchestrator/SKILL.md",
+      "source": "codex:skills/vp-orchestrator/SKILL.md",
+      "source_sha256": "dc5795fe4afade9c00fd10321bbdeb6d19365fea187574b0eba2f28690ef828f",
+      "export_sha256": "dc5795fe4afade9c00fd10321bbdeb6d19365fea187574b0eba2f28690ef828f",
+      "source_bytes": 8093,
+      "export_bytes": 8093,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/skills/vp-upstream-change/SKILL.md",
+      "source": "codex:skills/vp-upstream-change/SKILL.md",
+      "source_sha256": "1aaa65e920239b1676f485a37a47a06f0c7c43e136b92a98d86306b808b710f9",
+      "export_sha256": "1aaa65e920239b1676f485a37a47a06f0c7c43e136b92a98d86306b808b710f9",
+      "source_bytes": 9513,
+      "export_bytes": 9513,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/references/civ5/lookup.md",
+      "source": "codex:references/civ5/lookup.md",
+      "source_sha256": "0ef0aec8db2bf0f2d5af38e54e41c3ab846528012da10ee1c9164f78f281f81c",
+      "export_sha256": "0ef0aec8db2bf0f2d5af38e54e41c3ab846528012da10ee1c9164f78f281f81c",
+      "source_bytes": 5282,
+      "export_bytes": 5282,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/references/civ5/source-map.md",
+      "source": "codex:references/civ5/source-map.md",
+      "source_sha256": "3ae66a61a883a647f896ea0c6d815f936982888536e5745580b431922ad5eb5c",
+      "export_sha256": "3ae66a61a883a647f896ea0c6d815f936982888536e5745580b431922ad5eb5c",
+      "source_bytes": 7520,
+      "export_bytes": 7520,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/.gitignore",
+      "source": "workspace:projects/civ5-live/.gitignore",
+      "source_sha256": "64b0d74a3694d4a9afabd5994b562d8d1aba8ba107e68828f15d985bc5a9c49f",
+      "export_sha256": "64b0d74a3694d4a9afabd5994b562d8d1aba8ba107e68828f15d985bc5a9c49f",
+      "source_bytes": 107,
+      "export_bytes": 107,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/CIV5_LIVE_CAPABILITIES.md",
+      "source": "workspace:projects/civ5-live/CIV5_LIVE_CAPABILITIES.md",
+      "source_sha256": "09ff3c0b5ae297d6fe7337cc46d39a6f28bfeb83b8bf31a1fa2d89ac826edb02",
+      "export_sha256": "09ff3c0b5ae297d6fe7337cc46d39a6f28bfeb83b8bf31a1fa2d89ac826edb02",
+      "source_bytes": 33523,
+      "export_bytes": 33523,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/README.md",
+      "source": "workspace:projects/civ5-live/README.md",
+      "source_sha256": "d44b7117b960dce0814df4c0d8eede7b7f5f8f7ad0ccfe07ad06f6ad412ef9d0",
+      "export_sha256": "d44b7117b960dce0814df4c0d8eede7b7f5f8f7ad0ccfe07ad06f6ad412ef9d0",
+      "source_bytes": 12382,
+      "export_bytes": 12382,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/THIRD_PARTY_NOTICES.md",
+      "source": "workspace:projects/civ5-live/THIRD_PARTY_NOTICES.md",
+      "source_sha256": "23197d5754430c3fcac7ed1987e804a5fda6482ab71afbe8b281e597a87d3538",
+      "export_sha256": "23197d5754430c3fcac7ed1987e804a5fda6482ab71afbe8b281e597a87d3538",
+      "source_bytes": 2679,
+      "export_bytes": 2679,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/civ5_live.py",
+      "source": "workspace:projects/civ5-live/civ5_live.py",
+      "source_sha256": "0c243632e19a25caa2de1ff3465eae33f57bef126975ba72c1b29a84e4072c2d",
+      "export_sha256": "0c243632e19a25caa2de1ff3465eae33f57bef126975ba72c1b29a84e4072c2d",
+      "source_bytes": 42484,
+      "export_bytes": 42484,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/corpus.json",
+      "source": "workspace:projects/civ5-live/corpus.json",
+      "source_sha256": "942140c39d9e3a728e14106bf1ae571ba95fd23a105b64f2f645f377781565e3",
+      "export_sha256": "942140c39d9e3a728e14106bf1ae571ba95fd23a105b64f2f645f377781565e3",
+      "source_bytes": 1098,
+      "export_bytes": 1098,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/docs/MENU-AND-SAVES.md",
+      "source": "workspace:projects/civ5-live/docs/MENU-AND-SAVES.md",
+      "source_sha256": "70f85e3259df36150027047d116c05181499d6f9005c175107300f25c2b55db4",
+      "export_sha256": "70f85e3259df36150027047d116c05181499d6f9005c175107300f25c2b55db4",
+      "source_bytes": 6820,
+      "export_bytes": 6820,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/docs/ROUTINE-INTERRUPTIONS.md",
+      "source": "workspace:projects/civ5-live/docs/ROUTINE-INTERRUPTIONS.md",
+      "source_sha256": "e4d8e37dd783a0dce6b05d60676305ea3ddf4dab86fe0430984bf5a2996e003d",
+      "export_sha256": "e4d8e37dd783a0dce6b05d60676305ea3ddf4dab86fe0430984bf5a2996e003d",
+      "source_bytes": 9878,
+      "export_bytes": 9878,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/examples/spawn-promote-inspect.json",
+      "source": "workspace:projects/civ5-live/examples/spawn-promote-inspect.json",
+      "source_sha256": "bf7a03cfd4220adca183e942f62bb79695b56f7ae7a4fc8daa440e058ba40d10",
+      "export_sha256": "bf7a03cfd4220adca183e942f62bb79695b56f7ae7a4fc8daa440e058ba40d10",
+      "source_bytes": 538,
+      "export_bytes": 538,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/helper-sources.json",
+      "source": "workspace:projects/civ5-live/helper-sources.json",
+      "source_sha256": "fb44acdf70e49a7390e8a8d5573a7421ca4a0676648108497ce1b9ba51f6786e",
+      "export_sha256": "fb44acdf70e49a7390e8a8d5573a7421ca4a0676648108497ce1b9ba51f6786e",
+      "source_bytes": 8057,
+      "export_bytes": 8057,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/city-constructible.lua",
+      "source": "workspace:projects/civ5-live/lua/city-constructible.lua",
+      "source_sha256": "515f29aa611db3541888dffb387f7ad101dfd7a7e8c43753284e116e9e5dfeb2",
+      "export_sha256": "515f29aa611db3541888dffb387f7ad101dfd7a7e8c43753284e116e9e5dfeb2",
+      "source_bytes": 629,
+      "export_bytes": 629,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/city-exit.lua",
+      "source": "workspace:projects/civ5-live/lua/city-exit.lua",
+      "source_sha256": "f7d6a269699be7b63882dee2f3ba18663771ce23e045aa8fc2da645da8fcc0ea",
+      "export_sha256": "f7d6a269699be7b63882dee2f3ba18663771ce23e045aa8fc2da645da8fcc0ea",
+      "source_bytes": 191,
+      "export_bytes": 191,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/city-open.lua",
+      "source": "workspace:projects/civ5-live/lua/city-open.lua",
+      "source_sha256": "3ff90d2ba4ddbf0242be9f7c4f1b68e70fcf81f691cfdc4c75304e5d4658db8e",
+      "export_sha256": "3ff90d2ba4ddbf0242be9f7c4f1b68e70fcf81f691cfdc4c75304e5d4658db8e",
+      "source_bytes": 269,
+      "export_bytes": 269,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/city-trainable.lua",
+      "source": "workspace:projects/civ5-live/lua/city-trainable.lua",
+      "source_sha256": "b2d6ceded28a2a4c434a9f05d17f7a96d92a7be3d6e60cef0001046ca2d30934",
+      "export_sha256": "b2d6ceded28a2a4c434a9f05d17f7a96d92a7be3d6e60cef0001046ca2d30934",
+      "source_bytes": 461,
+      "export_bytes": 461,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/complete-load.lua",
+      "source": "workspace:projects/civ5-live/lua/complete-load.lua",
+      "source_sha256": "e676394f222032a58bdfd787a46bc51171489081dae6bcaa9fc892b9db679a80",
+      "export_sha256": "e676394f222032a58bdfd787a46bc51171489081dae6bcaa9fc892b9db679a80",
+      "source_bytes": 362,
+      "export_bytes": 362,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/discussion-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/discussion-inspect.lua",
+      "source_sha256": "2f1a8cbb606904346ecbcb4ff60ab249a3f2810973f46bc857c3ad55aa85ed99",
+      "export_sha256": "2f1a8cbb606904346ecbcb4ff60ab249a3f2810973f46bc857c3ad55aa85ed99",
+      "source_bytes": 770,
+      "export_bytes": 770,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/discussion-resolve.lua",
+      "source": "workspace:projects/civ5-live/lua/discussion-resolve.lua",
+      "source_sha256": "44365e6e283e50750fa3215ce742beac826fd47dc45fef860ab690433d6ba7d1",
+      "export_sha256": "44365e6e283e50750fa3215ce742beac826fd47dc45fef860ab690433d6ba7d1",
+      "source_bytes": 473,
+      "export_bytes": 473,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/discussion-shape.lua",
+      "source": "workspace:projects/civ5-live/lua/discussion-shape.lua",
+      "source_sha256": "d2c126829fa036bd7f280a0e5ee6413143596a3ad3c776ac6f3ff0460d34e3f9",
+      "export_sha256": "d2c126829fa036bd7f280a0e5ee6413143596a3ad3c776ac6f3ff0460d34e3f9",
+      "source_bytes": 605,
+      "export_bytes": 605,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/end-turn.lua",
+      "source": "workspace:projects/civ5-live/lua/end-turn.lua",
+      "source_sha256": "45c70c563f92a8d2e8c3dab0fd7943e91bef9a43094fb3755a59b42c2e32ae39",
+      "export_sha256": "45c70c563f92a8d2e8c3dab0fd7943e91bef9a43094fb3755a59b42c2e32ae39",
+      "source_bytes": 460,
+      "export_bytes": 460,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/gold-change.lua",
+      "source": "workspace:projects/civ5-live/lua/gold-change.lua",
+      "source_sha256": "01e37a067b1b0f7da295817c9ca72cb5fedfd010031a2918a6927833c658e7f1",
+      "export_sha256": "01e37a067b1b0f7da295817c9ca72cb5fedfd010031a2918a6927833c658e7f1",
+      "source_bytes": 418,
+      "export_bytes": 418,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/gold.lua",
+      "source": "workspace:projects/civ5-live/lua/gold.lua",
+      "source_sha256": "40ebea24a62bd83af13a2706e117810d2c3a6fbc2fccbb13054860c4bb19756f",
+      "export_sha256": "40ebea24a62bd83af13a2706e117810d2c3a6fbc2fccbb13054860c4bb19756f",
+      "source_bytes": 190,
+      "export_bytes": 190,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/identity.lua",
+      "source": "workspace:projects/civ5-live/lua/identity.lua",
+      "source_sha256": "2d31e473dcf23837bf609b10a511de13f25a3226b8a6019193b03c5f26ec3364",
+      "export_sha256": "2d31e473dcf23837bf609b10a511de13f25a3226b8a6019193b03c5f26ec3364",
+      "source_bytes": 322,
+      "export_bytes": 322,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/leader-close.lua",
+      "source": "workspace:projects/civ5-live/lua/leader-close.lua",
+      "source_sha256": "837a6e457c7c47c3236a8fffe7c70784c89c7abc50ab69fbbdb9fde462f6ed0d",
+      "export_sha256": "837a6e457c7c47c3236a8fffe7c70784c89c7abc50ab69fbbdb9fde462f6ed0d",
+      "source_bytes": 282,
+      "export_bytes": 282,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/leader-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/leader-inspect.lua",
+      "source_sha256": "0e57e34fd78b31166532c2d8d1ff61d300ce88763ea270b8c8207783dc114a6c",
+      "export_sha256": "0e57e34fd78b31166532c2d8d1ff61d300ce88763ea270b8c8207783dc114a6c",
+      "source_bytes": 112,
+      "export_bytes": 112,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/leader-state.lua",
+      "source": "workspace:projects/civ5-live/lua/leader-state.lua",
+      "source_sha256": "9fcf84d6717ec99e1d6a957ae7c13c0dad9006ab805b543e21d049f9388b7984",
+      "export_sha256": "9fcf84d6717ec99e1d6a957ae7c13c0dad9006ab805b543e21d049f9388b7984",
+      "source_bytes": 693,
+      "export_bytes": 693,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mod-active.lua",
+      "source": "workspace:projects/civ5-live/lua/mod-active.lua",
+      "source_sha256": "cab539fdb3263cd55c06cba1683d0d554053c04c509d9dfbbe5c05ead5004db4",
+      "export_sha256": "cab539fdb3263cd55c06cba1683d0d554053c04c509d9dfbbe5c05ead5004db4",
+      "source_bytes": 239,
+      "export_bytes": 239,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mod-enable.lua",
+      "source": "workspace:projects/civ5-live/lua/mod-enable.lua",
+      "source_sha256": "30e7749af7787d8c399b942e95d29cad551f747fc6a44db9829de6904ab408c5",
+      "export_sha256": "30e7749af7787d8c399b942e95d29cad551f747fc6a44db9829de6904ab408c5",
+      "source_bytes": 207,
+      "export_bytes": 207,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mod-installed.lua",
+      "source": "workspace:projects/civ5-live/lua/mod-installed.lua",
+      "source_sha256": "315554db9f5af043ac8cfa0244c79067457022a7c7d7aa6f8d71bb2f3c268c85",
+      "export_sha256": "315554db9f5af043ac8cfa0244c79067457022a7c7d7aa6f8d71bb2f3c268c85",
+      "source_bytes": 223,
+      "export_bytes": 223,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mod-selection.lua",
+      "source": "workspace:projects/civ5-live/lua/mod-selection.lua",
+      "source_sha256": "df0ebc458442a322babbe1e8c92288ca0eb181c0096c171529bb05b30678dd43",
+      "export_sha256": "df0ebc458442a322babbe1e8c92288ca0eb181c0096c171529bb05b30678dd43",
+      "source_bytes": 264,
+      "export_bytes": 264,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mods-continue.lua",
+      "source": "workspace:projects/civ5-live/lua/mods-continue.lua",
+      "source_sha256": "815d53ca80a51bc1e3f45058d1262e9bec1d5d2c943078a5495e26213ba70fa1",
+      "export_sha256": "815d53ca80a51bc1e3f45058d1262e9bec1d5d2c943078a5495e26213ba70fa1",
+      "source_bytes": 146,
+      "export_bytes": 146,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mods-open.lua",
+      "source": "workspace:projects/civ5-live/lua/mods-open.lua",
+      "source_sha256": "c1f2395409b25771e1c1d66a47c9e71f4fc801f1bf3988137cfac1b0eeb4e17c",
+      "export_sha256": "c1f2395409b25771e1c1d66a47c9e71f4fc801f1bf3988137cfac1b0eeb4e17c",
+      "source_bytes": 86,
+      "export_bytes": 86,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mods-setup.lua",
+      "source": "workspace:projects/civ5-live/lua/mods-setup.lua",
+      "source_sha256": "a0ce8be8ad9e2e7f807fb99728fd472ab0ad91a69686b27c32e18e9b6192a17b",
+      "export_sha256": "a0ce8be8ad9e2e7f807fb99728fd472ab0ad91a69686b27c32e18e9b6192a17b",
+      "source_bytes": 115,
+      "export_bytes": 115,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mods-single.lua",
+      "source": "workspace:projects/civ5-live/lua/mods-single.lua",
+      "source_sha256": "8206c163b32cdd6f8806790e4d343050ce50e35382cd8273cd60a50a72484b5f",
+      "export_sha256": "8206c163b32cdd6f8806790e4d343050ce50e35382cd8273cd60a50a72484b5f",
+      "source_bytes": 144,
+      "export_bytes": 144,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/mods-start.lua",
+      "source": "workspace:projects/civ5-live/lua/mods-start.lua",
+      "source_sha256": "eac2577f7f57c808c6d7b4aa154cda615db900792c17371d3cad17dca1875aa7",
+      "export_sha256": "eac2577f7f57c808c6d7b4aa154cda615db900792c17371d3cad17dca1875aa7",
+      "source_bytes": 443,
+      "export_bytes": 443,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/operator-turn.lua",
+      "source": "workspace:projects/civ5-live/lua/operator-turn.lua",
+      "source_sha256": "2f97399f915c2037e00e4367df0fad41a6b0fa644a4a0196809881a7e8846432",
+      "export_sha256": "2f97399f915c2037e00e4367df0fad41a6b0fa644a4a0196809881a7e8846432",
+      "source_bytes": 278,
+      "export_bytes": 278,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/production-automation-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/production-automation-inspect.lua",
+      "source_sha256": "d3dd7aba089c3a6cbd148ec2201c37129c83fbbe2f496b4b853c0bb8683a6c15",
+      "export_sha256": "d3dd7aba089c3a6cbd148ec2201c37129c83fbbe2f496b4b853c0bb8683a6c15",
+      "source_bytes": 884,
+      "export_bytes": 884,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/production-automation.lua",
+      "source": "workspace:projects/civ5-live/lua/production-automation.lua",
+      "source_sha256": "cd8a9f7c51633d89b875d9bf0d1796b2fcf698050ec446d414f68d0e30c9c298",
+      "export_sha256": "cd8a9f7c51633d89b875d9bf0d1796b2fcf698050ec446d414f68d0e30c9c298",
+      "source_bytes": 807,
+      "export_bytes": 807,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/production-choose.lua",
+      "source": "workspace:projects/civ5-live/lua/production-choose.lua",
+      "source_sha256": "4146ad5f1a1b52aaadc4cc9bc9ec7939d022c799ef1accdd319ac4fc7a62e160",
+      "export_sha256": "4146ad5f1a1b52aaadc4cc9bc9ec7939d022c799ef1accdd319ac4fc7a62e160",
+      "source_bytes": 940,
+      "export_bytes": 940,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/production-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/production-inspect.lua",
+      "source_sha256": "0298608710b1ac23df3c3730424b21b7b3112d2e2019e08029c9b9e3804de47d",
+      "export_sha256": "0298608710b1ac23df3c3730424b21b7b3112d2e2019e08029c9b9e3804de47d",
+      "source_bytes": 539,
+      "export_bytes": 539,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/production-queue.lua",
+      "source": "workspace:projects/civ5-live/lua/production-queue.lua",
+      "source_sha256": "e74fbe9f735c30dfc0c6b61d221818c7dac80fcccbd1baae63b768f1c8e1b734",
+      "export_sha256": "e74fbe9f735c30dfc0c6b61d221818c7dac80fcccbd1baae63b768f1c8e1b734",
+      "source_bytes": 621,
+      "export_bytes": 621,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/relay-error-smoke.lua",
+      "source": "workspace:projects/civ5-live/lua/relay-error-smoke.lua",
+      "source_sha256": "b7a471fb60cb477cc1c464dc36bc3a9a62bfe9ce3dd4c8e9739308687e649815",
+      "export_sha256": "b7a471fb60cb477cc1c464dc36bc3a9a62bfe9ce3dd4c8e9739308687e649815",
+      "source_bytes": 38,
+      "export_bytes": 38,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/research-available.lua",
+      "source": "workspace:projects/civ5-live/lua/research-available.lua",
+      "source_sha256": "e8a17f1f419fb1b273ec9ba57c17b75c406567a2e929af5fab43558e2363786b",
+      "export_sha256": "e8a17f1f419fb1b273ec9ba57c17b75c406567a2e929af5fab43558e2363786b",
+      "source_bytes": 370,
+      "export_bytes": 370,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/research-choose.lua",
+      "source": "workspace:projects/civ5-live/lua/research-choose.lua",
+      "source_sha256": "71ac3cea9d930cd1b8a543354034c7c5286ffb9c18a9b881bacc41795e139535",
+      "export_sha256": "71ac3cea9d930cd1b8a543354034c7c5286ffb9c18a9b881bacc41795e139535",
+      "source_bytes": 353,
+      "export_bytes": 353,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/research-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/research-inspect.lua",
+      "source_sha256": "c47ad6cad2fbc9a62252d296abad30bfbcf89ce03965a67e996109aec288fcbf",
+      "export_sha256": "c47ad6cad2fbc9a62252d296abad30bfbcf89ce03965a67e996109aec288fcbf",
+      "source_bytes": 425,
+      "export_bytes": 425,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/research-queue.lua",
+      "source": "workspace:projects/civ5-live/lua/research-queue.lua",
+      "source_sha256": "0956d1f0e35796a73e7631f9a5619361ced5edc4655804737042ac24c54cc7c1",
+      "export_sha256": "0956d1f0e35796a73e7631f9a5619361ced5edc4655804737042ac24c54cc7c1",
+      "source_bytes": 511,
+      "export_bytes": 511,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/resolve.lua",
+      "source": "workspace:projects/civ5-live/lua/resolve.lua",
+      "source_sha256": "def49eceed8e7b3ba8fee1f4c84507b5e6a83cac3976272840459f6d9db933ae",
+      "export_sha256": "def49eceed8e7b3ba8fee1f4c84507b5e6a83cac3976272840459f6d9db933ae",
+      "source_bytes": 125,
+      "export_bytes": 125,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/return-menu.lua",
+      "source": "workspace:projects/civ5-live/lua/return-menu.lua",
+      "source_sha256": "e104b4794128fbb33b69aba6401aa73fe3db37078e58a44db9f7fb7709a1ada0",
+      "export_sha256": "e104b4794128fbb33b69aba6401aa73fe3db37078e58a44db9f7fb7709a1ada0",
+      "source_bytes": 197,
+      "export_bytes": 197,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/save-load.lua",
+      "source": "workspace:projects/civ5-live/lua/save-load.lua",
+      "source_sha256": "8e696fa7da39364cba891532eaa488cf5058732f3452198b7a3e88bfdf8e59d4",
+      "export_sha256": "8e696fa7da39364cba891532eaa488cf5058732f3452198b7a3e88bfdf8e59d4",
+      "source_bytes": 338,
+      "export_bytes": 338,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/save-open.lua",
+      "source": "workspace:projects/civ5-live/lua/save-open.lua",
+      "source_sha256": "34b71936077e82387eb3780c562e7fef484d103375bbb546daef81c06ef4ca2a",
+      "export_sha256": "34b71936077e82387eb3780c562e7fef484d103375bbb546daef81c06ef4ca2a",
+      "source_bytes": 99,
+      "export_bytes": 99,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/saves.lua",
+      "source": "workspace:projects/civ5-live/lua/saves.lua",
+      "source_sha256": "cb570f528d2486e98d64ced7e08d29f40dc294dac4c6f8f2f1f8642a12233118",
+      "export_sha256": "cb570f528d2486e98d64ced7e08d29f40dc294dac4c6f8f2f1f8642a12233118",
+      "source_bytes": 230,
+      "export_bytes": 230,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-building-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-building-inspect.lua",
+      "source_sha256": "5fc402632bde39a395c3184c6bd0b2f46b8eeb21cb49a604d6956c840142b6f2",
+      "export_sha256": "5fc402632bde39a395c3184c6bd0b2f46b8eeb21cb49a604d6956c840142b6f2",
+      "source_bytes": 342,
+      "export_bytes": 342,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-building-set.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-building-set.lua",
+      "source_sha256": "90d2026e18665920fdaf7225823cd46587d63c934ade8b7ca95d6126d990a31c",
+      "export_sha256": "90d2026e18665920fdaf7225823cd46587d63c934ade8b7ca95d6126d990a31c",
+      "source_bytes": 519,
+      "export_bytes": 519,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-city-found.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-city-found.lua",
+      "source_sha256": "93f9fd4b52cfa6a7aa59fe19b4701f44eedc4c819f11267e962ed01927c6168c",
+      "export_sha256": "93f9fd4b52cfa6a7aa59fe19b4701f44eedc4c819f11267e962ed01927c6168c",
+      "source_bytes": 553,
+      "export_bytes": 553,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-city-heal.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-city-heal.lua",
+      "source_sha256": "399f9ab32553146a7eae8adb475bba7f171c3c800fbd4ca1f92444a6ba61ee79",
+      "export_sha256": "399f9ab32553146a7eae8adb475bba7f171c3c800fbd4ca1f92444a6ba61ee79",
+      "source_bytes": 277,
+      "export_bytes": 277,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-city-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-city-inspect.lua",
+      "source_sha256": "f69214509f053e9054fbb97eba3dae0db4d3ea3be6f7f859091f28fd62cc81d2",
+      "export_sha256": "f69214509f053e9054fbb97eba3dae0db4d3ea3be6f7f859091f28fd62cc81d2",
+      "source_bytes": 282,
+      "export_bytes": 282,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-city-population.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-city-population.lua",
+      "source_sha256": "e6392d49fd4dce6dc2bb63a0f72616316c81afde72bbb318c6fd11e24e8c604a",
+      "export_sha256": "e6392d49fd4dce6dc2bb63a0f72616316c81afde72bbb318c6fd11e24e8c604a",
+      "source_bytes": 310,
+      "export_bytes": 310,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-player-resource-adjust.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-player-resource-adjust.lua",
+      "source_sha256": "344fb10bbe16029bff00aaf2f5535f08f5aa89e8a8f6a60586cef8c663fa3e8e",
+      "export_sha256": "344fb10bbe16029bff00aaf2f5535f08f5aa89e8a8f6a60586cef8c663fa3e8e",
+      "source_bytes": 946,
+      "export_bytes": 946,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-player-resource-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-player-resource-inspect.lua",
+      "source_sha256": "d750cd5083ab36b589f95b04a1e2765e5efc0ec1f8e9acdb7f996b4fdd4d3182",
+      "export_sha256": "d750cd5083ab36b589f95b04a1e2765e5efc0ec1f8e9acdb7f996b4fdd4d3182",
+      "source_bytes": 434,
+      "export_bytes": 434,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-plot-feature.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-plot-feature.lua",
+      "source_sha256": "688d80c4c7a9e1d536974db1916a4e660a16feac01338c3563425c3d37d54f0a",
+      "export_sha256": "688d80c4c7a9e1d536974db1916a4e660a16feac01338c3563425c3d37d54f0a",
+      "source_bytes": 1065,
+      "export_bytes": 1065,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-plot-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-plot-inspect.lua",
+      "source_sha256": "a8ab68e88179c6dc1794e5580cae163ba41e71df879064fff259f130be10b3b6",
+      "export_sha256": "a8ab68e88179c6dc1794e5580cae163ba41e71df879064fff259f130be10b3b6",
+      "source_bytes": 364,
+      "export_bytes": 364,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-plot-resource.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-plot-resource.lua",
+      "source_sha256": "9e0896c43435093f4a61d89212853c6ecb68064536ff4b59f5cf0d0d85869ff5",
+      "export_sha256": "9e0896c43435093f4a61d89212853c6ecb68064536ff4b59f5cf0d0d85869ff5",
+      "source_bytes": 1272,
+      "export_bytes": 1272,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-plot-terrain.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-plot-terrain.lua",
+      "source_sha256": "44d3624b8141c55c1c4c48a5daa0126cebe2e713fd3d81fd011b999822662958",
+      "export_sha256": "44d3624b8141c55c1c4c48a5daa0126cebe2e713fd3d81fd011b999822662958",
+      "source_bytes": 772,
+      "export_bytes": 772,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-tech-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-tech-inspect.lua",
+      "source_sha256": "72cd3bf0b6562c06e467fb56441a3b421eccb7ae5b4ba2ead3c438bdfcdc8f76",
+      "export_sha256": "72cd3bf0b6562c06e467fb56441a3b421eccb7ae5b4ba2ead3c438bdfcdc8f76",
+      "source_bytes": 263,
+      "export_bytes": 263,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-tech-set.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-tech-set.lua",
+      "source_sha256": "3e383a5a693b0faebf4246767c6b2a9de6eaa1b26b62de5583e3f1a0bd18f890",
+      "export_sha256": "3e383a5a693b0faebf4246767c6b2a9de6eaa1b26b62de5583e3f1a0bd18f890",
+      "source_bytes": 806,
+      "export_bytes": 806,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-attacks.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-attacks.lua",
+      "source_sha256": "0717f1d867e4fb09b1d847c782c3709cbf6c85aaa85f71f359ed658af7e23965",
+      "export_sha256": "0717f1d867e4fb09b1d847c782c3709cbf6c85aaa85f71f359ed658af7e23965",
+      "source_bytes": 484,
+      "export_bytes": 484,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-heal.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-heal.lua",
+      "source_sha256": "e1ce137fc6f3a2e0373df1fa0b96b3a70870f9f68d6ce34f8ce479406a7b2957",
+      "export_sha256": "e1ce137fc6f3a2e0373df1fa0b96b3a70870f9f68d6ce34f8ce479406a7b2957",
+      "source_bytes": 340,
+      "export_bytes": 340,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-inspect.lua",
+      "source_sha256": "0d08edbd68a1ae91c873c89ea23a46c5faef5953a843bf0eb6b1d184c8a24f53",
+      "export_sha256": "0d08edbd68a1ae91c873c89ea23a46c5faef5953a843bf0eb6b1d184c8a24f53",
+      "source_bytes": 1066,
+      "export_bytes": 1066,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-moves.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-moves.lua",
+      "source_sha256": "250ff170ffc630ab8942a883895fa0a28010494e91457277a12e4f8091cb17b3",
+      "export_sha256": "250ff170ffc630ab8942a883895fa0a28010494e91457277a12e4f8091cb17b3",
+      "source_bytes": 358,
+      "export_bytes": 358,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-promotion.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-promotion.lua",
+      "source_sha256": "d3b125d150fc890f44dfa85272db396d55e81ae76e9c261828969b8eb041ec2a",
+      "export_sha256": "d3b125d150fc890f44dfa85272db396d55e81ae76e9c261828969b8eb041ec2a",
+      "source_bytes": 687,
+      "export_bytes": 687,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-spawn.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-spawn.lua",
+      "source_sha256": "84117ae84e5eb6007244ca3bc82d5c442cffad6d6adb188dcfbd73371e562302",
+      "export_sha256": "84117ae84e5eb6007244ca3bc82d5c442cffad6d6adb188dcfbd73371e562302",
+      "source_bytes": 812,
+      "export_bytes": 812,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/scenario-unit-xp.lua",
+      "source": "workspace:projects/civ5-live/lua/scenario-unit-xp.lua",
+      "source_sha256": "a82c402ece88a86db2950cc09a8714ed293c974483ae0d40e94fe1b58b6215ae",
+      "export_sha256": "a82c402ece88a86db2950cc09a8714ed293c974483ae0d40e94fe1b58b6215ae",
+      "source_bytes": 501,
+      "export_bytes": 501,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-cities.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-cities.lua",
+      "source_sha256": "e96a629444eb850a5c6bf054617242f0f7c24a9257493f04338d3c66f89e10da",
+      "export_sha256": "e96a629444eb850a5c6bf054617242f0f7c24a9257493f04338d3c66f89e10da",
+      "source_bytes": 718,
+      "export_bytes": 718,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-city-buildings.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-city-buildings.lua",
+      "source_sha256": "3512ee69ca4cd00d7aa008c94973200fbeae96514c0d07417c52e11db2b40b3e",
+      "export_sha256": "3512ee69ca4cd00d7aa008c94973200fbeae96514c0d07417c52e11db2b40b3e",
+      "source_bytes": 524,
+      "export_bytes": 524,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-city-plots.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-city-plots.lua",
+      "source_sha256": "0b05297d11752cd15d101e03002408f5df39e8a35c927f132d03d8ea36a7db5f",
+      "export_sha256": "0b05297d11752cd15d101e03002408f5df39e8a35c927f132d03d8ea36a7db5f",
+      "source_bytes": 805,
+      "export_bytes": 805,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-city.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-city.lua",
+      "source_sha256": "1eff92a5ae47c03aa4e4173fc8a5678e9f9db6b8027e628bdb1eddc9c6c2e3fe",
+      "export_sha256": "1eff92a5ae47c03aa4e4173fc8a5678e9f9db6b8027e628bdb1eddc9c6c2e3fe",
+      "source_bytes": 1089,
+      "export_bytes": 1089,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-page.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-page.lua",
+      "source_sha256": "2d22a49af76677b179a26daec34e936284109c58a18236798ad9631a1bb5270a",
+      "export_sha256": "2d22a49af76677b179a26daec34e936284109c58a18236798ad9631a1bb5270a",
+      "source_bytes": 484,
+      "export_bytes": 484,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-player.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-player.lua",
+      "source_sha256": "7deae2dfddf7f19cf5725c696b403b208040a893ee04a6d827d715d50f892550",
+      "export_sha256": "7deae2dfddf7f19cf5725c696b403b208040a893ee04a6d827d715d50f892550",
+      "source_bytes": 864,
+      "export_bytes": 864,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-resources.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-resources.lua",
+      "source_sha256": "ea9a86563e99f616587937e4effb9ce81961395622035eaeeb74df5147fc203a",
+      "export_sha256": "ea9a86563e99f616587937e4effb9ce81961395622035eaeeb74df5147fc203a",
+      "source_bytes": 581,
+      "export_bytes": 581,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-techs.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-techs.lua",
+      "source_sha256": "482cd0960f4edcc22fb057be4b06ab5094274b5317592879e36d79e0dd74b368",
+      "export_sha256": "482cd0960f4edcc22fb057be4b06ab5094274b5317592879e36d79e0dd74b368",
+      "source_bytes": 385,
+      "export_bytes": 385,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-unit-promotions.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-unit-promotions.lua",
+      "source_sha256": "7726c22402df01741eb9fbc7ba5fbcfca0e5637d0643ccc308e1da6e26af62d7",
+      "export_sha256": "7726c22402df01741eb9fbc7ba5fbcfca0e5637d0643ccc308e1da6e26af62d7",
+      "source_bytes": 405,
+      "export_bytes": 405,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot-units.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot-units.lua",
+      "source_sha256": "ba5f693d8514a09e61fffdc32cf8cd08b8dc2eb6835174ff5e4f28032f21d5b5",
+      "export_sha256": "ba5f693d8514a09e61fffdc32cf8cd08b8dc2eb6835174ff5e4f28032f21d5b5",
+      "source_bytes": 766,
+      "export_bytes": 766,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/snapshot.lua",
+      "source": "workspace:projects/civ5-live/lua/snapshot.lua",
+      "source_sha256": "5160dd864e3243346a645663761d9d131765bfef0f4c5d59289f74aebcf57a5f",
+      "export_sha256": "5160dd864e3243346a645663761d9d131765bfef0f4c5d59289f74aebcf57a5f",
+      "source_bytes": 630,
+      "export_bytes": 630,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/tech-award-dismiss.lua",
+      "source": "workspace:projects/civ5-live/lua/tech-award-dismiss.lua",
+      "source_sha256": "0b3c1a1d8c45400f7af0b5033d7c6ef6dae915c7b316b39ac1c270aabb56a3fe",
+      "export_sha256": "0b3c1a1d8c45400f7af0b5033d7c6ef6dae915c7b316b39ac1c270aabb56a3fe",
+      "source_bytes": 79,
+      "export_bytes": 79,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/tech-award-inspect.lua",
+      "source": "workspace:projects/civ5-live/lua/tech-award-inspect.lua",
+      "source_sha256": "26767351b001124e61c1b00b804b9cca236f5a0bcc4aea7f05993943b6f0068c",
+      "export_sha256": "26767351b001124e61c1b00b804b9cca236f5a0bcc4aea7f05993943b6f0068c",
+      "source_bytes": 72,
+      "export_bytes": 72,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/turn-blocking.lua",
+      "source": "workspace:projects/civ5-live/lua/turn-blocking.lua",
+      "source_sha256": "5fc54b20a23e142a690b6fb60a6a929c941160465c48dab6408e201b3b1f8f9b",
+      "export_sha256": "5fc54b20a23e142a690b6fb60a6a929c941160465c48dab6408e201b3b1f8f9b",
+      "source_bytes": 621,
+      "export_bytes": 621,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/turn-units-skip.lua",
+      "source": "workspace:projects/civ5-live/lua/turn-units-skip.lua",
+      "source_sha256": "c24fe25089781e2d7fe6f2d37c0b2e356826ffcb67f5b6bb2333cd4aa0dfe11d",
+      "export_sha256": "c24fe25089781e2d7fe6f2d37c0b2e356826ffcb67f5b6bb2333cd4aa0dfe11d",
+      "source_bytes": 656,
+      "export_bytes": 656,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/turn.lua",
+      "source": "workspace:projects/civ5-live/lua/turn.lua",
+      "source_sha256": "49cde0f817c89f5caa5556e9c0231e0c7360be4a41c98b76fe558870f77cf6bc",
+      "export_sha256": "49cde0f817c89f5caa5556e9c0231e0c7360be4a41c98b76fe558870f77cf6bc",
+      "source_bytes": 71,
+      "export_bytes": 71,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/ui-selection.lua",
+      "source": "workspace:projects/civ5-live/lua/ui-selection.lua",
+      "source_sha256": "b4cdd97941433f931ecc74056e5c5fd387b33047caad2a68e289ccf5ed25915c",
+      "export_sha256": "b4cdd97941433f931ecc74056e5c5fd387b33047caad2a68e289ccf5ed25915c",
+      "source_bytes": 356,
+      "export_bytes": 356,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/unit-actions.lua",
+      "source": "workspace:projects/civ5-live/lua/unit-actions.lua",
+      "source_sha256": "1b715eea036dff63f0b23fe92b5654b9a63c6de3c7c6e8a113ec2c9da3808ed7",
+      "export_sha256": "1b715eea036dff63f0b23fe92b5654b9a63c6de3c7c6e8a113ec2c9da3808ed7",
+      "source_bytes": 1375,
+      "export_bytes": 1375,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/unit-found-city-action.lua",
+      "source": "workspace:projects/civ5-live/lua/unit-found-city-action.lua",
+      "source_sha256": "b02449bfae94ad5990a9b70944d2d392c1676a1da1371601b1b1d6d53ccbf130",
+      "export_sha256": "b02449bfae94ad5990a9b70944d2d392c1676a1da1371601b1b1d6d53ccbf130",
+      "source_bytes": 1092,
+      "export_bytes": 1092,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/lua/unit-found-city.lua",
+      "source": "workspace:projects/civ5-live/lua/unit-found-city.lua",
+      "source_sha256": "70e2e86163d3214d29a4b6ff8e0a639033d7c63f1026892cd903b4e5f0c0d954",
+      "export_sha256": "70e2e86163d3214d29a4b6ff8e0a639033d7c63f1026892cd903b4e5f0c0d954",
+      "source_bytes": 932,
+      "export_bytes": 932,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/recipes.json",
+      "source": "workspace:projects/civ5-live/recipes.json",
+      "source_sha256": "1957be282b6501a9d52cf874dd59dda2fcea2a6324af6a6b2d831583a8d61540",
+      "export_sha256": "1957be282b6501a9d52cf874dd59dda2fcea2a6324af6a6b2d831583a8d61540",
+      "source_bytes": 280059,
+      "export_bytes": 280059,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_batch.py",
+      "source": "workspace:projects/civ5-live/tests/test_batch.py",
+      "source_sha256": "2502e664aafdb19b6ec0451c0bdf518c605056bd1c5c51d1a4568ea9bc4392e2",
+      "export_sha256": "2502e664aafdb19b6ec0451c0bdf518c605056bd1c5c51d1a4568ea9bc4392e2",
+      "source_bytes": 13713,
+      "export_bytes": 13713,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_batch_references.py",
+      "source": "workspace:projects/civ5-live/tests/test_batch_references.py",
+      "source_sha256": "156201c4ec739ed1ecde8afc0daa6b0befbdcc18ec960e279d080e4cc76593f6",
+      "export_sha256": "156201c4ec739ed1ecde8afc0daa6b0befbdcc18ec960e279d080e4cc76593f6",
+      "source_bytes": 19205,
+      "export_bytes": 19205,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_fixture_observations.py",
+      "source": "workspace:projects/civ5-live/tests/test_fixture_observations.py",
+      "source_sha256": "eaf7e9b9aa9813bf620eee73a70e615f7a44ea47cb058012a5f254e86a773abf",
+      "export_sha256": "eaf7e9b9aa9813bf620eee73a70e615f7a44ea47cb058012a5f254e86a773abf",
+      "source_bytes": 18200,
+      "export_bytes": 18200,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_interruptions.py",
+      "source": "workspace:projects/civ5-live/tests/test_interruptions.py",
+      "source_sha256": "f26a82b74e0799fc1b0bc76d8c280c8dc9605b041bdfcc12f226c80c4e82978c",
+      "export_sha256": "f26a82b74e0799fc1b0bc76d8c280c8dc9605b041bdfcc12f226c80c4e82978c",
+      "source_bytes": 17842,
+      "export_bytes": 17842,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_live.py",
+      "source": "workspace:projects/civ5-live/tests/test_live.py",
+      "source_sha256": "f077a1fdf6d1b8fed432a1f5878f81741d40118dfafa69b11509e71e12a54614",
+      "export_sha256": "f077a1fdf6d1b8fed432a1f5878f81741d40118dfafa69b11509e71e12a54614",
+      "source_bytes": 13118,
+      "export_bytes": 13118,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_operator.py",
+      "source": "workspace:projects/civ5-live/tests/test_operator.py",
+      "source_sha256": "1144904d2da5a4fa07b53cfaf580efde5a06fafecbad4adf2fc110c1074adb6a",
+      "export_sha256": "1144904d2da5a4fa07b53cfaf580efde5a06fafecbad4adf2fc110c1074adb6a",
+      "source_bytes": 14648,
+      "export_bytes": 14648,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_production_automation.py",
+      "source": "workspace:projects/civ5-live/tests/test_production_automation.py",
+      "source_sha256": "8ab8759e0c53c34b397e63d20a2099eeebd17155b6748c061d11120b0cb8df74",
+      "export_sha256": "8ab8759e0c53c34b397e63d20a2099eeebd17155b6748c061d11120b0cb8df74",
+      "source_bytes": 7763,
+      "export_bytes": 7763,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_production_inspect.py",
+      "source": "workspace:projects/civ5-live/tests/test_production_inspect.py",
+      "source_sha256": "996b2ab607eb47961958e8641bea0641ccc1eaec7118db710ebec2e52dca8103",
+      "export_sha256": "996b2ab607eb47961958e8641bea0641ccc1eaec7118db710ebec2e52dca8103",
+      "source_bytes": 3791,
+      "export_bytes": 3791,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_scenarios.py",
+      "source": "workspace:projects/civ5-live/tests/test_scenarios.py",
+      "source_sha256": "782cac0e8c4cd3536b1aee61cf024c7c4788490a857b685dd2978f64cbf8ba36",
+      "export_sha256": "782cac0e8c4cd3536b1aee61cf024c7c4788490a857b685dd2978f64cbf8ba36",
+      "source_bytes": 7324,
+      "export_bytes": 7324,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_snapshots.py",
+      "source": "workspace:projects/civ5-live/tests/test_snapshots.py",
+      "source_sha256": "a78c3861ed61903f6358c8766d033ac1671b4a8b4d9a19ca19176b9f10802c39",
+      "export_sha256": "a78c3861ed61903f6358c8766d033ac1671b4a8b4d9a19ca19176b9f10802c39",
+      "source_bytes": 5929,
+      "export_bytes": 5929,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/tests/test_tech_award.py",
+      "source": "workspace:projects/civ5-live/tests/test_tech_award.py",
+      "source_sha256": "d11e3a9dcd087313d90109e8c6bc80f2c313badfc7a5e1170d315774f15817dc",
+      "export_sha256": "d11e3a9dcd087313d90109e8c6bc80f2c313badfc7a5e1170d315774f15817dc",
+      "source_bytes": 2843,
+      "export_bytes": 2843,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/ui-contexts.json",
+      "source": "workspace:projects/civ5-live/ui-contexts.json",
+      "source_sha256": "f759f072a56d507eae3e43ba8298244c6075e51d9e052ff70565b621a3cc89de",
+      "export_sha256": "f759f072a56d507eae3e43ba8298244c6075e51d9e052ff70565b621a3cc89de",
+      "source_bytes": 16128,
+      "export_bytes": 16128,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validate.py",
+      "source": "workspace:projects/civ5-live/validate.py",
+      "source_sha256": "d6f387dda861e4484c0771147f05cfa5018a1e30c8fa9ad05fa06a8c7a5fa4dd",
+      "export_sha256": "d6f387dda861e4484c0771147f05cfa5018a1e30c8fa9ad05fa06a8c7a5fa4dd",
+      "source_bytes": 14719,
+      "export_bytes": 14719,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/README.md",
+      "source": "workspace:projects/vp-test-relay/README.md",
+      "source_sha256": "ce40b2de0d71dc2bf42d7e3e25da5906cb7999fba3de71266b890c4eef4cca2f",
+      "export_sha256": "ce40b2de0d71dc2bf42d7e3e25da5906cb7999fba3de71266b890c4eef4cca2f",
+      "source_bytes": 8940,
+      "export_bytes": 8940,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/configure-vp-relay.cmd",
+      "source": "workspace:projects/vp-test-relay/configure-vp-relay.cmd",
+      "source_sha256": "337dc5de0f79890a471ffc908b31f84f82d6a6c9c325b48d6b6dfd1a8d7d9778",
+      "export_sha256": "337dc5de0f79890a471ffc908b31f84f82d6a6c9c325b48d6b6dfd1a8d7d9778",
+      "source_bytes": 97,
+      "export_bytes": 97,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/firetuner_client.py",
+      "source": "workspace:projects/vp-test-relay/firetuner_client.py",
+      "source_sha256": "3ba1591b37c99ec7465569e9d603e9ca2e7e2ad6ce932626b995ce2b07dd3beb",
+      "export_sha256": "3ba1591b37c99ec7465569e9d603e9ca2e7e2ad6ce932626b995ce2b07dd3beb",
+      "source_bytes": 33320,
+      "export_bytes": 33320,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/firetuner_probe.py",
+      "source": "workspace:projects/vp-test-relay/firetuner_probe.py",
+      "source_sha256": "b0d88dfd5697615ed4170a502c2b023a83a01552ce6a908d96c23b43314c59ca",
+      "export_sha256": "b0d88dfd5697615ed4170a502c2b023a83a01552ce6a908d96c23b43314c59ca",
+      "source_bytes": 6410,
+      "export_bytes": 6410,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/game_lifecycle.py",
+      "source": "workspace:projects/vp-test-relay/game_lifecycle.py",
+      "source_sha256": "d3d936d4cf95d2d50ed7a31c0e3e97ace8ecb83a2247df1438bfcd35fbe41279",
+      "export_sha256": "d3d936d4cf95d2d50ed7a31c0e3e97ace8ecb83a2247df1438bfcd35fbe41279",
+      "source_bytes": 22373,
+      "export_bytes": 22373,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/requirements.txt",
+      "source": "workspace:projects/vp-test-relay/requirements.txt",
+      "source_sha256": "275ee58abffe14146ffe28c740452fab62f9ffd130785124501c09a78e25cde8",
+      "export_sha256": "275ee58abffe14146ffe28c740452fab62f9ffd130785124501c09a78e25cde8",
+      "source_bytes": 75,
+      "export_bytes": 75,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/setup_vp_relay.py",
+      "source": "workspace:projects/vp-test-relay/setup_vp_relay.py",
+      "source_sha256": "2bd2b63deb522e71ac6d2acf5c7aae80a5d48c5f927ae8e85f964a7a390d92a6",
+      "export_sha256": "2bd2b63deb522e71ac6d2acf5c7aae80a5d48c5f927ae8e85f964a7a390d92a6",
+      "source_bytes": 6243,
+      "export_bytes": 6243,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/start-vp-relay.cmd",
+      "source": "workspace:projects/vp-test-relay/start-vp-relay.cmd",
+      "source_sha256": "406ea20e1627ff8c695b328c5e453f6752b5f741b9557b53aff81012c732b15f",
+      "export_sha256": "406ea20e1627ff8c695b328c5e453f6752b5f741b9557b53aff81012c732b15f",
+      "source_bytes": 342,
+      "export_bytes": 342,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/tests/test_firetuner_client.py",
+      "source": "workspace:projects/vp-test-relay/tests/test_firetuner_client.py",
+      "source_sha256": "a715a8d060147e9647c36aa12f0409628d6c1b456d237702b9020cee652fac64",
+      "export_sha256": "a715a8d060147e9647c36aa12f0409628d6c1b456d237702b9020cee652fac64",
+      "source_bytes": 25065,
+      "export_bytes": 25065,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/tests/test_game_lifecycle.py",
+      "source": "workspace:projects/vp-test-relay/tests/test_game_lifecycle.py",
+      "source_sha256": "04c1d6e7c3150955338e05343dc8e6999d3a39c8da408f58beeb5acb131edcec",
+      "export_sha256": "04c1d6e7c3150955338e05343dc8e6999d3a39c8da408f58beeb5acb131edcec",
+      "source_bytes": 13741,
+      "export_bytes": 13741,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/tests/test_setup_vp_relay.py",
+      "source": "workspace:projects/vp-test-relay/tests/test_setup_vp_relay.py",
+      "source_sha256": "13f8c06b9c20296d075cc2de310472732f77a488fcf2344e63e14158e6930b60",
+      "export_sha256": "13f8c06b9c20296d075cc2de310472732f77a488fcf2344e63e14158e6930b60",
+      "source_bytes": 2791,
+      "export_bytes": 2791,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/tests/test_vp_test_relay.py",
+      "source": "workspace:projects/vp-test-relay/tests/test_vp_test_relay.py",
+      "source_sha256": "42ec128ff8bcad1db8a0aff16966ead4dc1656a9a3b91440d954d21d1f73a150",
+      "export_sha256": "42ec128ff8bcad1db8a0aff16966ead4dc1656a9a3b91440d954d21d1f73a150",
+      "source_bytes": 39731,
+      "export_bytes": 39731,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/tests/test_wsl_helper.py",
+      "source": "workspace:projects/vp-test-relay/tests/test_wsl_helper.py",
+      "source_sha256": "23885c68476931b40dbca779f3740b72612b9f76fe4d725b2d075dd2d31c5dbf",
+      "export_sha256": "23885c68476931b40dbca779f3740b72612b9f76fe4d725b2d075dd2d31c5dbf",
+      "source_bytes": 4056,
+      "export_bytes": 4056,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/vp-live-test",
+      "source": "workspace:projects/vp-test-relay/vp-live-test",
+      "source_sha256": "27c9bd50d5ed77151c4134322a4a8feff22f5b157d6257c6bf2b94baa3e84776",
+      "export_sha256": "27c9bd50d5ed77151c4134322a4a8feff22f5b157d6257c6bf2b94baa3e84776",
+      "source_bytes": 2619,
+      "export_bytes": 2619,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/vp-relay-python.cmd",
+      "source": "workspace:projects/vp-test-relay/vp-relay-python.cmd",
+      "source_sha256": "8e569d637f61b8862a530626e14f99f1121c35789dd2950246ddad430a8bc079",
+      "export_sha256": "8e569d637f61b8862a530626e14f99f1121c35789dd2950246ddad430a8bc079",
+      "source_bytes": 1780,
+      "export_bytes": 1780,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/vp-test-relay/vp_test_relay.py",
+      "source": "workspace:projects/vp-test-relay/vp_test_relay.py",
+      "source_sha256": "ef9d65091188ffe9e922766c9183f4adf5d689649662b7ba2ac01a89af32355c",
+      "export_sha256": "ef9d65091188ffe9e922766c9183f4adf5d689649662b7ba2ac01a89af32355c",
+      "source_bytes": 42548,
+      "export_bytes": 42548,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/crash-analysis.md",
+      "source": "workspace:projects/civ5-live/validation/crash-analysis.md",
+      "source_sha256": "90799c390f69a016b07f798fa8c73fa0bf8b7c859d46fdce08c218165cdb66d9",
+      "export_sha256": "d685df9fb99b283968dbc83d91cae5a1080d7d9f464fc5d7342caca4fa86416b",
+      "source_bytes": 7923,
+      "export_bytes": 7963,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/crash-metadata.json",
+      "source": "workspace:projects/civ5-live/validation/crash-metadata.json",
+      "source_sha256": "337b20fcb1da66910f5d9d5d291a2ddf2b23b41d3d8f9cd730e1e8034194343a",
+      "export_sha256": "31006e74966f1fed5c9a151f343d256d25e49752da698dab03ac8873a7f2dcce",
+      "source_bytes": 4861,
+      "export_bytes": 4858,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/crash-preceding-database.log",
+      "source": "workspace:projects/civ5-live/validation/crash-preceding-database.log",
+      "source_sha256": "0e14330c14282a506044e9b57e155f0043879865f37dea86ff5f60752a098589",
+      "export_sha256": "0e14330c14282a506044e9b57e155f0043879865f37dea86ff5f60752a098589",
+      "source_bytes": 307,
+      "export_bytes": 307,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/crash-preceding-lua.log",
+      "source": "workspace:projects/civ5-live/validation/crash-preceding-lua.log",
+      "source_sha256": "2e9e634cd74e22a976c82b47a280c94ff4aa9b8273d3f55e8b879cb98f179bbd",
+      "export_sha256": "2e9e634cd74e22a976c82b47a280c94ff4aa9b8273d3f55e8b879cb98f179bbd",
+      "source_bytes": 3364,
+      "export_bytes": 3364,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/crash-preceding-xml.log",
+      "source": "workspace:projects/civ5-live/validation/crash-preceding-xml.log",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_bytes": 0,
+      "export_bytes": 0,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/diplomacy-interruption-prior-run.json",
+      "source": "workspace:projects/civ5-live/validation/diplomacy-interruption-prior-run.json",
+      "source_sha256": "0e1247bc37f05fd07fdc34305cc75354977d3545624eac06f2f892f39f0aefd7",
+      "export_sha256": "e411c33f9e13b1ed5ade7457876513aea6f05097966f97f8005ebbe76199885e",
+      "source_bytes": 4560,
+      "export_bytes": 4490,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/founding-action-runtime.json",
+      "source": "workspace:projects/civ5-live/validation/founding-action-runtime.json",
+      "source_sha256": "dc4e0419ff726828ff11ba5e2f6b31e97a2b1396b964a3cb9a690679cb7eb8c1",
+      "export_sha256": "dc4e0419ff726828ff11ba5e2f6b31e97a2b1396b964a3cb9a690679cb7eb8c1",
+      "source_bytes": 11785,
+      "export_bytes": 11785,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/human-semantic-runtime.json",
+      "source": "workspace:projects/civ5-live/validation/human-semantic-runtime.json",
+      "source_sha256": "eee31e84bb86fd33e0bc38b5da1bd492a318b356981b008304dc4016bd39503a",
+      "export_sha256": "eee31e84bb86fd33e0bc38b5da1bd492a318b356981b008304dc4016bd39503a",
+      "source_bytes": 38916,
+      "export_bytes": 38916,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/human-semantic-static.json",
+      "source": "workspace:projects/civ5-live/validation/human-semantic-static.json",
+      "source_sha256": "207d7a4071649fc79dc87b76025a9ebdcbee4bd401f44427b3874691d2932dcc",
+      "export_sha256": "207d7a4071649fc79dc87b76025a9ebdcbee4bd401f44427b3874691d2932dcc",
+      "source_bytes": 5414,
+      "export_bytes": 5414,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/assertions.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/assertions.json",
+      "source_sha256": "6834edb9e29887d1ade382392ee724ee978f03c4b4542cd27dcf17571b7f6a12",
+      "export_sha256": "6834edb9e29887d1ade382392ee724ee978f03c4b4542cd27dcf17571b7f6a12",
+      "source_bytes": 278,
+      "export_bytes": 278,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/attempts.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/attempts.json",
+      "source_sha256": "19bd9fa50b8d51cb2f6631783dc19e26a5fd87e231a6719479d526ad7a3226da",
+      "export_sha256": "19bd9fa50b8d51cb2f6631783dc19e26a5fd87e231a6719479d526ad7a3226da",
+      "source_bytes": 8349,
+      "export_bytes": 8349,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/baseline-plan.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/baseline-plan.json",
+      "source_sha256": "fb973797ec9ec7d7c8e521865f6052dc766bca42e0bc55b1e1bf17ace41092e0",
+      "export_sha256": "fb973797ec9ec7d7c8e521865f6052dc766bca42e0bc55b1e1bf17ace41092e0",
+      "source_bytes": 84,
+      "export_bytes": 84,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/baseline.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/baseline.json",
+      "source_sha256": "341234a85dc411106a8a0051f46c24f527cc76ecb6748772a9b68b66706e2a63",
+      "export_sha256": "341234a85dc411106a8a0051f46c24f527cc76ecb6748772a9b68b66706e2a63",
+      "source_bytes": 4037,
+      "export_bytes": 4037,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/coordinator-active-mods.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/coordinator-active-mods.json",
+      "source_sha256": "6386484fb19a6142e5407ce4ee4f013cd1f68344ff160647d8f39b43073c1d73",
+      "export_sha256": "6386484fb19a6142e5407ce4ee4f013cd1f68344ff160647d8f39b43073c1d73",
+      "source_bytes": 883,
+      "export_bytes": 883,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/final-plan.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/final-plan.json",
+      "source_sha256": "142fddf01ea52247c414d9c666813dfc86dcb0e82763528150b7ef3a9d7e8073",
+      "export_sha256": "142fddf01ea52247c414d9c666813dfc86dcb0e82763528150b7ef3a9d7e8073",
+      "source_bytes": 149,
+      "export_bytes": 149,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/final.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/final.json",
+      "source_sha256": "44079f6a2866edb3ff72b264de471f14e119652d1feec1166881b01c513fc378",
+      "export_sha256": "44079f6a2866edb3ff72b264de471f14e119652d1feec1166881b01c513fc378",
+      "source_bytes": 3972,
+      "export_bytes": 3972,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/fixture-plan.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/fixture-plan.json",
+      "source_sha256": "177650daea9044821c2bb52101afd9944aa4eb587bfc172a7c860b997279b245",
+      "export_sha256": "177650daea9044821c2bb52101afd9944aa4eb587bfc172a7c860b997279b245",
+      "source_bytes": 255,
+      "export_bytes": 255,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/fixture.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/fixture.json",
+      "source_sha256": "7c754b93d57f88f4e0029d7fc0d5ce7a9521a4bbdfdc69052eca9d0bce78fe51",
+      "export_sha256": "7c754b93d57f88f4e0029d7fc0d5ce7a9521a4bbdfdc69052eca9d0bce78fe51",
+      "source_bytes": 1512,
+      "export_bytes": 1512,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/land-candidates-plan.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/land-candidates-plan.json",
+      "source_sha256": "9228c5ae6e27923cf8355f6d673a537f098620763b191acf9b6ddddff6b69ccc",
+      "export_sha256": "9228c5ae6e27923cf8355f6d673a537f098620763b191acf9b6ddddff6b69ccc",
+      "source_bytes": 129,
+      "export_bytes": 129,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/land-candidates.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/land-candidates.json",
+      "source_sha256": "7d61a5966a3877418916984868e5de106b4c7d583900d3bf3874a7d6b65d8f4e",
+      "export_sha256": "7d61a5966a3877418916984868e5de106b4c7d583900d3bf3874a7d6b65d8f4e",
+      "source_bytes": 859,
+      "export_bytes": 859,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/lua-baseline-cursor.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/lua-baseline-cursor.json",
+      "source_sha256": "a8e92ed4852244fdea6e7306286fdd6fcf89907f190dd1791cbc57dac6ff9ed8",
+      "export_sha256": "a8e92ed4852244fdea6e7306286fdd6fcf89907f190dd1791cbc57dac6ff9ed8",
+      "source_bytes": 56,
+      "export_bytes": 56,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/lua-incremental.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/lua-incremental.json",
+      "source_sha256": "bdc7ecad04115d5ba24f46d3369760dde5d6995aa1b3cac8596f1e08770728bc",
+      "export_sha256": "bdc7ecad04115d5ba24f46d3369760dde5d6995aa1b3cac8596f1e08770728bc",
+      "source_bytes": 5152,
+      "export_bytes": 5152,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/paper-adjust.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/paper-adjust.json",
+      "source_sha256": "aff9f823a078fcaa2bffb2a88f31b2df84eabbe30bac5e602c30f76a6adfcda7",
+      "export_sha256": "aff9f823a078fcaa2bffb2a88f31b2df84eabbe30bac5e602c30f76a6adfcda7",
+      "source_bytes": 931,
+      "export_bytes": 931,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/report.md",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/report.md",
+      "source_sha256": "d13f2077e7588762cc025fbc42bfcf093558e56a3ace8adba5825cfd608c32a6",
+      "export_sha256": "d13f2077e7588762cc025fbc42bfcf093558e56a3ace8adba5825cfd608c32a6",
+      "source_bytes": 14520,
+      "export_bytes": 14520,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/spawn-promote-inspect-plan.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/spawn-promote-inspect-plan.json",
+      "source_sha256": "e92684c7278849313ffa4c86734b1e9f11d9d52fa4d13b67a333dc8b24d35709",
+      "export_sha256": "e92684c7278849313ffa4c86734b1e9f11d9d52fa4d13b67a333dc8b24d35709",
+      "source_bytes": 551,
+      "export_bytes": 551,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/spawn-promote-inspect.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/spawn-promote-inspect.json",
+      "source_sha256": "db1cfa38bba812e756daf57f437c2759a19d0d0db122fce50b7f5c5aa86f551d",
+      "export_sha256": "db1cfa38bba812e756daf57f437c2759a19d0d0db122fce50b7f5c5aa86f551d",
+      "source_bytes": 5359,
+      "export_bytes": 5359,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/integrated-live-2026-11-16/startup-resume.json",
+      "source": "workspace:projects/civ5-live/validation/integrated-live-2026-11-16/startup-resume.json",
+      "source_sha256": "391193810151345ca5ea93638b95e3a7789d6587d5d7a8681109f47aedad713b",
+      "export_sha256": "391193810151345ca5ea93638b95e3a7789d6587d5d7a8681109f47aedad713b",
+      "source_bytes": 1088,
+      "export_bytes": 1088,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-efficiency-runtime.json",
+      "source": "workspace:projects/civ5-live/validation/operator-efficiency-runtime.json",
+      "source_sha256": "89069ae9e24e8de716f436ed982b7274067a6f4925cff0599fdb34feb46d4134",
+      "export_sha256": "89069ae9e24e8de716f436ed982b7274067a6f4925cff0599fdb34feb46d4134",
+      "source_bytes": 7252,
+      "export_bytes": 7252,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-efficiency-static.json",
+      "source": "workspace:projects/civ5-live/validation/operator-efficiency-static.json",
+      "source_sha256": "3519dd30e0f05f4e35d36eced961f2356878977edc8bb37cac0601a8ca4d5384",
+      "export_sha256": "7a3defb0501e1cb153eefced4921cd6df2f303c5729d65976b22c63ee565d12a",
+      "source_bytes": 3202,
+      "export_bytes": 3142,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-finalize.json",
+      "source": "workspace:projects/civ5-live/validation/operator-finalize.json",
+      "source_sha256": "402c68d43934a9ace228bebfe1f6b88d0e4d36addb140942224097da393e2f3c",
+      "export_sha256": "84950c73107cee9aca7c829e6cd6255f188c5ff761f1b62bec8b6cfba4f1fbf5",
+      "source_bytes": 3137,
+      "export_bytes": 3107,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-fresh.json",
+      "source": "workspace:projects/civ5-live/validation/operator-fresh.json",
+      "source_sha256": "82ae9cc6cecc03644e542b5e5c3d968cdeca85b6a71ed98f8af38e2369982c0e",
+      "export_sha256": "82ae9cc6cecc03644e542b5e5c3d968cdeca85b6a71ed98f8af38e2369982c0e",
+      "source_bytes": 33727,
+      "export_bytes": 33727,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-lookups.json",
+      "source": "workspace:projects/civ5-live/validation/operator-lookups.json",
+      "source_sha256": "666ef8101124e73cac1893207f6f44412e1cdf37c2a8423d06f56cf3b6eacf9c",
+      "export_sha256": "666ef8101124e73cac1893207f6f44412e1cdf37c2a8423d06f56cf3b6eacf9c",
+      "source_bytes": 26316,
+      "export_bytes": 26316,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-probe.json",
+      "source": "workspace:projects/civ5-live/validation/operator-probe.json",
+      "source_sha256": "223c5f6fe673cdbd839f855b79df8f02960ed4ca4264196c351906f5d7aa7aa2",
+      "export_sha256": "223c5f6fe673cdbd839f855b79df8f02960ed4ca4264196c351906f5d7aa7aa2",
+      "source_bytes": 3151,
+      "export_bytes": 3151,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-report.md",
+      "source": "workspace:projects/civ5-live/validation/operator-report.md",
+      "source_sha256": "3844c4206979a7d8e3ac2f5344252efa9da14b595af93385767106ba997400ab",
+      "export_sha256": "3844c4206979a7d8e3ac2f5344252efa9da14b595af93385767106ba997400ab",
+      "source_bytes": 7032,
+      "export_bytes": 7032,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-runtime.json",
+      "source": "workspace:projects/civ5-live/validation/operator-runtime.json",
+      "source_sha256": "61029749c864fe47a0156a3ef3f096823c11bf8dfcc0a4f6811aac4afca00c57",
+      "export_sha256": "61029749c864fe47a0156a3ef3f096823c11bf8dfcc0a4f6811aac4afca00c57",
+      "source_bytes": 173541,
+      "export_bytes": 173541,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/operator-static.json",
+      "source": "workspace:projects/civ5-live/validation/operator-static.json",
+      "source_sha256": "eb34fb0060b23093bd6a97f6e9d5760832672baa0900dcf2c7af360728db0291",
+      "export_sha256": "eb34fb0060b23093bd6a97f6e9d5760832672baa0900dcf2c7af360728db0291",
+      "source_bytes": 714,
+      "export_bytes": 714,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/report.md",
+      "source": "workspace:projects/civ5-live/validation/report.md",
+      "source_sha256": "e9956526a046f8e280d04a4840f1c2c9d66faa24ef74f16b65d01f264fa0f838",
+      "export_sha256": "95544580fc51d15fdf797d3d6a73c54393e401010f01188a5c3d58efe1f98da7",
+      "source_bytes": 9837,
+      "export_bytes": 9842,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/runtime-validation.json",
+      "source": "workspace:projects/civ5-live/validation/runtime-validation.json",
+      "source_sha256": "1c009313ebfa5ac14821401da3a6f4112c259f256b82b0a50913201abc8ceee4",
+      "export_sha256": "3cb12c164215d39443b11513eb1f2730da7fd141e8e90bd0a25ce3761bb80346",
+      "source_bytes": 111556,
+      "export_bytes": 111536,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/scenario-static-validation.json",
+      "source": "workspace:projects/civ5-live/validation/scenario-static-validation.json",
+      "source_sha256": "a902abb99143e86c9a18951a8e341733146732bc01fd7f5b51f8d0cd5fc92714",
+      "export_sha256": "a902abb99143e86c9a18951a8e341733146732bc01fd7f5b51f8d0cd5fc92714",
+      "source_bytes": 1273,
+      "export_bytes": 1273,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/snapshot-static-validation.json",
+      "source": "workspace:projects/civ5-live/validation/snapshot-static-validation.json",
+      "source_sha256": "3be2bc97cc9cfda458332c89129a5cbd74a3132c6dcda8064536a3e94985b978",
+      "export_sha256": "3be2bc97cc9cfda458332c89129a5cbd74a3132c6dcda8064536a3e94985b978",
+      "source_bytes": 1853,
+      "export_bytes": 1853,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/static-validation.json",
+      "source": "workspace:projects/civ5-live/validation/static-validation.json",
+      "source_sha256": "f449114e6be44fa49129dcf8eb85444bad0ace82811306ad9024b93113680580",
+      "export_sha256": "f449114e6be44fa49129dcf8eb85444bad0ace82811306ad9024b93113680580",
+      "source_bytes": 1422,
+      "export_bytes": 1422,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/projects/civ5-live/validation/tech-award-popup-runtime.md",
+      "source": "workspace:projects/civ5-live/validation/tech-award-popup-runtime.md",
+      "source_sha256": "20b982fd7a652c612bd31df91297d9c0d75be3f1114b1fd18f1400062588d87f",
+      "export_sha256": "b2dda99438c14dde211820f8e3440b6b7605c1eb7f2ff2a6a9b5fb361ef117c3",
+      "source_bytes": 4316,
+      "export_bytes": 4276,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/.gitignore",
+      "source": "workspace:docs/audits/.gitignore",
+      "source_sha256": "92292b1e45e3555ca586a677df6bd510c19c126f323e34b78683a257ced0d04d",
+      "export_sha256": "92292b1e45e3555ca586a677df6bd510c19c126f323e34b78683a257ced0d04d",
+      "source_bytes": 219,
+      "export_bytes": 219,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/INDEX.md",
+      "source": "workspace:docs/audits/INDEX.md",
+      "source_sha256": "4794277396577b29ede45921a5be0d581bf7a1796e5fe4788f12992f4f0c472b",
+      "export_sha256": "46b4c0a24a8f2fe581937c735976fd1f2f47516a9e24018e624b15932d52463f",
+      "source_bytes": 13326,
+      "export_bytes": 13346,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/README.md",
+      "source": "workspace:docs/audits/README.md",
+      "source_sha256": "54aebbcc08b5500a9eef4131ce64fb211ff3b05695412e9972c167ea6f194348",
+      "export_sha256": "c0f810b9f4e1523500261e8712cb126983f94aae9bee85a7cb69ac8f38e9a98a",
+      "source_bytes": 1404,
+      "export_bytes": 1402,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/README.md",
+      "source": "workspace:docs/audits/ai/README.md",
+      "source_sha256": "900da8a021d1b606e92bbd877ccedf093c7edb1d3f5201f15b9d3d6a7d333114",
+      "export_sha256": "900da8a021d1b606e92bbd877ccedf093c7edb1d3f5201f15b9d3d6a7d333114",
+      "source_bytes": 5294,
+      "export_bytes": 5294,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/beliefs/selection.md",
+      "source": "workspace:docs/audits/ai/beliefs/selection.md",
+      "source_sha256": "c5c68edc1f305c693c4ca17492790f5b033c08758acab09cf8bde43d25e514ab",
+      "export_sha256": "27ed4a819a2c75992248ca7aa75cc52793035584c95c63ee6fab6ab298bc2774",
+      "source_bytes": 48583,
+      "export_bytes": 48575,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/building-investment-turn-timing-vp548.md",
+      "source": "workspace:docs/audits/ai/building-investment-turn-timing-vp548.md",
+      "source_sha256": "4ab9db7a86ebd3bc95e8ece4617bad531dde5441d5b84006ed8c90e5a8a9b802",
+      "export_sha256": "4ab9db7a86ebd3bc95e8ece4617bad531dde5441d5b84006ed8c90e5a8a9b802",
+      "source_bytes": 8693,
+      "export_bytes": 8693,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/buildings/valuation.md",
+      "source": "workspace:docs/audits/ai/buildings/valuation.md",
+      "source_sha256": "f496c35e86e8209e37095b5d840a077768dfa114c1a55ef15b2a23528a064e8a",
+      "export_sha256": "aa7c49dba4becc9c1371b4163db9575f66b4cf9e681bb525238d2bd775e93f0b",
+      "source_bytes": 8585,
+      "export_bytes": 8575,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/city-production.md",
+      "source": "workspace:docs/audits/ai/city-production.md",
+      "source_sha256": "c7fe3837388d30c723bede530a6910b3a9606a734c6ad65cec10a26785eee318",
+      "export_sha256": "a895df594028e1bf3e5aa0ce048835235804288a0b7eb79c2014801576cefd5c",
+      "source_bytes": 76367,
+      "export_bytes": 76927,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/decision-registry.md",
+      "source": "workspace:docs/audits/ai/decision-registry.md",
+      "source_sha256": "f1785f98712a678699fab411c088d939c73a931a5c386a11325b5a6f63e44e12",
+      "export_sha256": "f1785f98712a678699fab411c088d939c73a931a5c386a11325b5a6f63e44e12",
+      "source_bytes": 16338,
+      "export_bytes": 16338,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/flavor-signal-registry.md",
+      "source": "workspace:docs/audits/ai/flavor-signal-registry.md",
+      "source_sha256": "3e280047af2d56059407772e7593bb9136453345b8c1b0d87f01f0b6787188c6",
+      "export_sha256": "3e280047af2d56059407772e7593bb9136453345b8c1b0d87f01f0b6787188c6",
+      "source_bytes": 11077,
+      "export_bytes": 11077,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/hurry-purchase.md",
+      "source": "workspace:docs/audits/ai/hurry-purchase.md",
+      "source_sha256": "a56dc91fe1a9ac206c24766a49666efb8d71536720982a8daff868e81bd3d408",
+      "export_sha256": "739f9e1d52bdd17b16a7e8f794b2c16d43b84cbf361f1346577dac6b06cebc96",
+      "source_bytes": 23682,
+      "export_bytes": 23922,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/infrastructure/flavors.md",
+      "source": "workspace:docs/audits/ai/infrastructure/flavors.md",
+      "source_sha256": "cb295a40b0f3d49814911d9a6eb20c06bd539b60bbababedaad1eafaf8938eca",
+      "export_sha256": "cb295a40b0f3d49814911d9a6eb20c06bd539b60bbababedaad1eafaf8938eca",
+      "source_bytes": 1385,
+      "export_bytes": 1385,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/infrastructure/observability.md",
+      "source": "workspace:docs/audits/ai/infrastructure/observability.md",
+      "source_sha256": "1bd5f185d3b464a2245360fa3a61479555dd6e0e21eb71408858cb4551060233",
+      "export_sha256": "ab3c614ee4e7410dc87e99d684d649ecf570351f210e72c0336af7e78682b114",
+      "source_bytes": 51817,
+      "export_bytes": 51829,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/infrastructure/schema-dry-run.md",
+      "source": "workspace:docs/audits/ai/infrastructure/schema-dry-run.md",
+      "source_sha256": "74a18e5be7a9d33c5118ef0042e1819bf4e435d224a791cbeb298140f07ea247",
+      "export_sha256": "74a18e5be7a9d33c5118ef0042e1819bf4e435d224a791cbeb298140f07ea247",
+      "source_bytes": 11461,
+      "export_bytes": 11461,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/infrastructure/turn-lifecycle.md",
+      "source": "workspace:docs/audits/ai/infrastructure/turn-lifecycle.md",
+      "source_sha256": "5cf957b6e0d03561dc2553f52f084105ea085189a617217b90b2920f6918fc53",
+      "export_sha256": "023ad3c4cfc42c29ad67003a9ae0c7117bfc3074839d53f39e3f027fce4b4ee0",
+      "source_bytes": 39545,
+      "export_bytes": 39533,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/infrastructure/weighted-selection.md",
+      "source": "workspace:docs/audits/ai/infrastructure/weighted-selection.md",
+      "source_sha256": "515c1d3a9aaa85c19b5bdbc6590c60f12e38992613fc50e7c093cfd844011522",
+      "export_sha256": "362b634f2703063611fa3c8defafd6bd0fee31496207372108c59b344221d0f9",
+      "source_bytes": 27484,
+      "export_bytes": 27476,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/logging-coverage.md",
+      "source": "workspace:docs/audits/ai/logging-coverage.md",
+      "source_sha256": "0498fc33c91d0d61bc38300ebda4e1cba4a157adc9fdace781534c03cf28758c",
+      "export_sha256": "2fe5bc3abf5311b1229cd7d2bada461c7a44f34e236352e210782d2853e15144",
+      "source_bytes": 17773,
+      "export_bytes": 17793,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/admission-callers.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/admission-callers.md",
+      "source_sha256": "766e17ba108fc8bab9f55b379515c495d9df66a27fad44701c0f23e5ee0d9b61",
+      "export_sha256": "e92e94ff1f7ee35f1e56cfc902274152fb2179aed0216ce9008c8557b5856e8f",
+      "source_bytes": 25168,
+      "export_bytes": 25148,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/building-helpers.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/building-helpers.md",
+      "source_sha256": "30190562bdec4e0908418ad6c9df525f1588c0953757686ef71d4e91a44de139",
+      "export_sha256": "30190562bdec4e0908418ad6c9df525f1588c0953757686ef71d4e91a44de139",
+      "source_bytes": 52191,
+      "export_bytes": 52191,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/building-sanity.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/building-sanity.md",
+      "source_sha256": "3cb5d2ebb2fdde2d0f16de75c73cc39fbeeb235ae098747a6e34a118e11b50ea",
+      "export_sha256": "3cb5d2ebb2fdde2d0f16de75c73cc39fbeeb235ae098747a6e34a118e11b50ea",
+      "source_bytes": 14274,
+      "export_bytes": 14274,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/building-yields.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/building-yields.md",
+      "source_sha256": "0b83bb3fd95b2a05fe6b772d3404cf827f69f54a28decda13f12b07c558e538f",
+      "export_sha256": "f89dc83e15be3f89f22f7463344a07180e1ac15df93d0efb8b89f4001f52bcde",
+      "source_bytes": 55236,
+      "export_bytes": 55230,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/flavor-cache.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/flavor-cache.md",
+      "source_sha256": "11da4e25cf7a7383e7f067b2b78c07494828ee49ba3ecdafd4763b13e0e00033",
+      "export_sha256": "92f51122286b6ce8254c6af6ef1c0540ec0e339c325a2df14e8ea1efaaaad338",
+      "source_bytes": 14919,
+      "export_bytes": 14893,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/hurry-interfaces.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/hurry-interfaces.md",
+      "source_sha256": "f9de0b62a53a101a9585fd656981a9ae22b2824f7cb973fc985597e96a7e9409",
+      "export_sha256": "5cfbd62e0e9211af724952eb0e85d33661775d2715ed7726b21e6985de7218d7",
+      "source_bytes": 22019,
+      "export_bytes": 21999,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/projects-processes.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/projects-processes.md",
+      "source_sha256": "41e87ff89c899253d2cca313f896abbb676906f0b85f014b08c558f8cbe3e41e",
+      "export_sha256": "bba38147113ab390199a36fbe981246f75153e46c726c99fd77e0b1606c778ef",
+      "source_bytes": 38742,
+      "export_bytes": 38722,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/shared-selector-bypasses.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/shared-selector-bypasses.md",
+      "source_sha256": "fe15e025f3aef54a3b68c6f3c299d19d04a22ef2040b146a04d25ba9d01663fa",
+      "export_sha256": "232e5f90c52e0779a02325a2c06b6c0f7e354e87638094eda307b99d143a6aa0",
+      "source_bytes": 21849,
+      "export_bytes": 21829,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/site-catalog.json",
+      "source": "workspace:docs/audits/ai/non-unit-production/site-catalog.json",
+      "source_sha256": "9bb5e2c59bb09a3b7bd3c732b3b9c0810e174e557a99c80ed8af9cb0037a5707",
+      "export_sha256": "9bb5e2c59bb09a3b7bd3c732b3b9c0810e174e557a99c80ed8af9cb0037a5707",
+      "source_bytes": 126812,
+      "export_bytes": 126812,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/static-data.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/static-data.md",
+      "source_sha256": "da227ebcfb6b265d931d5051f3c0642a5535aa729e04b47011c61bd7aa51a6c7",
+      "export_sha256": "36c9b5c3904b4af55afce14c6cdcf0267e215620344d448eff148f13d1e81376",
+      "source_bytes": 16819,
+      "export_bytes": 16799,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/telemetry.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/telemetry.md",
+      "source_sha256": "14e87e7d2366ba4f2d49597c7e92c2053e3ca00b30b206b08ae34ae40f04eb0d",
+      "export_sha256": "14e87e7d2366ba4f2d49597c7e92c2053e3ca00b30b206b08ae34ae40f04eb0d",
+      "source_bytes": 20852,
+      "export_bytes": 20852,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production/wonder-roots.md",
+      "source": "workspace:docs/audits/ai/non-unit-production/wonder-roots.md",
+      "source_sha256": "c031852f7fa8ef8fe85cc7f008624764fd0c91e548f3ba852ae32a4b7b910b91",
+      "export_sha256": "c031852f7fa8ef8fe85cc7f008624764fd0c91e548f3ba852ae32a4b7b910b91",
+      "source_bytes": 15147,
+      "export_bytes": 15147,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/non-unit-production-specification.md",
+      "source": "workspace:docs/audits/ai/non-unit-production-specification.md",
+      "source_sha256": "9eae16a906cf788552a0c70f05958a0e6cfabfe23f86067df8b85438fe35771b",
+      "export_sha256": "a02003bd28498513349981d3611791b37168c9dbaa0a95cd54822d247a8709d8",
+      "source_bytes": 66094,
+      "export_bytes": 66074,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/operations/planning.md",
+      "source": "workspace:docs/audits/ai/operations/planning.md",
+      "source_sha256": "ecac2454423b4ceef4468a2065d0327e718fcdaaad73dd85de5166744f2200d9",
+      "export_sha256": "47a6b960dc389559ca93905a6dab0ef1636bf59255fc62624079deab3e9717bf",
+      "source_bytes": 7319,
+      "export_bytes": 7313,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/policies/selection.md",
+      "source": "workspace:docs/audits/ai/policies/selection.md",
+      "source_sha256": "d251341cf7877ff97719a2fbef096ceb9f75c8d103bf7ea67838ce0a6f7809cf",
+      "export_sha256": "5daa694742bb5a8322e0469cb057ae2cf333120c6ba502b8d0cb6bd58561199a",
+      "source_bytes": 62310,
+      "export_bytes": 62300,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/production/city-selection.md",
+      "source": "workspace:docs/audits/ai/production/city-selection.md",
+      "source_sha256": "39092095010187ebac08c74c5c4f2f6baff4914660b119df6f6d1386036df2b7",
+      "export_sha256": "39092095010187ebac08c74c5c4f2f6baff4914660b119df6f6d1386036df2b7",
+      "source_bytes": 1209,
+      "export_bytes": 1209,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/production/purchasing.md",
+      "source": "workspace:docs/audits/ai/production/purchasing.md",
+      "source_sha256": "f91813cbde91d365bbe3a354c84a0047ec6addd4f62a8856df5d662bf8e9a154",
+      "export_sha256": "f91813cbde91d365bbe3a354c84a0047ec6addd4f62a8856df5d662bf8e9a154",
+      "source_bytes": 1009,
+      "export_bytes": 1009,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/score-provenance-schema.md",
+      "source": "workspace:docs/audits/ai/score-provenance-schema.md",
+      "source_sha256": "f752083735f403789f2d9f0765ee6d11a18aaf0d413862570ed874cd238b3244",
+      "export_sha256": "f752083735f403789f2d9f0765ee6d11a18aaf0d413862570ed874cd238b3244",
+      "source_bytes": 11424,
+      "export_bytes": 11424,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/source-snapshots.md",
+      "source": "workspace:docs/audits/ai/source-snapshots.md",
+      "source_sha256": "41d780aca7809437ff0140c390da5ad24411b3a19d89ef1bea23e525fc3a0878",
+      "export_sha256": "41d780aca7809437ff0140c390da5ad24411b3a19d89ef1bea23e525fc3a0878",
+      "source_bytes": 24084,
+      "export_bytes": 24084,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/strategies/managers.md",
+      "source": "workspace:docs/audits/ai/strategies/managers.md",
+      "source_sha256": "e5d0ae0fd8bb46675c66fa82e0f2521bfb4377f3b072022360e713190f715a00",
+      "export_sha256": "d635846ca3222ae7f3aba8b583b73ed0c4491c8fcbfa8d67cc11e433a0e2fed7",
+      "source_bytes": 66992,
+      "export_bytes": 66982,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/templates/decision.md",
+      "source": "workspace:docs/audits/ai/templates/decision.md",
+      "source_sha256": "4ed64c3b7f8368f011dc4f9c832dea37e1c8ffb608002743d1c42cfbb15fe4e1",
+      "export_sha256": "4ed64c3b7f8368f011dc4f9c832dea37e1c8ffb608002743d1c42cfbb15fe4e1",
+      "source_bytes": 7524,
+      "export_bytes": 7524,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/units/operation-demand.md",
+      "source": "workspace:docs/audits/ai/units/operation-demand.md",
+      "source_sha256": "44ef3d2e6f3cc3df4cef67122bb7ea200482155ed8bd8162d84523ca21894009",
+      "export_sha256": "daf77d4f5603e8a95e33391f5ed340a1005aeaec761c9fba73fa3a359f5ce4cb",
+      "source_bytes": 63882,
+      "export_bytes": 63872,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/units/production.md",
+      "source": "workspace:docs/audits/ai/units/production.md",
+      "source_sha256": "6e59fafafc343c5f9b0c1437af8e00120e395efc912082e8ad588f0ccc027fb0",
+      "export_sha256": "0e5f036fd38f5c3d9f78de85a9a2a817e0582d40aee5e2b99e112ef954c5c01a",
+      "source_bytes": 214121,
+      "export_bytes": 214111,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/units/role-strategies.md",
+      "source": "workspace:docs/audits/ai/units/role-strategies.md",
+      "source_sha256": "5a648b5c2577ffe23df0702f2fa06b3b518f8b2f768b122c80e0cd1c8369b4fe",
+      "export_sha256": "f4b33d3b6d0bbafcf138f6fc2a88aa42995fdc36d08a3cb6a363f423f956316b",
+      "source_bytes": 59778,
+      "export_bytes": 59768,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/ai/units/task-1u-scope.md",
+      "source": "workspace:docs/audits/ai/units/task-1u-scope.md",
+      "source_sha256": "bb424f5e4dcc0e4bfa2a48ba93f88f14fc0b0be1f026533e1130374dc0a51e1c",
+      "export_sha256": "bb424f5e4dcc0e4bfa2a48ba93f88f14fc0b0be1f026533e1130374dc0a51e1c",
+      "source_bytes": 39016,
+      "export_bytes": 39016,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/docs/audits/ai/wonders/selection.md",
+      "source": "workspace:docs/audits/ai/wonders/selection.md",
+      "source_sha256": "d984c7de390d7f109fb1ae367be2ea739e881b0e2e73e7e6f8edabe8fcf9147f",
+      "export_sha256": "569d40a0337da3ac182aad6d1937a3be76d39d4e867f6f02c233e01f973c4b25",
+      "source_bytes": 57438,
+      "export_bytes": 57426,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/database-loading.md",
+      "source": "workspace:docs/audits/architecture/database-loading.md",
+      "source_sha256": "e4bf4817087f34546810095b7a0917b7044d27f6e0bc10df4b84292928e212cf",
+      "export_sha256": "fd9d6f466383ff5a8c3f14a65909f7b6b1f26ea6d05c66e72195306ba64495d3",
+      "source_bytes": 36553,
+      "export_bytes": 36587,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/event-dispatch.md",
+      "source": "workspace:docs/audits/architecture/event-dispatch.md",
+      "source_sha256": "eed67952fc91adeadf4b7d7b8e10f1334c4f791a72280a6ccde755b4744efbfb",
+      "export_sha256": "2aa7a38e57ea87401dda8fd927bcdc54e5246df6465bb9509685ad9cdacf6da8",
+      "source_bytes": 34185,
+      "export_bytes": 34177,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/flavors.md",
+      "source": "workspace:docs/audits/architecture/flavors.md",
+      "source_sha256": "e202f971614ef258dbc94eaeb649a8911b3f9ee7c1d2906c19fdf7347365778d",
+      "export_sha256": "1ed9ad1fe1348dc93dcd9cc1e9d61ecff6499e38bf39338607d2f9472faad977",
+      "source_bytes": 25634,
+      "export_bytes": 25774,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/military-log-ui.md",
+      "source": "workspace:docs/audits/architecture/military-log-ui.md",
+      "source_sha256": "be05c997efa3584fa513a379943a457fcdc9c67f349ff1484fa59df4332d98fb",
+      "export_sha256": "e08ab211092f25090bb1b5800c1849c3cf5f144b342887d3512a9bc53ab19b25",
+      "source_bytes": 34836,
+      "export_bytes": 34832,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/military-log.md",
+      "source": "workspace:docs/audits/architecture/military-log.md",
+      "source_sha256": "25be2e5ccfcde8e175632605430cfdf7f7550509827649dd00c78ec10e0646dc",
+      "export_sha256": "35c1aa603ba1e24921840a2e332bafe2deaef0716cdb9b4934a3e8003617a864",
+      "source_bytes": 26163,
+      "export_bytes": 26157,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/operations-armies.md",
+      "source": "workspace:docs/audits/architecture/operations-armies.md",
+      "source_sha256": "339d38716879d332d366cb8026d1d7d39c93cbf225e08b550bb0e56e1e289310",
+      "export_sha256": "40f58e1b705dcd4dc35ae8bce322b368b0050f05ef39513465431c3fce3e4c4c",
+      "source_bytes": 38472,
+      "export_bytes": 38462,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/optional-features.md",
+      "source": "workspace:docs/audits/architecture/optional-features.md",
+      "source_sha256": "651e493c16f893968029d114adca246dad5b7022a73bb040f8279c69e9219923",
+      "export_sha256": "65eff175de406c7493f5e59975fa5019443cae9ea97c9bd936f90f33f14549c3",
+      "source_bytes": 24585,
+      "export_bytes": 24567,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/architecture/proposals/ai-synergy.md",
+      "source": "workspace:docs/audits/architecture/proposals/ai-synergy.md",
+      "source_sha256": "ea00e4d5a8a5ef629d7ceebf904e7c54476adc30530129248a52882003004eb2",
+      "export_sha256": "27137af5638962607106b92a3e34b0903ca7c824ab47409e07f5635a026ff70d",
+      "source_bytes": 15206,
+      "export_bytes": 15200,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/policies/adoption-and-ideology.md",
+      "source": "workspace:docs/audits/mechanics/policies/adoption-and-ideology.md",
+      "source_sha256": "f0f6ea2bb98cfd18318bba3a905b37a82e5e6a8eaa12103463fa36e7ceb81966",
+      "export_sha256": "585ce3508ea10dc808e1043251e481d0a2293bac44001281c424cfcc513917a8",
+      "source_bytes": 7525,
+      "export_bytes": 7521,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/production/puppet-faith-purchasing.md",
+      "source": "workspace:docs/audits/mechanics/production/puppet-faith-purchasing.md",
+      "source_sha256": "0180f57f823b699e80ca92d3737f946aea13757bf15fee8650f7991179b0da47",
+      "export_sha256": "76b8c45c35b5f3a19410ba7e6a972b6fdc34d587bb1ee5456ae61f68b070e92a",
+      "source_bytes": 22177,
+      "export_bytes": 22169,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/production/queue-and-creation.md",
+      "source": "workspace:docs/audits/mechanics/production/queue-and-creation.md",
+      "source_sha256": "8bca3505e95b565000ba052595d4c9c8edc93a0c42776b540313af80c606c98a",
+      "export_sha256": "c268ce3db7a76a019bb24c50b37b1962ff348f3cd41896f5ccf42ab5b906e393",
+      "source_bytes": 13399,
+      "export_bytes": 13393,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/religion/founding-and-beliefs.md",
+      "source": "workspace:docs/audits/mechanics/religion/founding-and-beliefs.md",
+      "source_sha256": "67fe7ad2d1a61c02dbcde078c4b8109cb2b102e56df87feafacd15b7b3fd533f",
+      "export_sha256": "e986e340bb3c02bfcf8da7a48300d2613c02e71bb2742835c780a33c1a583bfe",
+      "source_bytes": 8169,
+      "export_bytes": 8163,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/religion/settler-religion.md",
+      "source": "workspace:docs/audits/mechanics/religion/settler-religion.md",
+      "source_sha256": "70bea988856f839ef0171009e13e288757692514c1b032080e7967a1fd1154e1",
+      "export_sha256": "713d21190151c5c6bcf5054c2fd1bfc9a6b6f33a2d474fa1eee671240538e807",
+      "source_bytes": 24071,
+      "export_bytes": 24063,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/units/attrition.md",
+      "source": "workspace:docs/audits/mechanics/units/attrition.md",
+      "source_sha256": "e624a9fc915dd9c593770b176c82135c3b74f02eb00b26b8cf99d338f67f424c",
+      "export_sha256": "e67e05ad68ec3c25e9ddaf6852392177db1b6331372a65398b6866a12607b394",
+      "source_bytes": 17156,
+      "export_bytes": 17150,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/units/commanders.md",
+      "source": "workspace:docs/audits/mechanics/units/commanders.md",
+      "source_sha256": "70e07908405e4d515cc0a3cf9527e8c62baf40e0c01657635116e4054060c5fb",
+      "export_sha256": "cbdf300831239db570c367bcc388adab1838a26868f869beaa2d6e691b2b287c",
+      "source_bytes": 54542,
+      "export_bytes": 54536,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/units/movement-groups.md",
+      "source": "workspace:docs/audits/mechanics/units/movement-groups.md",
+      "source_sha256": "9f6c5b20b6d5b526413fc49d5e4c6cd033338c7b44a611ec20e4ef24a1ba1d22",
+      "export_sha256": "6c8fc77d87d013bfd2e6bca3177e17dd4c18abe841e4c6b58bf9b98e5dde5a0f",
+      "source_bytes": 70768,
+      "export_bytes": 70760,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/docs/audits/mechanics/units/naval-promotions.md",
+      "source": "workspace:docs/audits/mechanics/units/naval-promotions.md",
+      "source_sha256": "c041862c34572b93a934d20ecb4ec215e857055ed9889b744f4791cd74b5f069",
+      "export_sha256": "49610c8d023343b277f151e095859c4febef869f0b6d395aef8fa02be5a3106d",
+      "source_bytes": 28878,
+      "export_bytes": 28872,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261030-013044-production-order-identity.json",
+      "source": "workspace:knowledge/discoveries/archive/20261030-013044-production-order-identity.json",
+      "source_sha256": "ce3c9f6f885ec595a8468ffdfdfffe4a8571eb5745322f167d30265013172765",
+      "export_sha256": "af83b1d72477a6053cc3d51728d4021db8519eb59d1c0f71a7abd13458590d4d",
+      "source_bytes": 2426,
+      "export_bytes": 2386,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261030-013044-sqlite-batch-lifecycle.json",
+      "source": "workspace:knowledge/discoveries/archive/20261030-013044-sqlite-batch-lifecycle.json",
+      "source_sha256": "62433fc570fccda0c0ea3079418ee5ab76d22f5a2b5ba43c4673038767c7b241",
+      "export_sha256": "3f935487550ad1de83b984ca8f1de98b5c30c897505912daae4d7ca9e9d2b3b9",
+      "source_bytes": 2080,
+      "export_bytes": 2050,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261030-013044-sqrti-float-rounding.json",
+      "source": "workspace:knowledge/discoveries/archive/20261030-013044-sqrti-float-rounding.json",
+      "source_sha256": "58157c3a2e5b588fabde6581c4cb32f8e15e98f7300b226c919e322e97917947",
+      "export_sha256": "627be3b7af88ece531517d0b0920dd761eb5138829cc6ebc80d8aeac1e0cc49e",
+      "source_bytes": 2276,
+      "export_bytes": 2236,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261031-043829-custommod-cache-assignment.json",
+      "source": "workspace:knowledge/discoveries/archive/20261031-043829-custommod-cache-assignment.json",
+      "source_sha256": "653f705ff6bacdad50c6361f4cca9e2cfbe8d9c13fc655f2bd5fd24cd43940b2",
+      "export_sha256": "653f705ff6bacdad50c6361f4cca9e2cfbe8d9c13fc655f2bd5fd24cd43940b2",
+      "source_bytes": 1903,
+      "export_bytes": 1903,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261031-121500-production-estimate-selection-path.json",
+      "source": "workspace:knowledge/discoveries/archive/20261031-121500-production-estimate-selection-path.json",
+      "source_sha256": "a00b2d004c7eff6ea2a0743ef2b49677730d3851e12d7a6c51b30068bcd0f5b7",
+      "export_sha256": "a00b2d004c7eff6ea2a0743ef2b49677730d3851e12d7a6c51b30068bcd0f5b7",
+      "source_bytes": 2240,
+      "export_bytes": 2240,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261031-204442-diagnostic-source-recovery-normalization.json",
+      "source": "workspace:knowledge/discoveries/archive/20261031-204442-diagnostic-source-recovery-normalization.json",
+      "source_sha256": "97fa9d3803658be2f8aded448974c85b33dfb2e55c44bd3946797449527b03a1",
+      "export_sha256": "97fa9d3803658be2f8aded448974c85b33dfb2e55c44bd3946797449527b03a1",
+      "source_bytes": 2524,
+      "export_bytes": 2524,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261101-204226-task2u-consumed-flavor-cutoff.json",
+      "source": "workspace:knowledge/discoveries/archive/20261101-204226-task2u-consumed-flavor-cutoff.json",
+      "source_sha256": "134b402077eb2d554772dc72477ec29e7b40bd2f9207237439af006f4c4b6d21",
+      "export_sha256": "0a9684a061549fcc2a8406392d888b3d333e86a7c9456a3bc0390425ecc58e93",
+      "source_bytes": 2225,
+      "export_bytes": 2215,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261102-051744-task2u-production-order-outcome.json",
+      "source": "workspace:knowledge/discoveries/archive/20261102-051744-task2u-production-order-outcome.json",
+      "source_sha256": "e7fc5a9d27c642097f796c29d899d83b5e394ca39829b643b9eba9af20425bca",
+      "export_sha256": "c35cb65f607083840cae191502f611c774d4fb9633c5bdf3ebb01504374b2b1d",
+      "source_bytes": 2376,
+      "export_bytes": 2346,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261115-221657-tech-award-popup-dismiss.json",
+      "source": "workspace:knowledge/discoveries/archive/20261115-221657-tech-award-popup-dismiss.json",
+      "source_sha256": "cd0145a2c8bbddaccd0119a0b3a013f9116ae3d121c3205e256e689457cabc89",
+      "export_sha256": "5265fd3547c1c739eb5353f456f1f4a56c43e2a0b15d3c416860c5ca2f6970de",
+      "source_bytes": 2525,
+      "export_bytes": 2465,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261115-221657-vp-unit-destination-query.json",
+      "source": "workspace:knowledge/discoveries/archive/20261115-221657-vp-unit-destination-query.json",
+      "source_sha256": "48dd09cf9ce65dad838cad8995cc3531ae9ca04f5b384bdcd40a7fd111c4551f",
+      "export_sha256": "0e368398965b6f2962830dcb0603d9956ce95b4b52d4aa06ad88555d59c67d54",
+      "source_bytes": 1688,
+      "export_bytes": 1658,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261115-221657-vp-unit-generate-path-result.json",
+      "source": "workspace:knowledge/discoveries/archive/20261115-221657-vp-unit-generate-path-result.json",
+      "source_sha256": "8e1d9febbf4869415a16cc431dce8c8b983a45d52b59cab4e712f6a1602b9d3a",
+      "export_sha256": "ccf4845aa064b2240137d3bea59a85e209954c868f1fc2632688a56c673ff54d",
+      "source_bytes": 1743,
+      "export_bytes": 1713,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/archive/20261115-222505-city-production-continuation-arguments.json",
+      "source": "workspace:knowledge/discoveries/archive/20261115-222505-city-production-continuation-arguments.json",
+      "source_sha256": "d3dc6ebbeb337df918f752c540920bb4baafd6900d11802b1d487b95b0999871",
+      "export_sha256": "c0094ff3ad660de4668b6eddb440ba5573aadf4945c44ce1cb5f5751119ac522",
+      "source_bytes": 2180,
+      "export_bytes": 2140,
+      "changed_for_publication": true
+    },
+    {
+      "path": "civ5/knowledge/discoveries/pending/20261116-124252-mission-legality-integer-flags.json",
+      "source": "workspace:knowledge/discoveries/pending/20261116-124252-mission-legality-integer-flags.json",
+      "source_sha256": "9cde9361c5aa77fec6c8938b9162aff892d29dca204b3ef9c6a87d20bc30b53d",
+      "export_sha256": "9cde9361c5aa77fec6c8938b9162aff892d29dca204b3ef9c6a87d20bc30b53d",
+      "source_bytes": 1240,
+      "export_bytes": 1240,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/knowledge/discoveries/pending/20261116-124252-upgrade-transient-resource-use.json",
+      "source": "workspace:knowledge/discoveries/pending/20261116-124252-upgrade-transient-resource-use.json",
+      "source_sha256": "ce81a19fd4084558aef4570069611bf0a263656b5cd18671741b9bf1921b831f",
+      "export_sha256": "ce81a19fd4084558aef4570069611bf0a263656b5cd18671741b9bf1921b831f",
+      "source_bytes": 1478,
+      "export_bytes": 1478,
+      "changed_for_publication": false
+    },
+    {
+      "path": "civ5/scripts/export-chatgpt-sources.sh",
+      "source": "workspace:scripts/export-chatgpt-sources.sh",
+      "source_sha256": "a854d735e709000b3e6727cf51c09f4edc1477cf48293e189c4b916a42cdc09b",
+      "export_sha256": "a854d735e709000b3e6727cf51c09f4edc1477cf48293e189c4b916a42cdc09b",
+      "source_bytes": 12890,
+      "export_bytes": 12890,
+      "changed_for_publication": false
+    },
+    {
+      "path": ".codex/vp_references/README.md",
+      "source": "publication:reference-setup-note",
+      "source_sha256": null,
+      "export_sha256": "729457f24c600c679b4439729c7bc40113b541e89335d2d916db771b66eb2dd1",
+      "source_bytes": 0,
+      "export_bytes": 836,
+      "changed_for_publication": true
+    }
+  ]
+}

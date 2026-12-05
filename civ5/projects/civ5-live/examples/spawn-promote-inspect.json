@@ -1,0 +1,23 @@
+[
+  {
+    "recipe": "scenario.unit.spawn",
+    "params": {"player": 0, "type": "UNIT_WARRIOR", "x": 12, "y": 13}
+  },
+  {
+    "recipe": "scenario.unit.promotion",
+    "params": {
+      "player": 0,
+      "unit": {"$ref": {"step": 1, "path": ["action", "observe", "unit"]}},
+      "promotion": "PROMOTION_SHOCK_1",
+      "present": true
+    }
+  },
+  {
+    "recipe": "scenario.unit.inspect",
+    "params": {
+      "player": 0,
+      "unit": {"$ref": {"step": 1, "path": ["action", "observe", "unit"]}},
+      "promotions": true
+    }
+  }
+]

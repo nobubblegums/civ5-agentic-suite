@@ -1,0 +1,24 @@
+{
+  "status": "STATIC_VALIDATED",
+  "recipes": 74,
+  "lua_templates": 64,
+  "source_revision": "7307aefdf985a4f401a7996a896283557b896e2b",
+  "lua51_compilation": "NOT_TESTED: luac5.1 unavailable",
+  "problems": [],
+  "unit_tests": {
+    "passed": 38,
+    "framework": "unittest",
+    "runtime": false
+  },
+  "skill_validation": {
+    "vp-live-test": "passed",
+    "civ5-runtime-control": "passed",
+    "civ5-lua-research": "passed"
+  },
+  "operator_runtime": {
+    "main_latest_assertions": 12,
+    "fresh_assertions": 6,
+    "status": "RUNTIME_TESTED"
+  },
+  "scope": "Local automation and explicitly requested global skills/references only; no VP, installed-game, relay or transport edits; no staging/commit."
+}

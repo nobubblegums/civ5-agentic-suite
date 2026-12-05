@@ -1,0 +1,10 @@
+local id=P.player or Game.GetActivePlayer()
+local p=assert(Players[id],"player unavailable")
+assert(not Game.IsNetworkMultiPlayer(),"single-player instrumentation only")
+assert(p:IsTurnActive(),"player turn inactive")
+local c=P.city and p:GetCityByID(P.city) or p:GetCapitalCity()
+assert(c,"city unavailable")
+local row=assert(GameInfo.Buildings[P.building],"unknown building Type")
+assert(c:CanConstruct(row.ID),"building cannot be constructed")
+c:PushOrder(OrderTypes.ORDER_CONSTRUCT,row.ID,-1,0,not P.append,P.append)
+return {requested=row.Type, id=row.ID, order=OrderTypes.ORDER_CONSTRUCT, player=id, city=c:GetID()}

@@ -1,0 +1,20 @@
+{
+  "id": "20261115-221657-vp-unit-destination-query",
+  "profile": "VP 5.4.8 source; not runtime-tested",
+  "category": "api_contract",
+  "claim": "VP exposes Unit:CanMoveOrAttackInto(plot, ignoredArg3, destinationArg4). The Lua wrapper reads integer optional argument 4, applies MOVEFLAG_DESTINATION when nonzero, and returns the native canMoveOrAttackInto result; it does not unconditionally return false. A destination query can use (plot, 0, 1). This is a combined movement/attack predicate, not an unrestricted substitute for a pure movement-legality query; argument 3 does not enable a declare-war option in this wrapper. Validate live arguments/semantics before adding an executable operator.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE by the coordinator in ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/Lua/CvLuaUnit.cpp: Method(CanMoveOrAttackInto) registration and CvLuaUnit::lCanMoveOrAttackInto assign bResult from the native call and push it. This corrects a child's base-SDK-derived claim; no live call of this predicate was validated."
+    }
+  ],
+  "candidate_destination": "~/civ5/projects/civ5-live/recipes.json",
+  "review": {
+    "state": "PROMOTED",
+    "note": "Verified against pinned VP 5.4.8 bindings/registration and relevant native implementation. Promoted as a source-only reference with research-only dispatch and NOT_TESTED runtime status. No live probe or movement/production action was performed.",
+    "promoted_destination": "~/civ5/projects/civ5-live/recipes.json (unit.can-move-or-attack-into)",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

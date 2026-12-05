@@ -1,0 +1,476 @@
+{
+  "schema": 1,
+  "vp_version": "5.4.8",
+  "lookup": "Current FireTuner context \u2192 exact applicable Lua/XML pair \u2192 actual control/callback \u2192 semantic action \u2192 independent observation.",
+  "authority": "Static path/action index. Runtime capabilities and selected/activated UI mods determine the active variant; file presence is not override proof. Runtime statuses are pulled from recipes.json per action, not inherited by every variant.",
+  "contexts": {
+    "CityView": {
+      "sources": [
+        {
+          "variant": "VP non-EUI",
+          "lua": {
+            "root": "vp",
+            "path": "(1) Community Patch/LUA/CityView.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(1) Community Patch/LUA/CityView.xml"
+          }
+        },
+        {
+          "variant": "EUI",
+          "lua": {
+            "root": "vp",
+            "path": "UI_bc1/CityView/CityView.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "UI_bc1/CityView/CityView.xml"
+          }
+        },
+        {
+          "variant": "VP EUI override",
+          "lua": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/CityView.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/CityView.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "ReturnToMapButton",
+          "callback": "ExitCityScreen (EUI local); anonymous callback (non-EUI)",
+          "semantic": "Events.SerialEventExitCityScreen()",
+          "recipes": [
+            "city.exit"
+          ]
+        },
+        {
+          "control": null,
+          "callback": "UI.DoSelectCityAtPlot(city:Plot())",
+          "semantic": "Normal city-screen selection",
+          "recipes": [
+            "city.open"
+          ]
+        }
+      ],
+      "observation": "ui.selection.city_screen; matching selected city for open, false for close. Context existence alone does not prove visibility.",
+      "validation_note": "Open/exit validated in VP 5.4.8 EUI; non-EUI pairing source checked, not runtime tested."
+    },
+    "UnitPanel": {
+      "sources": [
+        {
+          "variant": "EUI",
+          "lua": {
+            "root": "vp",
+            "path": "UI_bc1/UnitPanel/UnitPanel.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "UI_bc1/UnitPanel/UnitPanel.xml"
+          }
+        },
+        {
+          "variant": "VP EUI override",
+          "lua": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/UnitPanel.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/UnitPanel.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "UnitActionButton",
+          "callback": "UpdateUnitActions / OnUnitActionClicked",
+          "semantic": "GameInfoActions + Game.CanHandleAction; clicks call Game.HandleAction",
+          "recipes": [
+            "unit.actions",
+            "unit.found-city-action",
+            "unit.found-city"
+          ]
+        }
+      ],
+      "observation": "ui.selection unit; action queries operate on current UI selection. Do not change selection implicitly.",
+      "validation_note": "VP non-EUI logic: (2) Vox Populi/LUA/UnitPanel.lua; shipped panel XML is a separate variant. Generic click dispatch is deliberately not exposed."
+    },
+    "GameMenu": {
+      "sources": [
+        {
+          "variant": "shipped",
+          "lua": {
+            "root": "game",
+            "path": "Assets/UI/InGame/Menus/GameMenu.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/InGame/Menus/GameMenu.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "ReturnButton",
+          "callback": "OnReturn",
+          "semantic": "OnLeave(); UIManager:DequeuePopup(ContextPtr)",
+          "recipes": [],
+          "validation_note": "SOURCE_VERIFIED only; no automatic close recipe"
+        },
+        {
+          "control": "MainMenuButton; Yes",
+          "callback": "OnMainMenu then OnYes",
+          "semantic": "Show confirmation, then Events.ExitToMainMenu()",
+          "recipes": [
+            "frontend.return-menu"
+          ],
+          "validation_note": "INTERRUPTED; research-only. Discards unsaved progress; do not execute as a routine close-screen operation."
+        }
+      ],
+      "observation": "Use current context visibility, not a saved ID."
+    },
+    "ExitConfirm": {
+      "sources": [
+        {
+          "variant": "shipped frontend",
+          "lua": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/ExitConfirm.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/ExitConfirm.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "Yes",
+          "callback": "OnYes",
+          "semantic": "Pop modal then UI.ExitGame()",
+          "recipes": [
+            "exit.confirm",
+            "game.stop",
+            "game.restart"
+          ]
+        }
+      ],
+      "observation": "Lifecycle endpoint verifies process exit; no direct dispatch helper.",
+      "validation_note": "XML root Name differs from FireTuner context. The fixed relay owns confirmation; preserve recipe-specific runtime status."
+    },
+    "LoadScreen": {
+      "sources": [
+        {
+          "variant": "VPUI",
+          "lua": {
+            "root": "vp",
+            "path": "VPUI/GameSetup/LoadScreen.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "VPUI/GameSetup/LoadScreen.xml"
+          }
+        },
+        {
+          "variant": "EUI",
+          "lua": {
+            "root": "vp",
+            "path": "UI_bc1/GameSetup/LoadScreen.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "UI_bc1/GameSetup/LoadScreen.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "ActivateButton",
+          "callback": "OnActivateButtonClicked (EUI local)",
+          "semantic": "Events.LoadScreenClose(); normal single-player unpause and popup release",
+          "recipes": [
+            "frontend.complete-load"
+          ]
+        }
+      ],
+      "observation": "Visible ActivateButton + source-defined load pause; then unpaused snapshot. InGame existence alone is insufficient."
+    },
+    "EULA": {
+      "aliases": [
+        "ModsEULAScreen"
+      ],
+      "sources": [
+        {
+          "variant": "VPUI Lua + shipped XML",
+          "lua": {
+            "root": "vp",
+            "path": "VPUI/FrontEnd/EULA.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/EULA.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "AcceptButton; ModsBrowser",
+          "callback": "OnAccept \u2192 NavigateForward",
+          "semantic": "Queue ModsBrowser through the normal EULA flow",
+          "recipes": [
+            "frontend.mods-open"
+          ]
+        }
+      ],
+      "observation": "frontend.mods-open queues EULA; its normal show/accept handler opens ModsBrowser."
+    },
+    "ModsBrowser": {
+      "sources": [
+        {
+          "variant": "shipped",
+          "lua": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsBrowser.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsBrowser.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "LargeButton",
+          "callback": "OnNextButtonClicked",
+          "semantic": "Modding.ActivateEnabledMods(); queue ModsMenu; SystemUpdateUI RestoreUI",
+          "recipes": [
+            "frontend.selection",
+            "frontend.mods-continue"
+          ]
+        }
+      ],
+      "observation": "Selected mods before Next; activated mods independently afterward."
+    },
+    "ModsMenu": {
+      "sources": [
+        {
+          "variant": "shipped",
+          "lua": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsMenu.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsMenu.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "SinglePlayerButton",
+          "callback": "OnSinglePlayerClick",
+          "semantic": "Queue Controls.ModdingSinglePlayer",
+          "recipes": [
+            "frontend.active-mods",
+            "frontend.mods-single"
+          ]
+        }
+      ],
+      "observation": "Capability + visibility disambiguates newly loaded context IDs."
+    },
+    "ModsSinglePlayer": {
+      "aliases": [
+        "ModdingSinglePlayer"
+      ],
+      "sources": [
+        {
+          "variant": "shipped",
+          "lua": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsSinglePlayer.lua"
+          },
+          "xml": {
+            "root": "game",
+            "path": "Assets/UI/FrontEnd/Modding/ModsSinglePlayer.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "PlayMapButton",
+          "callback": "anonymous click callback",
+          "semantic": "Queue Controls.ModdingGameSetupScreen",
+          "recipes": [
+            "frontend.mods-setup"
+          ]
+        },
+        {
+          "control": "LoadGameButton",
+          "callback": "anonymous click callback",
+          "semantic": "Queue Controls.LoadGameScreen",
+          "recipes": [
+            "frontend.save-open"
+          ],
+          "validation_note": "Source-only candidate; this task does not validate save loading."
+        }
+      ],
+      "observation": "FireTuner name, XML root name and parent LuaContext ID can differ."
+    },
+    "GameSetupScreen": {
+      "aliases": [
+        "ModdingGameSetupScreen"
+      ],
+      "sources": [
+        {
+          "variant": "VP override",
+          "lua": {
+            "root": "vp",
+            "path": "(2) Vox Populi/Core Files/Overrides/GameSetupScreen.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(2) Vox Populi/Core Files/Overrides/GameSetupScreen.xml"
+          }
+        },
+        {
+          "variant": "EUI",
+          "lua": {
+            "root": "vp",
+            "path": "UI_bc1/GameSetup/GameSetupScreen.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "UI_bc1/GameSetup/GameSetupScreen.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "StartButton",
+          "callback": "OnStart (VP); anonymous callback (EUI)",
+          "semantic": "Modding setup normal PreGame persistence and Events.SerialEventStartGame()",
+          "recipes": [
+            "frontend.mods-start"
+          ]
+        }
+      ],
+      "observation": "Require ContextPtr:GetID()==ModdingGameSetupScreen; duplicate GameSetupScreen names are expected."
+    },
+    "TechAwardPopup": {
+      "sources": [
+        {
+          "variant": "VP 5.4.8 CP override; retained one-off evidence in EUI session",
+          "lua": {
+            "root": "vp",
+            "path": "(1) Community Patch/Core Files/Overrides/TechAwardPopup.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(1) Community Patch/Core Files/Overrides/TechAwardPopup.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "ContinueButton",
+          "callback": "local Close",
+          "semantic": "UIManager:DequeuePopup(ContextPtr); normal hide handler decrements the timer semaphore and emits popup-processed",
+          "recipes": [
+            "ui.tech-award.dismiss"
+          ]
+        },
+        {
+          "control": "TechName",
+          "callback": "read-only context/label inspection",
+          "semantic": "ContextPtr:IsHidden(); Controls.TechName:GetText()",
+          "recipes": [
+            "ui.tech-award.inspect"
+          ]
+        }
+      ],
+      "observation": "Discover current context identity and independently inspect hidden/title before and after each dequeue. hidden_after in a dispatch reply does not establish an empty notice queue; another technology notice can appear. Hidden titles can be stale.",
+      "validation_note": "SOURCE_VERIFIED callback/control mapping. Retained 2026-11-15 report records one-off dequeue/read mechanism in VP 5.4.8/EUI with Envoy Rework; exact installed Lua bytes and DLL hash were not established. New helper recipes remain NOT_TESTED. No automatic queue draining or synthetic processed/semaphore calls."
+    },
+    "DiscussionDialog": {
+      "sources": [
+        {
+          "variant": "VP 5.4.8",
+          "lua": {
+            "root": "vp",
+            "path": "(2) Vox Populi/Core Files/Overrides/DiscussionDialog.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(2) Vox Populi/Core Files/Overrides/DiscussionDialog.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "Button2 / Button2Label",
+          "callback": "OnButton2",
+          "semantic": "Only WORK_WITH_US initial/renewal offer: authorized decline, button ID 2. Button1 accepts/renews friendship and is deliberately not exposed. Back is hidden on the forced offer.",
+          "recipes": [
+            "ui.discussion.inspect",
+            "ui.discussion.resolve"
+          ]
+        },
+        {
+          "control": "BackButton",
+          "callback": "OnBack() without force",
+          "semantic": "Only a visible enabled Back with no response choices or overlays; normal dequeue, hide leader panel, RequestLeaveLeader. No diplomatic response event.",
+          "recipes": [
+            "ui.discussion.resolve"
+          ]
+        }
+      ],
+      "observation": "Inspect current visibility, all visible Button1..11 labels/disabled flags, Back, overlays, title/message/player/turn. Recognize friendship by the exact two localized source labels; do not infer a numeric UI state from English speech. Independent read must show acknowledgement after decline or hidden after Back. See docs/ROUTINE-INTERRUPTIONS.md.",
+      "validation_note": "SOURCE_VERIFIED VP 5.4.8 and local Lua mocks only. Prior run accepted friendship then closed the resulting acknowledgement; it did not runtime-test this decline helper. Unknown layouts/localization/overrides fail closed."
+    },
+    "LeaderHeadRoot": {
+      "sources": [
+        {
+          "variant": "VP 5.4.8 non-EUI",
+          "lua": {
+            "root": "vp",
+            "path": "(2) Vox Populi/LUA/LeaderHeadRoot.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(2) Vox Populi/LUA/LeaderHeadRoot.xml"
+          }
+        },
+        {
+          "variant": "VP 5.4.8 EUI",
+          "lua": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/LeaderHeadRoot.lua"
+          },
+          "xml": {
+            "root": "vp",
+            "path": "(3a) VP - EUI Compatibility Files/LUA/LeaderHeadRoot.xml"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "control": "BackButton (Goodbye)",
+          "callback": "OnReturn; EUI alias of OnClose",
+          "semantic": "Normal dequeue, SetLeaderHeadRootUp(false), RequestLeaveLeader. Requires visible root options, enabled Back and hidden DiscussionDialog/DiploTrade and WarConfirm.",
+          "recipes": [
+            "ui.leader.inspect",
+            "ui.leader.close"
+          ]
+        }
+      ],
+      "observation": "Root visibility and root_up must independently become false. EUI NotificationPanel records absolute /LeaderHeadRoot/DiscussionDialog and /LeaderHeadRoot/DiploTrade context paths used for child exclusion. No bypass of pending discussions, trade offers or war confirmation.",
+      "validation_note": "SOURCE_VERIFIED and local Lua mocks only; helper NOT_TESTED live. Use only the explicitly selected VP 5.4.8 layouts."
+    }
+  }
+}

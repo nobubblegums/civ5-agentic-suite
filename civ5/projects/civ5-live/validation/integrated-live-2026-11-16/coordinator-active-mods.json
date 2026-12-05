@@ -1,0 +1,28 @@
+{
+  "mods": [
+    {
+      "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+      "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+      "version": 151,
+      "name": "(1) Community Patch"
+    },
+    {
+      "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+      "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+      "version": 17,
+      "name": "(2) Vox Populi"
+    },
+    {
+      "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+      "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+      "version": 1,
+      "name": "(3a) VP - EUI Compatibility Files"
+    },
+    {
+      "id": "d318c9a7-2049-4f44-8688-0db64c808101",
+      "teaser": "Envoys advance automatically as diplomatic technologies are researched.",
+      "version": 1,
+      "name": "Envoy Rework"
+    }
+  ]
+}

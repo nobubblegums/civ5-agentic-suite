@@ -1,0 +1,28 @@
+{
+  "id": "20261030-013044-sqrti-float-rounding",
+  "profile": "VP 5.4.8 / 7307aefdf985a4f401a7996a896283557b896e2b; Task 1U / Task 2U-B source evidence only",
+  "category": "api_contract",
+  "claim": "VP 5.4.8 sqrti(int) returns int(sqrt((float)abs(input))). It is integer-valued but not an exact mathematical integer-square-root algorithm: abs is converted to native float before sqrt and the final result is converted to int. For defined, nonoverflowing inputs, float rounding near a square can therefore make a mathematical isqrt replacement disagree. Reconstructing unit term t005 must preserve the native sqrti(10*weight) conversion sequence or consume its recorded actual result. No overflow safety, gameplay change or native runtime result is established by this clarification.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE: ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/CvGameCoreUtils.h sqrti; CvUnitProductionAI.cpp CheckUnitBuildSanity uses sqrti(10*iFlavorWeight). Canonical ai/units/production.md currently uses integer-root shorthand without the float-conversion detail."
+    },
+    {
+      "kind": "static_transformation",
+      "summary": "Existing ~/civ5/scratch/task-2u-validation/reconstruction.py models the source conversion through float32 before sqrt, with a near-square witness differing from mathematical isqrt; final-static-results.txt records the passing transformation test. This is STATIC_VALIDATED script evidence, not C++ compilation or Civ V runtime evidence."
+    },
+    {
+      "kind": "source",
+      "summary": "IMPLEMENTED_SOURCE: Task 2U-B AIUnitScoreTermV1 root records retain original before, scale operand and actual native after value; the implementation handoff documents the native conversion sequence. No scorer retuning occurred."
+    }
+  ],
+  "candidate_destination": "~/civ5/docs/audits/ai/units/production.md",
+  "review": {
+    "state": "PROMOTED",
+    "reviewed_at": "2026-10-30T01:39:35Z",
+    "note": "Pinned 5.4.8 source verified; static models remain explicitly distinct from native compilation and runtime evidence.",
+    "promoted_destination": "~/civ5/docs/audits/ai/units/production.md"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "20261115-221657-tech-award-popup-dismiss",
+  "profile": "VP 5.4.8 with EUI; authenticated FireTuner relay",
+  "category": "ui_route",
+  "claim": "In the discovered current TechAwardPopup context, after independently confirming it is visible, UIManager:DequeuePopup(ContextPtr) is the exact semantic operation of Continue's local Close callback. The normal hide handler performs the popup-processed event and turn-timer semaphore decrement; do not synthesize those separately. A dismissal can expose another queued technology notice: independently re-read visibility/title after each action instead of treating an acknowledged dequeue as an empty queue. Discover current context identity; never retain session IDs.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "runtime",
+      "summary": "RUNTIME_TESTED in the stopped EnvoyRework run: a child cleared the technology-notice queue through the existing authenticated relay, independently observed the final popup hidden, and confirmed no turn advance. Preserved invocation and observations: ~/civ5/docs/handoffs/2026-11-15-envoy-rework-evidence/popup-resolution.md"
+    },
+    {
+      "kind": "shipped_lua",
+      "summary": "Coordinator independently checked ~/civ5/baseline/vox-populi/5.4.8/(1) Community Patch/Core Files/Overrides/TechAwardPopup.lua: local Close, ContinueButton registration, and ContextPtr:SetShowHideHandler establish the normal dequeue and processed/semaphore behavior."
+    }
+  ],
+  "candidate_destination": "~/civ5/projects/civ5-live/recipes.json",
+  "review": {
+    "state": "PROMOTED",
+    "note": "Verified the pinned VP 5.4.8 Continue callback, control mapping and hide handler. Promoted one-notice dismissal and independent inspection helpers plus UI mapping; preserved the original runtime report with reported identity and provenance in validation/. New helpers retain NOT_TESTED status: prior evidence covers the one-off 5.4.8/EUI EnvoyRework route, without exact installed-byte or DLL-hash certification. No live action occurred in review. Maintenance suite: 70 tests, 7 skipped for unavailable Lua; validator STATIC_VALIDATED; Lua 5.1 compilation unavailable.",
+    "promoted_destination": "~/civ5/projects/civ5-live/recipes.json (ui.tech-award.inspect / ui.tech-award.dismiss); ~/civ5/projects/civ5-live/ui-contexts.json (TechAwardPopup); ~/civ5/projects/civ5-live/validation/tech-award-popup-runtime.md",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

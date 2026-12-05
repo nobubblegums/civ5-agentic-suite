@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "recipe": "unit.found-city-action",
+  "status": "RUNTIME_TESTED",
+  "vp_version": "5.4.8",
+  "reconciled_date": "2026-10-26",
+  "evidence_origin": "Recorded real CLI outputs extracted from existing benchmark session records; no new Civ V run. Only relevant outputs are retained.",
+  "version_scope": "Activated CP/VP/EUI Teasers identify 5.4.8; engine 1.0.3.279 (403694). No DLL binary hash/build-stamp certification or non-EUI runtime claim.",
+  "runs": [
+    {
+      "session_record": "~/.codex/sessions/2026/10/26/rollout-2026-10-26T01-14-39-01a1758f-2cd2-7ea3-968d-d92ccb5dec4d.jsonl",
+      "recorded_runner": "~/work/vp/civ5-automation/live/civ5_live.py",
+      "command": "run unit.found-city-action --param unit=1001",
+      "observations": {
+        "identity": {
+          "source": {
+            "call_id": "call_3e7ac5e53a054f41838f5330633d9ad3",
+            "call_line": 74,
+            "output_line": 77,
+            "output_timestamp": "2026-10-26T00:16:06.312Z",
+            "output_record_sha256": "34ae274ae53c6e4dbf56e81c87a84a738eb901804753504e89d4463e16dde4d9"
+          },
+          "result": {
+            "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+            "engine": "1.0.3.279 (403694)",
+            "mods": [
+              {
+                "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+                "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+                "version": 151,
+                "name": "(1) Community Patch"
+              },
+              {
+                "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+                "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+                "version": 17,
+                "name": "(2) Vox Populi"
+              },
+              {
+                "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+                "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+                "version": 1,
+                "name": "(3a) VP - EUI Compatibility Files"
+              }
+            ]
+          }
+        },
+        "baseline": {
+          "source": {
+            "call_id": "call_ddf962a39dba46c39e771877f9df74fa",
+            "call_line": 81,
+            "output_line": 84,
+            "output_timestamp": "2026-10-26T00:16:10.776Z",
+            "output_record_sha256": "d053a53257171813883f66b78eedb9521bdf1325e44e5c5e4b2ef1fe9701e898"
+          },
+          "result": {
+            "player": {
+              "turn_active": true,
+              "alive": true,
+              "gold": 0,
+              "id": 0,
+              "human": true,
+              "cities": 0,
+              "gold_times100": 0
+            },
+            "vp_gold_api": true,
+            "turn": 0,
+            "pause_player": -1,
+            "active_player": 0,
+            "ready": true
+          }
+        },
+        "selection": {
+          "source": {
+            "call_id": "call_0f9df6613da94b5781ce907ab13628de",
+            "call_line": 92,
+            "output_line": 95,
+            "output_timestamp": "2026-10-26T00:16:20.356Z",
+            "output_record_sha256": "58c5a62ced001df49a5a2c7f82992d3e6dc66bba652a2d80116b20e0d4612dbd"
+          },
+          "result": {
+            "city_screen": false,
+            "player": 0,
+            "interface_mode": 1,
+            "unit": {
+              "id": 1001,
+              "owner": 0,
+              "type": "UNIT_SETTLER"
+            },
+            "schema": 1,
+            "turn": 0
+          }
+        },
+        "actions": {
+          "source": {
+            "call_id": "call_e466935934994d738b506b47ed987fd2",
+            "call_line": 99,
+            "output_line": 102,
+            "output_timestamp": "2026-10-26T00:16:24.690Z",
+            "output_record_sha256": "f3e862f070f36f52bc21ce67050cd95aba6a56de21e00c082eeed6d8018fca05"
+          },
+          "result": {
+            "items": [
+              {
+                "visible": true,
+                "type": "MISSION_FOUND",
+                "subtype": 7,
+                "id": 244,
+                "handleable": true,
+                "follow_up": "unknown",
+                "displayed": true,
+                "confirm_command": false,
+                "identifiers": {
+                  "MissionType": 21
+                }
+              }
+            ],
+            "player": 0,
+            "more": false,
+            "unit": 1001,
+            "scope": "UI selection",
+            "schema": 1,
+            "turn": 0
+          },
+          "projection": "Only the MISSION_FOUND row retained from items; all other response fields preserved."
+        },
+        "founding": {
+          "source": {
+            "call_id": "call_cf1b56d38db647c8ac4aabf7dccbbe6b",
+            "call_line": 122,
+            "output_line": 125,
+            "output_timestamp": "2026-10-26T00:16:40.941Z",
+            "output_record_sha256": "1931197e7782c498d029c402b7fd8f648b756e00b88226a78c7c614aaeb17dfa"
+          },
+          "result": {
+            "action": {
+              "y": 18,
+              "player": 0,
+              "action": 244,
+              "turn": 0,
+              "mission": "MISSION_FOUND",
+              "x": 13,
+              "unit": 1001
+            },
+            "observed": {
+              "city": {
+                "max_hp": 258,
+                "production_process": false,
+                "queue_length": 0,
+                "id": 1032,
+                "owner": 0,
+                "occupied": false,
+                "y": 18,
+                "x": 13,
+                "name": "Attila's Court",
+                "production_key": "",
+                "damage": 0,
+                "population": 1,
+                "capital": true,
+                "puppet": false
+              },
+              "unit_consumed": true
+            }
+          }
+        }
+      },
+      "reconciliation_checks": {
+        "loaded_vp548_eui": true,
+        "selected_owned_settler": true,
+        "mission_found_handleable": true,
+        "owned_city_at_dispatched_plot": true,
+        "exact_settler_consumed": true
+      }
+    },
+    {
+      "session_record": "~/.codex/sessions/2026/10/26/rollout-2026-10-26T03-04-31-01a175f3-c172-74a0-a02d-5850b65fd2e5.jsonl",
+      "recorded_runner": "~/work/vp/tools/civ5-live/civ5_live.py",
+      "command": "run unit.found-city-action --param unit=1001",
+      "observations": {
+        "identity": {
+          "source": {
+            "call_id": "call_cc01dd873d5348fa8ce817d6e0029772",
+            "call_line": 86,
+            "output_line": 93,
+            "output_timestamp": "2026-10-26T02:06:06.192Z",
+            "output_record_sha256": "f51fde074c2ec8ac5469ed25e1605bd5fe9ae4e23d3c1003df7900cdafb12ea8"
+          },
+          "result": {
+            "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+            "engine": "1.0.3.279 (403694)",
+            "mods": [
+              {
+                "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+                "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+                "version": 151,
+                "name": "(1) Community Patch"
+              },
+              {
+                "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+                "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+                "version": 17,
+                "name": "(2) Vox Populi"
+              },
+              {
+                "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+                "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+                "version": 1,
+                "name": "(3a) VP - EUI Compatibility Files"
+              }
+            ]
+          }
+        },
+        "baseline": {
+          "source": {
+            "call_id": "call_cc01dd873d5348fa8ce817d6e0029772",
+            "call_line": 86,
+            "output_line": 93,
+            "output_timestamp": "2026-10-26T02:06:06.192Z",
+            "output_record_sha256": "f51fde074c2ec8ac5469ed25e1605bd5fe9ae4e23d3c1003df7900cdafb12ea8"
+          },
+          "result": {
+            "player": {
+              "turn_active": true,
+              "alive": true,
+              "gold": 0,
+              "id": 0,
+              "human": true,
+              "cities": 0,
+              "gold_times100": 0
+            },
+            "vp_gold_api": true,
+            "turn": 0,
+            "pause_player": -1,
+            "active_player": 0,
+            "ready": true
+          }
+        },
+        "selection": {
+          "source": {
+            "call_id": "call_66751c12eec34a05b880d9ab91a896da",
+            "call_line": 99,
+            "output_line": 103,
+            "output_timestamp": "2026-10-26T02:06:15.424Z",
+            "output_record_sha256": "60cddc68a273e13db289c1d5de30669513bd70e673fda302d6025a24f7daff3e"
+          },
+          "result": {
+            "city_screen": false,
+            "player": 0,
+            "interface_mode": 1,
+            "unit": {
+              "id": 1001,
+              "owner": 0,
+              "type": "UNIT_SETTLER"
+            },
+            "schema": 1,
+            "turn": 0
+          }
+        },
+        "actions": {
+          "source": {
+            "call_id": "call_66751c12eec34a05b880d9ab91a896da",
+            "call_line": 99,
+            "output_line": 103,
+            "output_timestamp": "2026-10-26T02:06:15.424Z",
+            "output_record_sha256": "60cddc68a273e13db289c1d5de30669513bd70e673fda302d6025a24f7daff3e"
+          },
+          "result": {
+            "items": [
+              {
+                "visible": true,
+                "type": "MISSION_FOUND",
+                "subtype": 7,
+                "id": 244,
+                "handleable": true,
+                "follow_up": "unknown",
+                "displayed": true,
+                "confirm_command": false,
+                "identifiers": {
+                  "MissionType": 21
+                }
+              }
+            ],
+            "player": 0,
+            "more": false,
+            "unit": 1001,
+            "scope": "UI selection",
+            "schema": 1,
+            "turn": 0
+          },
+          "projection": "Only the MISSION_FOUND row retained from items; all other response fields preserved."
+        },
+        "founding": {
+          "source": {
+            "call_id": "call_41f9c9ff5f75448296a9f814cd629fe8",
+            "call_line": 107,
+            "output_line": 110,
+            "output_timestamp": "2026-10-26T02:06:20.898Z",
+            "output_record_sha256": "1bc54337e39bf40f08ccd6fdc6a4af43f1b328a60e9333082a04031699e2b410"
+          },
+          "result": {
+            "action": {
+              "y": 33,
+              "player": 0,
+              "action": 244,
+              "turn": 0,
+              "mission": "MISSION_FOUND",
+              "x": 46,
+              "unit": 1001
+            },
+            "observed": {
+              "city": {
+                "max_hp": 258,
+                "production_process": false,
+                "queue_length": 0,
+                "id": 1032,
+                "owner": 0,
+                "occupied": false,
+                "y": 33,
+                "x": 46,
+                "name": "Rome",
+                "production_key": "",
+                "damage": 0,
+                "population": 1,
+                "capital": true,
+                "puppet": false
+              },
+              "unit_consumed": true
+            }
+          }
+        }
+      },
+      "reconciliation_checks": {
+        "loaded_vp548_eui": true,
+        "selected_owned_settler": true,
+        "mission_found_handleable": true,
+        "owned_city_at_dispatched_plot": true,
+        "exact_settler_consumed": true
+      }
+    }
+  ]
+}

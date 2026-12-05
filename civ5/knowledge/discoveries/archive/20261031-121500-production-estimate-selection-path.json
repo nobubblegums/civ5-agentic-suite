@@ -1,0 +1,19 @@
+{
+  "id": "20261031-121500-production-estimate-selection-path",
+  "profile": "VP 5.4.8; Task 2U source at upstream base 7307aefdf985a4f401a7996a896283557b896e2b, with diagnostic-only working changes",
+  "category": "source_mapping",
+  "claim": "ChooseProduction computes finite-item durations with CvCity::getProductionTurnsLeft(object, 0) before choosing continuation versus weighted selection; continuation copies the candidate and does not use a separate optimistic duration formula. A city production tick can reconsider/continue an item, complete it, reset stored unit production, then choose the same unit type again for a new instance. Different same-turn estimates therefore do not by themselves establish different selection-path formulas or prove any historical completion.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "Task 2U D5 audit, rechecked in scratch/task-2u-vp548: CvGameCoreDLL_Expansion2/CvCityStrategyAI.cpp, ChooseProduction candidate enumeration and continuation branches; CvGameCoreDLL_Expansion2/CvCity.cpp, getProductionTurnsLeft overloads, doProduction, popOrder and produce(UnitTypes). Candidate duration precedes selection; successful unit completion resets stored production and an empty queue can invoke AI_chooseProduction again. Existing docs/audits/ai/production/city-selection.md describes inertia and weighted choice but omits this shared duration/within-tick distinction. No historical runtime sequence is certified by this source finding."
+    }
+  ],
+  "candidate_destination": "docs/audits/ai/production/city-selection.md",
+  "review": {
+    "state": "DUPLICATE",
+    "reviewed_at": "2026-10-31T21:18:02Z",
+    "note": "Already preserved by the canonical docs/audits/ai/city-production.md sections 7 (native duration), 10 (continuation), and 12 (completion and same-turn queue lifecycle), routed through INDEX.md. Those sections explicitly separate the shared preselection estimate from selection mode and retain the historical-attribution caveat. The former city-selection.md path redirects there. No new owner or duplicated mechanic prose is needed; existing source qualification remains VP 5.4.8 7307aefdf985a4f401a7996a896283557b896e2b."
+  }
+}

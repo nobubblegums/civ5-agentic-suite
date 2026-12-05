@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "vp_version": "5.4.8",
+  "vp_commit": "7307aefdf985a4f401a7996a896283557b896e2b",
+  "roots": {
+    "vp": "~/civ5/baseline/vox-populi/5.4.8",
+    "game": "~/civ5/game/Sid Meier's Civilization V",
+    "sdk": "~/civ5/game/Sid Meier's Civilization V SDK",
+    "deorum": "~/civ5/external/tooling/vox-deorum",
+    "linux_mcp": "~/civ5/external/tooling/civ-v-linux-mcp",
+    "civ5_mcp": "~/civ5/external/tooling/civ5-mcp",
+    "vern": "~/civ5/external/tooling/Verns-Civ5-VP-Toolkit",
+    "universal": "~/civ5/external/tooling/universal-modder",
+    "automation": "~/civ5/external/tooling/civ5-automation",
+    "relay": "~/civ5/projects/vp-test-relay",
+    "guide": "~/.codex/vp_references/VP_Modding_Guide.txt",
+    "gameplay_db": "~/.codex/vp_references/Civ5DebugDatabase.db",
+    "localization_db": "~/.codex/vp_references/Localization-Merged.db",
+    "crash_artifacts": "~/civ5/dirty-wip/crashlogs",
+    "ige": "~/civ5/external/mods/InGame Editor+ (v 46)"
+  },
+  "vp_mod_ids": {
+    "cp": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+    "vp": "8411a7a8-dad3-4622-a18e-fcc18324c799"
+  }
+}

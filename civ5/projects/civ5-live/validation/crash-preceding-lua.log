@@ -1,0 +1,44 @@
+[618232.968] LoadScreen: @@HJ@@true
+[618233.015] LoadScreen: @@HJ@@true
+[618233.046] InGame: @@HJ@@{"player":{"turn_active":true,"alive":true,"gold":0,"id":0,"human":true,"cities":0,"gold_times100":0},"vp_gold_api":true,"turn":0,"pause_player":-1,"active_player":0,"ready":true}
+[618285.656] PlotHelpManager: GameInfo.Improvements[-1] is undefined
+[618391.515] GameMenu: @@HJ@@true
+[618391.562] GameMenu: @@HJ@@{"requested":true}
+[618391.687] InGame: Shutting down InGame.lua
+[618392.968] EUI_context: Shutdown	LuaContext: 224D8170
+[618393.218] VP_LUAAPI: ################################################################################
+[618393.218] VP_LUAAPI: (Re-)Loading api context!
+[618393.234] ToolTips: <-Switching context! ContextPtr:	LuaContext: 0CCA6FE8
+[618393.234] ToolTips: Releasing previous api context! ContextPtr:	LuaContext: 22301650
+[618393.234] File Error: VPUI_loader.lua
+[618393.250] Runtime Error: Error loading VPUI_loader.lua.
+[618393.250] VP_LUAAPI: New api context created! ContextPtr:	LuaContext: 22301650
+[618393.250] VP_LUAAPI: ################################################################################
+[618393.343] LoadMenu: This is the modded InfoTooltipInclude from Community Patch
+[618393.359] LoadMenu: VPUI - Populating VP core library
+[618393.359] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...
+[618393.468] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch
+[618393.468] SelectCivilization: VPUI - Populating VP core library
+[618393.468] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...
+[618393.843] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch
+[618393.859] GameSetupScreen: VPUI - Populating VP core library
+[618393.859] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...
+[618394.000] InstalledPanel: Refreshing Mods
+[618394.000] InstalledPanel: GetModBrowserListings()
+[618394.015] InstalledPanel: Refreshing Mods
+[618394.015] InstalledPanel: GetModBrowserListings()
+[618394.046] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch
+[618394.062] SelectCivilization: VPUI - Populating VP core library
+[618394.062] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...
+[618394.171] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch
+[618394.171] GameSetupScreen: VPUI - Populating VP core library
+[618394.171] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...
+[618394.218] SelectCivilization: This is the modded InfoTooltipInclude from Community Patch
+[618394.218] SelectCivilization: VPUI - Populating VP core library
+[618394.218] SelectCivilization: GameInfoTypes doesn't exist in this context. Creating the table...
+[618394.328] GameSetupScreen: This is the modded InfoTooltipInclude from Community Patch
+[618394.328] GameSetupScreen: VPUI - Populating VP core library
+[618394.328] GameSetupScreen: GameInfoTypes doesn't exist in this context. Creating the table...
+[618394.406] LoadMenu: This is the modded InfoTooltipInclude from Community Patch
+[618394.406] LoadMenu: VPUI - Populating VP core library
+[618394.406] LoadMenu: GameInfoTypes doesn't exist in this context. Creating the table...

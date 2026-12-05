@@ -1,0 +1,11 @@
+{
+  "batch_complete": true,
+  "references_propagated": true,
+  "promotion_acquired": true,
+  "paper_accounting": true,
+  "unit_lineage": true,
+  "original_warrior_unpromoted": true,
+  "turn_unchanged": true,
+  "log_not_reset": true,
+  "incremental_log_no_error_markers": true
+}

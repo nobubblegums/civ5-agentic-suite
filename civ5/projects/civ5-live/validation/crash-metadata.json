@@ -1,0 +1,157 @@
+{
+  "artifact": "~/work/vp/crashlogs/CvMiniDump_20261025_041014_5.4.8-0-g3dc5bea6e_Release.dmp",
+  "bytes": 1543101,
+  "signature": "MDMP",
+  "format_version": "0xa0f4a793",
+  "timestamp_utc": "2026-10-25T03:10:18+00:00",
+  "flags": "0x221124",
+  "streams": {
+    "3": {
+      "bytes": 2644,
+      "rva": "0x72c"
+    },
+    "17": {
+      "bytes": 3532,
+      "rva": "0x1180"
+    },
+    "4": {
+      "bytes": 15988,
+      "rva": "0x1f4c"
+    },
+    "14": {
+      "bytes": 1548,
+      "rva": "0x5dc0"
+    },
+    "5": {
+      "bytes": 2996,
+      "rva": "0x1c007"
+    },
+    "6": {
+      "bytes": 168,
+      "rva": "0x684"
+    },
+    "7": {
+      "bytes": 56,
+      "rva": "0xf8"
+    },
+    "15": {
+      "bytes": 1364,
+      "rva": "0x130"
+    },
+    "12": {
+      "bytes": 63296,
+      "rva": "0x16947d"
+    },
+    "21": {
+      "bytes": 524,
+      "rva": "0x63cc"
+    },
+    "22": {
+      "bytes": 152,
+      "rva": "0x65d8"
+    },
+    "24": {
+      "bytes": 28,
+      "rva": "0x6670"
+    },
+    "10": {
+      "bytes": 243,
+      "rva": "0x1bf14"
+    },
+    "0": {
+      "bytes": 0,
+      "rva": "0x0"
+    }
+  },
+  "module_count": 148,
+  "relevant_modules": [
+    {
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\CivilizationV_DX11.exe",
+      "base": "0xc40000",
+      "size": 106008576,
+      "timestamp_utc": "2014-11-19T17:17:28+00:00",
+      "file_version": "1.0.3.279",
+      "pdb": {
+        "age": 1,
+        "name": "c:\\BuildAgent\\work\\66e2ae1702439a00\\branches\\Civ5Expansion2\\Civ5\\Game\\Civ5Win32Final Release Steam CEG D3D11.pdb"
+      }
+    },
+    {
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\CvGameDatabaseWin32Final Release.dll",
+      "base": "0x717f0000",
+      "size": 6438912,
+      "timestamp_utc": "2014-11-19T16:05:05+00:00",
+      "file_version": "0.0.0.0",
+      "pdb": {
+        "age": 1,
+        "name": "C:\\BuildAgent\\work\\66e2ae1702439a00\\branches\\Civ5Expansion2\\Civ5\\Game\\CvGameDatabaseWin32Final Release.pdb"
+      }
+    },
+    {
+      "name": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\lua51_Win32.dll",
+      "base": "0x72c30000",
+      "size": 163840,
+      "timestamp_utc": "2013-03-19T15:40:34+00:00",
+      "file_version": "0.0.0.0",
+      "pdb": {
+        "age": 11,
+        "name": "d:\\Firaxis\\Civ5Expansion2\\SDKs\\Lua\\5.1\\lib\\Win32\\lua51_Win32.pdb"
+      }
+    },
+    {
+      "name": "C:\\Users\\<LOCAL_USER>\\Documents\\My Games\\Sid Meier's Civilization 5\\MODS\\(1) Community Patch\\CvGameCore_Expansion2.dll",
+      "base": "0x7b930000",
+      "size": 20340736,
+      "timestamp_utc": "2026-10-16T10:46:25+00:00",
+      "file_version": "0.0.0.0",
+      "pdb": {
+        "age": 1,
+        "name": "C:\\Users\\Justus\\source\\repos\\Community-Patch-DLL\\clang-output\\Release\\CvGameCore_Expansion2.pdb"
+      }
+    }
+  ],
+  "exception": {
+    "thread_id": 18484,
+    "code": "0xc0000005",
+    "address": "0x7183a2ea",
+    "parameters": [
+      "0x0",
+      "0x294ddabe"
+    ],
+    "module": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Sid Meier's Civilization V\\CvGameDatabaseWin32Final Release.dll",
+    "module_rva": "0x4a2ea",
+    "x86_registers": {
+      "edi": "0x294ddabc",
+      "esi": "0xd6a69b0",
+      "ebx": "0x294dd8c7",
+      "edx": "0xa70020",
+      "ecx": "0x0",
+      "eax": "0x1",
+      "ebp": "0x25a819b8",
+      "eip": "0x7183a2ea",
+      "esp": "0xbed7f4"
+    }
+  },
+  "process": {
+    "size": 1364,
+    "flags": "0x3f7",
+    "pid": 17876,
+    "process_created_utc": "2026-10-25T02:58:17+00:00",
+    "process_uptime_seconds": 721,
+    "user_seconds": 995,
+    "kernel_seconds": 135
+  },
+  "fault_instruction_bytes": "807f0200895c24207406894c241ceb078b45288944241c8b",
+  "memory_info_stream_present": false,
+  "comment": "Version: Release-5.4.8-0-g3dc5bea6e Clean\nDLL: Community Patch v151 (PNM v51+) (v151)\nBuild: Oct 16 2026 12:43:03\nConfiguration: Release\nArchitecture: Win32 (x86)\nOS: Windows 6.2 (Build 9200) SP0.0\ndbghelp.dll: C:\\WINDOWS\\system32\\dbghelp.dll",
+  "system": {
+    "processor_architecture": 0,
+    "processors": 20,
+    "os_version": [
+      10,
+      0,
+      26200
+    ]
+  },
+  "fault_disassembly": "\n/tmp/civ5-fault-20261025.bin:     file format binary\n\n\nDisassembly of section .data:\n\n7183a2ea <.data>:\n7183a2ea:\t80 7f 02 00          \tcmp    BYTE PTR [edi+0x2],0x0\n7183a2ee:\t89 5c 24 20          \tmov    DWORD PTR [esp+0x20],ebx\n7183a2f2:\t74 06                \tje     0x7183a2fa\n7183a2f4:\t89 4c 24 1c          \tmov    DWORD PTR [esp+0x1c],ecx\n7183a2f8:\teb 07                \tjmp    0x7183a301\n7183a2fa:\t8b 45 28             \tmov    eax,DWORD PTR [ebp+0x28]\n7183a2fd:\t89 44 24 1c          \tmov    DWORD PTR [esp+0x1c],eax\n7183a301:\t8b                   \t.byte 0x8b\n"
+}

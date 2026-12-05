@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-26",
+  "task": "Focused runtime-first skill and unit.actions cleanup",
+  "scope": {
+    "skills_changed": [
+      "~/.codex/skills/vp-live-test/SKILL.md",
+      "~/.codex/skills/civ5-runtime-control/SKILL.md",
+      "~/.codex/skills/civ5-lua-research/SKILL.md"
+    ],
+    "helper_files_changed": [
+      "live/lua/unit-actions.lua",
+      "live/recipes.json",
+      "live/README.md",
+      "live/tests/test_operator.py"
+    ],
+    "root_agents_and_references_unchanged": true,
+    "changed_recipe_ids": [
+      "unit.actions",
+      "research.available",
+      "city.constructible",
+      "city.trainable",
+      "ui.selection",
+      "city.open"
+    ],
+    "vp_game_transport_changes": false,
+    "commit": false
+  },
+  "validation": {
+    "unit_tests": {
+      "passed": 40,
+      "framework": "unittest"
+    },
+    "catalog": {
+      "status": "STATIC_VALIDATED",
+      "recipes": 74,
+      "lua_templates": 64
+    },
+    "skills": {
+      "vp-live-test": "passed",
+      "civ5-runtime-control": "passed",
+      "civ5-lua-research": "passed"
+    },
+    "lua51_compilation": "NOT_TESTED: no Lua executable/library/compiler installed",
+    "static_invariants": {
+      "engine_ui_call_names_and_arguments_unchanged": true,
+      "visibility_filter_and_pagination_unchanged": true,
+      "selection_guard_predicates_unchanged": true,
+      "full_type_names_preserved": true,
+      "maximum_rendered_body_bytes": 1459
+    }
+  },
+  "runtime_smoke": {
+    "status": "NOT_TESTED",
+    "reason": "Existing authenticated relay health query returned RELAY_UNREACHABLE outside the sandbox; no game or relay was started/reconfigured. No gameplay acceptance rerun.",
+    "prior_evidence": [
+      "validation/operator-runtime.json",
+      "validation/operator-fresh.json"
+    ],
+    "note": "Earlier native-query agreement remains historical runtime evidence. Current response shape, unchanged selection/baseline and pagination were not freshly verified against Civ V."
+  },
+  "response_change": {
+    "old": "Every item returned complete scalar GameInfoActions metadata by default.",
+    "default_keys": [
+      "id",
+      "type",
+      "subtype",
+      "visible",
+      "displayed",
+      "handleable",
+      "confirm_command",
+      "identifiers",
+      "follow_up"
+    ],
+    "identifier_keys": [
+      "MissionType",
+      "MissionData",
+      "CommandType",
+      "CommandData",
+      "InterfaceModeType",
+      "AutomateType"
+    ],
+    "identifiers": "Only applicable nonnegative values are included. Negative sentinels omitted.",
+    "detailed": "--param detailed=true adds the former complete scalar metadata object.",
+    "context_keys_unchanged": [
+      "schema",
+      "turn",
+      "player",
+      "unit",
+      "scope",
+      "items",
+      "more",
+      "next_after"
+    ]
+  },
+  "remaining_gaps": [
+    "Current-selection-only action enumeration; group selection can affect legality.",
+    "Follow-up hints are partial; no generic target enumeration or action dispatcher.",
+    "Compact response needs a fresh read-only live smoke test when the relay becomes reachable."
+  ]
+}

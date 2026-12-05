@@ -1,0 +1,4 @@
+[618110.031] no such column: Type
+[618110.031] In Query - select * from Natural_Wonder_Placement where Type = ? LIMIT 1
+[618395.109] columns StrategicViewType, TileType are not unique
+[618395.109] While executing - 'INSERT INTO ArtDefine_StrategicView(StrategicViewType, TileType, Asset) VALUES(?,?,?)'

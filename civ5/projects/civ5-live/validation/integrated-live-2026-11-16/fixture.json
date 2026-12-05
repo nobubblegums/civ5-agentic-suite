@@ -1,0 +1,76 @@
+{
+  "success": true,
+  "phase": "execution",
+  "completed": [
+    {
+      "index": 1,
+      "recipe": "scenario.plot.inspect",
+      "params": {
+        "x": 54,
+        "y": 30
+      },
+      "result": {
+        "resource": -1,
+        "plot_type": 3,
+        "owner": -1,
+        "y": 30,
+        "x": 54,
+        "route": -1,
+        "improvement": -1,
+        "quantity": 0,
+        "feature": -1,
+        "terrain": 5
+      }
+    },
+    {
+      "index": 2,
+      "recipe": "scenario.unit.inspect",
+      "params": {
+        "player": 0,
+        "unit": 1002,
+        "promotions": true
+      },
+      "result": {
+        "promotions": {
+          "PROMOTION_BRUTE_FORCE": true
+        },
+        "unit": 1002,
+        "level": 1,
+        "xp100": 0,
+        "damage": 0,
+        "type": "UNIT_WARRIOR",
+        "ready": false,
+        "owner": 0,
+        "out_of_attacks": false,
+        "turn": 0,
+        "y": 30,
+        "x": 52,
+        "promotion": false,
+        "unit_type": 83,
+        "moves": 120,
+        "move_denominator": 60,
+        "player": 0,
+        "max_moves": 120
+      }
+    },
+    {
+      "index": 3,
+      "recipe": "scenario.player.resource.inspect",
+      "params": {
+        "player": 0,
+        "resource": "RESOURCE_PAPER"
+      },
+      "result": {
+        "player": 0,
+        "resource": "RESOURCE_PAPER",
+        "available": 0,
+        "used": 0,
+        "total": 0,
+        "resource_id": 56,
+        "turn": 0
+      }
+    }
+  ],
+  "failed_step": null,
+  "error": null
+}

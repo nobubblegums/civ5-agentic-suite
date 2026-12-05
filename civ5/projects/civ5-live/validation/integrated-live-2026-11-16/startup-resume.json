@@ -1,0 +1,56 @@
+{
+  "steps": [
+    "frontend.mods-single",
+    "frontend.mods-setup",
+    "frontend.mods-start"
+  ],
+  "snapshot": {
+    "player": {
+      "turn_active": true,
+      "alive": true,
+      "gold": 0,
+      "id": 0,
+      "human": true,
+      "cities": 0,
+      "gold_times100": 0
+    },
+    "vp_gold_api": true,
+    "turn": 0,
+    "pause_player": -1,
+    "active_player": 0,
+    "ready": true,
+    "load_gate_completed": true
+  },
+  "contexts": [
+    {
+      "recipe": "frontend.active-mods",
+      "state_id": 84,
+      "status": "acknowledged"
+    },
+    {
+      "recipe": "frontend.mods-single",
+      "state_id": 84,
+      "status": "acknowledged"
+    },
+    {
+      "recipe": "frontend.mods-setup",
+      "state_id": 82,
+      "status": "acknowledged"
+    },
+    {
+      "recipe": "frontend.mods-start",
+      "state_id": 72,
+      "status": "acknowledged"
+    },
+    {
+      "recipe": "frontend.complete-load",
+      "state_id": 99,
+      "status": "acknowledged"
+    },
+    {
+      "recipe": "frontend.complete-load",
+      "state_id": 99,
+      "status": "acknowledged"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "20261115-222505-city-production-continuation-arguments",
+  "profile": "VP 5.4.8 source; corrected call not runtime-tested",
+  "category": "api_contract",
+  "claim": "City:CanContinueProduction(orderType, data1, data2, save) tests the explicitly supplied OrderData; it does not inspect the city's current queue when called with no arguments. The Lua wrapper converts its argument slots directly, so an empty call yields default numeric fields rather than the current order. For a building-order query, pass ORDER_CONSTRUCT, the observed building ID, its order data2 and save flag. A false result from the zero-argument call is not evidence that the queued building cannot continue.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE: ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/Lua/CvLuaCity.cpp, CvLuaCity::lCanContinueProduction reads orderType/data1/data2/save from Lua argument slots. CvCity.cpp, CvCity::canContinueProduction dispatches to canTrain/canConstruct/canCreate/canMaintain with continuation=true based on that supplied order."
+    },
+    {
+      "kind": "runtime",
+      "summary": "Historical misuse, not validation of the corrected call: the retained EnvoyRework production-blocker investigation called c:CanContinueProduction() without order arguments and reported false as an unexplained continuation result. This interpretation was corrected in ~/civ5/docs/handoffs/2026-11-15-envoy-rework-live-testing.md; no new game query was performed."
+    }
+  ],
+  "candidate_destination": "~/civ5/projects/civ5-live/recipes.json",
+  "review": {
+    "state": "PROMOTED",
+    "note": "Verified against pinned VP 5.4.8 bindings/registration and relevant native implementation. Promoted as a source-only reference with research-only dispatch and NOT_TESTED runtime status. No live probe or movement/production action was performed. The historical empty-call result is retained only as evidence of misuse.",
+    "promoted_destination": "~/civ5/projects/civ5-live/recipes.json (production.can-continue)",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

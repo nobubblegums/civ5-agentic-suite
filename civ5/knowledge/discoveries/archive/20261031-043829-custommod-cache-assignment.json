@@ -1,0 +1,20 @@
+{
+  "id": "20261031-043829-custommod-cache-assignment",
+  "profile": "VP 5.4.8",
+  "category": "failure_mode",
+  "claim": "A database CustomModOptions row and MOD_OPT_DECL/MOD_* accessor do not populate the cached option bit by themselves. Add the matching MOD_OPT_CACHE assignment in CustomMods::getOption during option loading; a CustomMod log showing the database value is not proof that the cached gameplay macro has that value.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "Task 2U-D1 worktree: CustomMods.cpp logs and stores database values in m_options, then explicitly invokes MOD_OPT_CACHE per option; CustomMods.h defines the cached bit, cache assignment and accessor. The Task 2U option initially lacked its assignment; the correction is source-verified but has not been runtime tested. Existing docs/audits/architecture/optional-features.md already describes the lifecycle."
+    }
+  ],
+  "candidate_destination": "~/.codex/skills/vp-upstream-change/SKILL.md",
+  "review": {
+    "state": "PROMOTED",
+    "reviewed_at": "2026-10-31T21:18:02Z",
+    "note": "VERIFIED_IN_SOURCE at VP 5.4.8 7307aefdf985a4f401a7996a896283557b896e2b: getOption initialization logs/stores the map before explicit cache assignments; MOD_OPT_DECL only declares the bit/accessor, and MOD_OPT_CACHE assigns it from map value == 1. Extended the existing generic database-loading owner with the log-versus-accessor distinction and exact initialization site; linked from optional-features/INDEX and added a bounded upstream implementation check. Task 2U wiring also inspected. Documentation links, whitespace and skill validator pass. No native missing-assignment reproduction or runtime claim.",
+    "promoted_destination": "~/civ5/docs/audits/architecture/database-loading.md#vp-548-cached-custommod-option-contract; ~/.codex/skills/vp-upstream-change/SKILL.md"
+  }
+}

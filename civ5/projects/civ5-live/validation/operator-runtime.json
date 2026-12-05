@@ -1,0 +1,5976 @@
+{
+  "date": "2026-10-25",
+  "observations": [
+    {
+      "recipe": "identity",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          }
+        ]
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.041,
+      "result": {
+        "player": {
+          "turn_active": true,
+          "alive": true,
+          "gold": 0,
+          "id": 0,
+          "human": true,
+          "cities": 0,
+          "gold_times100": 0
+        },
+        "vp_gold_api": true,
+        "turn": 0,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "operation": "states",
+      "layer": "runtime query",
+      "result": {
+        "backend": "firetuner",
+        "connected": true,
+        "session_ready": true,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 97,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 99,
+            "name": "LoadScreen"
+          },
+          {
+            "id": 100,
+            "name": "EUI_context"
+          },
+          {
+            "id": 101,
+            "name": "VPUI_common"
+          },
+          {
+            "id": 102,
+            "name": "CivilopediaScreen"
+          },
+          {
+            "id": 103,
+            "name": "YieldIconManager"
+          },
+          {
+            "id": 104,
+            "name": "PlotHelpManager"
+          },
+          {
+            "id": 105,
+            "name": "ResourceIconManager"
+          },
+          {
+            "id": 106,
+            "name": "GenericWorldAnchor"
+          },
+          {
+            "id": 107,
+            "name": "UnitFlagManager"
+          },
+          {
+            "id": 108,
+            "name": "CityBannerManager"
+          },
+          {
+            "id": 109,
+            "name": "PathHelpManager"
+          },
+          {
+            "id": 110,
+            "name": "NewTurn"
+          },
+          {
+            "id": 111,
+            "name": "TurnProcessing"
+          },
+          {
+            "id": 112,
+            "name": "PlotHelpText"
+          },
+          {
+            "id": 113,
+            "name": "MPTurnPanel"
+          },
+          {
+            "id": 114,
+            "name": "MiniMapPanel"
+          },
+          {
+            "id": 115,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 116,
+            "name": "NotificationPanel"
+          },
+          {
+            "id": 117,
+            "name": "ActionInfoPanel"
+          },
+          {
+            "id": 118,
+            "name": "EnemyUnitPanel"
+          },
+          {
+            "id": 119,
+            "name": "UnitPanel"
+          },
+          {
+            "id": 120,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 121,
+            "name": "MPList"
+          },
+          {
+            "id": 122,
+            "name": "UnitMemberOverlay"
+          },
+          {
+            "id": 123,
+            "name": "UnitList"
+          },
+          {
+            "id": 124,
+            "name": "CityList"
+          },
+          {
+            "id": 125,
+            "name": "ResourceList"
+          },
+          {
+            "id": 126,
+            "name": "GPList"
+          },
+          {
+            "id": 127,
+            "name": "TechPopup"
+          },
+          {
+            "id": 128,
+            "name": "TechPanel"
+          },
+          {
+            "id": 129,
+            "name": "InfoCorner"
+          },
+          {
+            "id": 130,
+            "name": "DiploList"
+          },
+          {
+            "id": 131,
+            "name": "SimpleDiploTrade"
+          },
+          {
+            "id": 132,
+            "name": "DiploCorner"
+          },
+          {
+            "id": 133,
+            "name": "TaskList"
+          },
+          {
+            "id": 134,
+            "name": "Advisors"
+          },
+          {
+            "id": 135,
+            "name": "Tutorial"
+          },
+          {
+            "id": 136,
+            "name": "WorldView"
+          },
+          {
+            "id": 137,
+            "name": "CityView"
+          },
+          {
+            "id": 138,
+            "name": "TechTree"
+          },
+          {
+            "id": 139,
+            "name": "ChangeSmtpPassword"
+          },
+          {
+            "id": 140,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 141,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 142,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 143,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 144,
+            "name": "StagingRoom"
+          },
+          {
+            "id": 145,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 146,
+            "name": "GenericPopup"
+          },
+          {
+            "id": 147,
+            "name": "DeclareWarPopup"
+          },
+          {
+            "id": 148,
+            "name": "TextPopup"
+          },
+          {
+            "id": 149,
+            "name": "SocialPolicyPopup"
+          },
+          {
+            "id": 150,
+            "name": "NotificationLogPopup"
+          },
+          {
+            "id": 151,
+            "name": "WhosWinningPopup"
+          },
+          {
+            "id": 152,
+            "name": "NewEraPopup"
+          },
+          {
+            "id": 153,
+            "name": "NaturalWonderPopup"
+          },
+          {
+            "id": 154,
+            "name": "GoodyHutPopup"
+          },
+          {
+            "id": 155,
+            "name": "BarbarianCampPopup"
+          },
+          {
+            "id": 156,
+            "name": "GoldenAgePopup"
+          },
+          {
+            "id": 157,
+            "name": "GreatPersonRewardPopup"
+          },
+          {
+            "id": 158,
+            "name": "CityStateGreetingPopup"
+          },
+          {
+            "id": 159,
+            "name": "CityStateDiploPopup"
+          },
+          {
+            "id": 160,
+            "name": "DiploVotePopup"
+          },
+          {
+            "id": 161,
+            "name": "VoteResultsPopup"
+          },
+          {
+            "id": 162,
+            "name": "TechAwardPopup"
+          },
+          {
+            "id": 163,
+            "name": "WonderPopup"
+          },
+          {
+            "id": 164,
+            "name": "AdvisorInfoPopup"
+          },
+          {
+            "id": 165,
+            "name": "AdvisorCounselPopup"
+          },
+          {
+            "id": 166,
+            "name": "AdvisorModal"
+          },
+          {
+            "id": 167,
+            "name": "EconomicGeneralInfo"
+          },
+          {
+            "id": 168,
+            "name": "HappinessInfo"
+          },
+          {
+            "id": 169,
+            "name": "EconomicOverview"
+          },
+          {
+            "id": 170,
+            "name": "DiploCurrentDeals"
+          },
+          {
+            "id": 171,
+            "name": "DiploRelationships"
+          },
+          {
+            "id": 172,
+            "name": "DiploGlobalRelationships"
+          },
+          {
+            "id": 173,
+            "name": "DiploOverview"
+          },
+          {
+            "id": 174,
+            "name": "MilitaryOverview"
+          },
+          {
+            "id": 175,
+            "name": "Ranking"
+          },
+          {
+            "id": 176,
+            "name": "Demographics"
+          },
+          {
+            "id": 177,
+            "name": "EndGameMenu"
+          },
+          {
+            "id": 178,
+            "name": "Demographics"
+          },
+          {
+            "id": 179,
+            "name": "VictoryProgress"
+          },
+          {
+            "id": 180,
+            "name": "ChooseFreeItem"
+          },
+          {
+            "id": 181,
+            "name": "ChoosePantheonPopup"
+          },
+          {
+            "id": 182,
+            "name": "ChooseReligionPopup"
+          },
+          {
+            "id": 183,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 184,
+            "name": "EspionageOverview"
+          },
+          {
+            "id": 185,
+            "name": "ReligionOverview"
+          },
+          {
+            "id": 186,
+            "name": "ChooseMayaBonus"
+          },
+          {
+            "id": 187,
+            "name": "ChooseFaithGreatPerson"
+          },
+          {
+            "id": 188,
+            "name": "SetUnitName"
+          },
+          {
+            "id": 189,
+            "name": "SetCityName"
+          },
+          {
+            "id": 190,
+            "name": "ProductionPopup"
+          },
+          {
+            "id": 191,
+            "name": "LeagueOverview"
+          },
+          {
+            "id": 192,
+            "name": "ChooseArchaeologyPopup"
+          },
+          {
+            "id": 193,
+            "name": "ChooseIdeologyPopup"
+          },
+          {
+            "id": 194,
+            "name": "ChooseInternationalTradeRoutePopup"
+          },
+          {
+            "id": 195,
+            "name": "CultureOverview"
+          },
+          {
+            "id": 196,
+            "name": "ChooseTradeUnitNewHome"
+          },
+          {
+            "id": 197,
+            "name": "GreatWorkPopup"
+          },
+          {
+            "id": 198,
+            "name": "TradeRouteOverview"
+          },
+          {
+            "id": 199,
+            "name": "LeagueProjectPopup"
+          },
+          {
+            "id": 200,
+            "name": "ChooseGoodyHutReward"
+          },
+          {
+            "id": 201,
+            "name": "ChooseAdmiralNewPort"
+          },
+          {
+            "id": 202,
+            "name": "LeagueSplash"
+          },
+          {
+            "id": 203,
+            "name": "TopPanel"
+          },
+          {
+            "id": 204,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 205,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 206,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 207,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 208,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 209,
+            "name": "GameMenu"
+          },
+          {
+            "id": 210,
+            "name": "ChangePassword"
+          },
+          {
+            "id": 211,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 212,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 213,
+            "name": "PlayerChange"
+          },
+          {
+            "id": 214,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 215,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 216,
+            "name": "DebugMode"
+          },
+          {
+            "id": 217,
+            "name": "GraphicsPanel"
+          },
+          {
+            "id": 218,
+            "name": "TerrainPanel"
+          },
+          {
+            "id": 219,
+            "name": "HexDebugTextPanel"
+          },
+          {
+            "id": 220,
+            "name": "ColorKey"
+          },
+          {
+            "id": 221,
+            "name": "FluidFOW"
+          },
+          {
+            "id": 222,
+            "name": "DebugMenu"
+          },
+          {
+            "id": 223,
+            "name": "NetworkDebug"
+          },
+          {
+            "id": 224,
+            "name": "CameraView"
+          },
+          {
+            "id": 225,
+            "name": "EventChoicePopupCity"
+          },
+          {
+            "id": 226,
+            "name": "CityEventPopup"
+          },
+          {
+            "id": 227,
+            "name": "Destination"
+          },
+          {
+            "id": 228,
+            "name": "EspionageChoicePopup"
+          },
+          {
+            "id": 229,
+            "name": "EventPopup"
+          },
+          {
+            "id": 230,
+            "name": "EventChoicePopup"
+          },
+          {
+            "id": 231,
+            "name": "PlayerEventsInfo"
+          },
+          {
+            "id": 232,
+            "name": "CityEventsInfo"
+          },
+          {
+            "id": 233,
+            "name": "RecentEventsInfo"
+          },
+          {
+            "id": 234,
+            "name": "CityRecentEventsInfo"
+          },
+          {
+            "id": 235,
+            "name": "EventOverview"
+          },
+          {
+            "id": 236,
+            "name": "GlobalCityBombardRange"
+          },
+          {
+            "id": 237,
+            "name": "CBP_IncaFunctions"
+          },
+          {
+            "id": 238,
+            "name": "CorporationsOverview"
+          },
+          {
+            "id": 239,
+            "name": "GlobalArchaeologistDigSites"
+          },
+          {
+            "id": 240,
+            "name": "OverlayAntiquities_MiniMapOverlayHook"
+          },
+          {
+            "id": 241,
+            "name": "OverlayAntiquities"
+          },
+          {
+            "id": 242,
+            "name": "RandomVCPopup"
+          },
+          {
+            "id": 243,
+            "name": "VassalageOverview"
+          },
+          {
+            "id": 244,
+            "name": "InGame"
+          },
+          {
+            "id": 245,
+            "name": "DiscussLeader"
+          },
+          {
+            "id": 246,
+            "name": "DiscussionDialog"
+          },
+          {
+            "id": 247,
+            "name": "DiploTrade"
+          },
+          {
+            "id": 248,
+            "name": "LeaderHeadRoot"
+          }
+        ],
+        "default_state": {
+          "name": "InGame",
+          "available": true,
+          "count": 1,
+          "ambiguous": false,
+          "state_id": 244
+        },
+        "last_error": null
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.043,
+      "result": {
+        "items": [
+          {
+            "type_id": 0,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1001,
+            "owner": 0,
+            "strength": 0,
+            "y": 34,
+            "x": 23,
+            "type": "UNIT_SETTLER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.062,
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "MISSION_FOUND",
+            "handleable": true,
+            "subtype": 7,
+            "id": 244,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 244,
+              "HotKey": "B",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_MISSION_BUILD_CITY",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 14,
+              "OriginalIndex": 21,
+              "OrderPriority": 199,
+              "isPromotion": false,
+              "Type": "MISSION_FOUND",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 21,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_BUILD_CITY_DISABLED_HELP",
+              "Help": "TXT_KEY_MISSION_BUILD_CITY_HELP",
+              "ID": 244
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "handleable": true,
+            "subtype": 0,
+            "id": 278,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 278,
+              "HotKey": "M",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_MOVE_TO",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 25,
+              "OriginalIndex": 3,
+              "OrderPriority": 197,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_MOVE_TO",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 3,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_INTERFACEMODE_MOVE_TO_HELP",
+              "ID": 278
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 285,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 285,
+              "HotKey": "Space Key",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 73,
+              "TextKey": "TXT_KEY_MISSION_SKIP",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 57,
+              "OriginalIndex": 4,
+              "OrderPriority": 196,
+              "isPromotion": false,
+              "Type": "MISSION_SKIP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 4,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SKIP_HELP",
+              "ID": 285
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SLEEP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 333,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 333,
+              "HotKey": "F",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 85,
+              "TextKey": "TXT_KEY_MISSION_SLEEP",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 18,
+              "OriginalIndex": 5,
+              "OrderPriority": 150,
+              "isPromotion": false,
+              "Type": "MISSION_SLEEP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 5,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SLEEP_HELP",
+              "ID": 333
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "handleable": true,
+            "subtype": 1,
+            "id": 629,
+            "displayed": true,
+            "follow_up": "confirmation",
+            "metadata": {
+              "ActionInfoIndex": 629,
+              "HotKey": "Delete",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_COMMAND_DELETE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 108,
+              "OriginalIndex": 7,
+              "OrderPriority": -1,
+              "isPromotion": false,
+              "Type": "COMMAND_DELETE",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 1,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 7,
+              "ConfirmCommand": true,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_COMMAND_DELETE_HELP",
+              "ID": 629
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1001,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.05,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "unit": 1002
+      },
+      "error": "LUA_EXECUTION_ERROR",
+      "message": "ERR:"
+    },
+    {
+      "recipe": "identity",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.049,
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          }
+        ]
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.036,
+      "result": {
+        "player": {
+          "turn_active": true,
+          "alive": true,
+          "gold": 0,
+          "id": 0,
+          "human": true,
+          "cities": 0,
+          "gold_times100": 0
+        },
+        "vp_gold_api": true,
+        "turn": 0,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "operation": "states",
+      "layer": "runtime query",
+      "result": {
+        "backend": "firetuner",
+        "connected": true,
+        "session_ready": true,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 97,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 99,
+            "name": "LoadScreen"
+          },
+          {
+            "id": 100,
+            "name": "EUI_context"
+          },
+          {
+            "id": 101,
+            "name": "VPUI_common"
+          },
+          {
+            "id": 102,
+            "name": "CivilopediaScreen"
+          },
+          {
+            "id": 103,
+            "name": "YieldIconManager"
+          },
+          {
+            "id": 104,
+            "name": "PlotHelpManager"
+          },
+          {
+            "id": 105,
+            "name": "ResourceIconManager"
+          },
+          {
+            "id": 106,
+            "name": "GenericWorldAnchor"
+          },
+          {
+            "id": 107,
+            "name": "UnitFlagManager"
+          },
+          {
+            "id": 108,
+            "name": "CityBannerManager"
+          },
+          {
+            "id": 109,
+            "name": "PathHelpManager"
+          },
+          {
+            "id": 110,
+            "name": "NewTurn"
+          },
+          {
+            "id": 111,
+            "name": "TurnProcessing"
+          },
+          {
+            "id": 112,
+            "name": "PlotHelpText"
+          },
+          {
+            "id": 113,
+            "name": "MPTurnPanel"
+          },
+          {
+            "id": 114,
+            "name": "MiniMapPanel"
+          },
+          {
+            "id": 115,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 116,
+            "name": "NotificationPanel"
+          },
+          {
+            "id": 117,
+            "name": "ActionInfoPanel"
+          },
+          {
+            "id": 118,
+            "name": "EnemyUnitPanel"
+          },
+          {
+            "id": 119,
+            "name": "UnitPanel"
+          },
+          {
+            "id": 120,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 121,
+            "name": "MPList"
+          },
+          {
+            "id": 122,
+            "name": "UnitMemberOverlay"
+          },
+          {
+            "id": 123,
+            "name": "UnitList"
+          },
+          {
+            "id": 124,
+            "name": "CityList"
+          },
+          {
+            "id": 125,
+            "name": "ResourceList"
+          },
+          {
+            "id": 126,
+            "name": "GPList"
+          },
+          {
+            "id": 127,
+            "name": "TechPopup"
+          },
+          {
+            "id": 128,
+            "name": "TechPanel"
+          },
+          {
+            "id": 129,
+            "name": "InfoCorner"
+          },
+          {
+            "id": 130,
+            "name": "DiploList"
+          },
+          {
+            "id": 131,
+            "name": "SimpleDiploTrade"
+          },
+          {
+            "id": 132,
+            "name": "DiploCorner"
+          },
+          {
+            "id": 133,
+            "name": "TaskList"
+          },
+          {
+            "id": 134,
+            "name": "Advisors"
+          },
+          {
+            "id": 135,
+            "name": "Tutorial"
+          },
+          {
+            "id": 136,
+            "name": "WorldView"
+          },
+          {
+            "id": 137,
+            "name": "CityView"
+          },
+          {
+            "id": 138,
+            "name": "TechTree"
+          },
+          {
+            "id": 139,
+            "name": "ChangeSmtpPassword"
+          },
+          {
+            "id": 140,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 141,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 142,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 143,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 144,
+            "name": "StagingRoom"
+          },
+          {
+            "id": 145,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 146,
+            "name": "GenericPopup"
+          },
+          {
+            "id": 147,
+            "name": "DeclareWarPopup"
+          },
+          {
+            "id": 148,
+            "name": "TextPopup"
+          },
+          {
+            "id": 149,
+            "name": "SocialPolicyPopup"
+          },
+          {
+            "id": 150,
+            "name": "NotificationLogPopup"
+          },
+          {
+            "id": 151,
+            "name": "WhosWinningPopup"
+          },
+          {
+            "id": 152,
+            "name": "NewEraPopup"
+          },
+          {
+            "id": 153,
+            "name": "NaturalWonderPopup"
+          },
+          {
+            "id": 154,
+            "name": "GoodyHutPopup"
+          },
+          {
+            "id": 155,
+            "name": "BarbarianCampPopup"
+          },
+          {
+            "id": 156,
+            "name": "GoldenAgePopup"
+          },
+          {
+            "id": 157,
+            "name": "GreatPersonRewardPopup"
+          },
+          {
+            "id": 158,
+            "name": "CityStateGreetingPopup"
+          },
+          {
+            "id": 159,
+            "name": "CityStateDiploPopup"
+          },
+          {
+            "id": 160,
+            "name": "DiploVotePopup"
+          },
+          {
+            "id": 161,
+            "name": "VoteResultsPopup"
+          },
+          {
+            "id": 162,
+            "name": "TechAwardPopup"
+          },
+          {
+            "id": 163,
+            "name": "WonderPopup"
+          },
+          {
+            "id": 164,
+            "name": "AdvisorInfoPopup"
+          },
+          {
+            "id": 165,
+            "name": "AdvisorCounselPopup"
+          },
+          {
+            "id": 166,
+            "name": "AdvisorModal"
+          },
+          {
+            "id": 167,
+            "name": "EconomicGeneralInfo"
+          },
+          {
+            "id": 168,
+            "name": "HappinessInfo"
+          },
+          {
+            "id": 169,
+            "name": "EconomicOverview"
+          },
+          {
+            "id": 170,
+            "name": "DiploCurrentDeals"
+          },
+          {
+            "id": 171,
+            "name": "DiploRelationships"
+          },
+          {
+            "id": 172,
+            "name": "DiploGlobalRelationships"
+          },
+          {
+            "id": 173,
+            "name": "DiploOverview"
+          },
+          {
+            "id": 174,
+            "name": "MilitaryOverview"
+          },
+          {
+            "id": 175,
+            "name": "Ranking"
+          },
+          {
+            "id": 176,
+            "name": "Demographics"
+          },
+          {
+            "id": 177,
+            "name": "EndGameMenu"
+          },
+          {
+            "id": 178,
+            "name": "Demographics"
+          },
+          {
+            "id": 179,
+            "name": "VictoryProgress"
+          },
+          {
+            "id": 180,
+            "name": "ChooseFreeItem"
+          },
+          {
+            "id": 181,
+            "name": "ChoosePantheonPopup"
+          },
+          {
+            "id": 182,
+            "name": "ChooseReligionPopup"
+          },
+          {
+            "id": 183,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 184,
+            "name": "EspionageOverview"
+          },
+          {
+            "id": 185,
+            "name": "ReligionOverview"
+          },
+          {
+            "id": 186,
+            "name": "ChooseMayaBonus"
+          },
+          {
+            "id": 187,
+            "name": "ChooseFaithGreatPerson"
+          },
+          {
+            "id": 188,
+            "name": "SetUnitName"
+          },
+          {
+            "id": 189,
+            "name": "SetCityName"
+          },
+          {
+            "id": 190,
+            "name": "ProductionPopup"
+          },
+          {
+            "id": 191,
+            "name": "LeagueOverview"
+          },
+          {
+            "id": 192,
+            "name": "ChooseArchaeologyPopup"
+          },
+          {
+            "id": 193,
+            "name": "ChooseIdeologyPopup"
+          },
+          {
+            "id": 194,
+            "name": "ChooseInternationalTradeRoutePopup"
+          },
+          {
+            "id": 195,
+            "name": "CultureOverview"
+          },
+          {
+            "id": 196,
+            "name": "ChooseTradeUnitNewHome"
+          },
+          {
+            "id": 197,
+            "name": "GreatWorkPopup"
+          },
+          {
+            "id": 198,
+            "name": "TradeRouteOverview"
+          },
+          {
+            "id": 199,
+            "name": "LeagueProjectPopup"
+          },
+          {
+            "id": 200,
+            "name": "ChooseGoodyHutReward"
+          },
+          {
+            "id": 201,
+            "name": "ChooseAdmiralNewPort"
+          },
+          {
+            "id": 202,
+            "name": "LeagueSplash"
+          },
+          {
+            "id": 203,
+            "name": "TopPanel"
+          },
+          {
+            "id": 204,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 205,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 206,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 207,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 208,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 209,
+            "name": "GameMenu"
+          },
+          {
+            "id": 210,
+            "name": "ChangePassword"
+          },
+          {
+            "id": 211,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 212,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 213,
+            "name": "PlayerChange"
+          },
+          {
+            "id": 214,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 215,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 216,
+            "name": "DebugMode"
+          },
+          {
+            "id": 217,
+            "name": "GraphicsPanel"
+          },
+          {
+            "id": 218,
+            "name": "TerrainPanel"
+          },
+          {
+            "id": 219,
+            "name": "HexDebugTextPanel"
+          },
+          {
+            "id": 220,
+            "name": "ColorKey"
+          },
+          {
+            "id": 221,
+            "name": "FluidFOW"
+          },
+          {
+            "id": 222,
+            "name": "DebugMenu"
+          },
+          {
+            "id": 223,
+            "name": "NetworkDebug"
+          },
+          {
+            "id": 224,
+            "name": "CameraView"
+          },
+          {
+            "id": 225,
+            "name": "EventChoicePopupCity"
+          },
+          {
+            "id": 226,
+            "name": "CityEventPopup"
+          },
+          {
+            "id": 227,
+            "name": "Destination"
+          },
+          {
+            "id": 228,
+            "name": "EspionageChoicePopup"
+          },
+          {
+            "id": 229,
+            "name": "EventPopup"
+          },
+          {
+            "id": 230,
+            "name": "EventChoicePopup"
+          },
+          {
+            "id": 231,
+            "name": "PlayerEventsInfo"
+          },
+          {
+            "id": 232,
+            "name": "CityEventsInfo"
+          },
+          {
+            "id": 233,
+            "name": "RecentEventsInfo"
+          },
+          {
+            "id": 234,
+            "name": "CityRecentEventsInfo"
+          },
+          {
+            "id": 235,
+            "name": "EventOverview"
+          },
+          {
+            "id": 236,
+            "name": "GlobalCityBombardRange"
+          },
+          {
+            "id": 237,
+            "name": "CBP_IncaFunctions"
+          },
+          {
+            "id": 238,
+            "name": "CorporationsOverview"
+          },
+          {
+            "id": 239,
+            "name": "GlobalArchaeologistDigSites"
+          },
+          {
+            "id": 240,
+            "name": "OverlayAntiquities_MiniMapOverlayHook"
+          },
+          {
+            "id": 241,
+            "name": "OverlayAntiquities"
+          },
+          {
+            "id": 242,
+            "name": "RandomVCPopup"
+          },
+          {
+            "id": 243,
+            "name": "VassalageOverview"
+          },
+          {
+            "id": 244,
+            "name": "InGame"
+          },
+          {
+            "id": 245,
+            "name": "DiscussLeader"
+          },
+          {
+            "id": 246,
+            "name": "DiscussionDialog"
+          },
+          {
+            "id": 247,
+            "name": "DiploTrade"
+          },
+          {
+            "id": 248,
+            "name": "LeaderHeadRoot"
+          }
+        ],
+        "default_state": {
+          "name": "InGame",
+          "available": true,
+          "count": 1,
+          "ambiguous": false,
+          "state_id": 244
+        },
+        "last_error": null
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.034,
+      "result": {
+        "items": [
+          {
+            "type_id": 0,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1001,
+            "owner": 0,
+            "strength": 0,
+            "y": 34,
+            "x": 23,
+            "type": "UNIT_SETTLER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.041,
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "MISSION_FOUND",
+            "handleable": true,
+            "subtype": 7,
+            "id": 244,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 244,
+              "HotKey": "B",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_MISSION_BUILD_CITY",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 14,
+              "OriginalIndex": 21,
+              "OrderPriority": 199,
+              "isPromotion": false,
+              "Type": "MISSION_FOUND",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 21,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_BUILD_CITY_DISABLED_HELP",
+              "Help": "TXT_KEY_MISSION_BUILD_CITY_HELP",
+              "ID": 244
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "handleable": true,
+            "subtype": 0,
+            "id": 278,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 278,
+              "HotKey": "M",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_MOVE_TO",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 25,
+              "OriginalIndex": 3,
+              "OrderPriority": 197,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_MOVE_TO",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 3,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_INTERFACEMODE_MOVE_TO_HELP",
+              "ID": 278
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 285,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 285,
+              "HotKey": "Space Key",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 73,
+              "TextKey": "TXT_KEY_MISSION_SKIP",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 57,
+              "OriginalIndex": 4,
+              "OrderPriority": 196,
+              "isPromotion": false,
+              "Type": "MISSION_SKIP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 4,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SKIP_HELP",
+              "ID": 285
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SLEEP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 333,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 333,
+              "HotKey": "F",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 85,
+              "TextKey": "TXT_KEY_MISSION_SLEEP",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 18,
+              "OriginalIndex": 5,
+              "OrderPriority": 150,
+              "isPromotion": false,
+              "Type": "MISSION_SLEEP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 5,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SLEEP_HELP",
+              "ID": 333
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "handleable": true,
+            "subtype": 1,
+            "id": 629,
+            "displayed": true,
+            "follow_up": "confirmation",
+            "metadata": {
+              "ActionInfoIndex": 629,
+              "HotKey": "Delete",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_COMMAND_DELETE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 108,
+              "OriginalIndex": 7,
+              "OrderPriority": -1,
+              "isPromotion": false,
+              "Type": "COMMAND_DELETE",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 1,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 7,
+              "ConfirmCommand": true,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_COMMAND_DELETE_HELP",
+              "ID": 629
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1001,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "unit": 1002
+      },
+      "error": "LUA_EXECUTION_ERROR",
+      "message": "ERR:"
+    },
+    {
+      "recipe": "identity",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.044,
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          }
+        ]
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "player": {
+          "turn_active": true,
+          "alive": true,
+          "gold": 0,
+          "id": 0,
+          "human": true,
+          "cities": 0,
+          "gold_times100": 0
+        },
+        "vp_gold_api": true,
+        "turn": 0,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "operation": "states",
+      "layer": "runtime query",
+      "result": {
+        "backend": "firetuner",
+        "connected": true,
+        "session_ready": true,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 97,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 99,
+            "name": "LoadScreen"
+          },
+          {
+            "id": 100,
+            "name": "EUI_context"
+          },
+          {
+            "id": 101,
+            "name": "VPUI_common"
+          },
+          {
+            "id": 102,
+            "name": "CivilopediaScreen"
+          },
+          {
+            "id": 103,
+            "name": "YieldIconManager"
+          },
+          {
+            "id": 104,
+            "name": "PlotHelpManager"
+          },
+          {
+            "id": 105,
+            "name": "ResourceIconManager"
+          },
+          {
+            "id": 106,
+            "name": "GenericWorldAnchor"
+          },
+          {
+            "id": 107,
+            "name": "UnitFlagManager"
+          },
+          {
+            "id": 108,
+            "name": "CityBannerManager"
+          },
+          {
+            "id": 109,
+            "name": "PathHelpManager"
+          },
+          {
+            "id": 110,
+            "name": "NewTurn"
+          },
+          {
+            "id": 111,
+            "name": "TurnProcessing"
+          },
+          {
+            "id": 112,
+            "name": "PlotHelpText"
+          },
+          {
+            "id": 113,
+            "name": "MPTurnPanel"
+          },
+          {
+            "id": 114,
+            "name": "MiniMapPanel"
+          },
+          {
+            "id": 115,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 116,
+            "name": "NotificationPanel"
+          },
+          {
+            "id": 117,
+            "name": "ActionInfoPanel"
+          },
+          {
+            "id": 118,
+            "name": "EnemyUnitPanel"
+          },
+          {
+            "id": 119,
+            "name": "UnitPanel"
+          },
+          {
+            "id": 120,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 121,
+            "name": "MPList"
+          },
+          {
+            "id": 122,
+            "name": "UnitMemberOverlay"
+          },
+          {
+            "id": 123,
+            "name": "UnitList"
+          },
+          {
+            "id": 124,
+            "name": "CityList"
+          },
+          {
+            "id": 125,
+            "name": "ResourceList"
+          },
+          {
+            "id": 126,
+            "name": "GPList"
+          },
+          {
+            "id": 127,
+            "name": "TechPopup"
+          },
+          {
+            "id": 128,
+            "name": "TechPanel"
+          },
+          {
+            "id": 129,
+            "name": "InfoCorner"
+          },
+          {
+            "id": 130,
+            "name": "DiploList"
+          },
+          {
+            "id": 131,
+            "name": "SimpleDiploTrade"
+          },
+          {
+            "id": 132,
+            "name": "DiploCorner"
+          },
+          {
+            "id": 133,
+            "name": "TaskList"
+          },
+          {
+            "id": 134,
+            "name": "Advisors"
+          },
+          {
+            "id": 135,
+            "name": "Tutorial"
+          },
+          {
+            "id": 136,
+            "name": "WorldView"
+          },
+          {
+            "id": 137,
+            "name": "CityView"
+          },
+          {
+            "id": 138,
+            "name": "TechTree"
+          },
+          {
+            "id": 139,
+            "name": "ChangeSmtpPassword"
+          },
+          {
+            "id": 140,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 141,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 142,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 143,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 144,
+            "name": "StagingRoom"
+          },
+          {
+            "id": 145,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 146,
+            "name": "GenericPopup"
+          },
+          {
+            "id": 147,
+            "name": "DeclareWarPopup"
+          },
+          {
+            "id": 148,
+            "name": "TextPopup"
+          },
+          {
+            "id": 149,
+            "name": "SocialPolicyPopup"
+          },
+          {
+            "id": 150,
+            "name": "NotificationLogPopup"
+          },
+          {
+            "id": 151,
+            "name": "WhosWinningPopup"
+          },
+          {
+            "id": 152,
+            "name": "NewEraPopup"
+          },
+          {
+            "id": 153,
+            "name": "NaturalWonderPopup"
+          },
+          {
+            "id": 154,
+            "name": "GoodyHutPopup"
+          },
+          {
+            "id": 155,
+            "name": "BarbarianCampPopup"
+          },
+          {
+            "id": 156,
+            "name": "GoldenAgePopup"
+          },
+          {
+            "id": 157,
+            "name": "GreatPersonRewardPopup"
+          },
+          {
+            "id": 158,
+            "name": "CityStateGreetingPopup"
+          },
+          {
+            "id": 159,
+            "name": "CityStateDiploPopup"
+          },
+          {
+            "id": 160,
+            "name": "DiploVotePopup"
+          },
+          {
+            "id": 161,
+            "name": "VoteResultsPopup"
+          },
+          {
+            "id": 162,
+            "name": "TechAwardPopup"
+          },
+          {
+            "id": 163,
+            "name": "WonderPopup"
+          },
+          {
+            "id": 164,
+            "name": "AdvisorInfoPopup"
+          },
+          {
+            "id": 165,
+            "name": "AdvisorCounselPopup"
+          },
+          {
+            "id": 166,
+            "name": "AdvisorModal"
+          },
+          {
+            "id": 167,
+            "name": "EconomicGeneralInfo"
+          },
+          {
+            "id": 168,
+            "name": "HappinessInfo"
+          },
+          {
+            "id": 169,
+            "name": "EconomicOverview"
+          },
+          {
+            "id": 170,
+            "name": "DiploCurrentDeals"
+          },
+          {
+            "id": 171,
+            "name": "DiploRelationships"
+          },
+          {
+            "id": 172,
+            "name": "DiploGlobalRelationships"
+          },
+          {
+            "id": 173,
+            "name": "DiploOverview"
+          },
+          {
+            "id": 174,
+            "name": "MilitaryOverview"
+          },
+          {
+            "id": 175,
+            "name": "Ranking"
+          },
+          {
+            "id": 176,
+            "name": "Demographics"
+          },
+          {
+            "id": 177,
+            "name": "EndGameMenu"
+          },
+          {
+            "id": 178,
+            "name": "Demographics"
+          },
+          {
+            "id": 179,
+            "name": "VictoryProgress"
+          },
+          {
+            "id": 180,
+            "name": "ChooseFreeItem"
+          },
+          {
+            "id": 181,
+            "name": "ChoosePantheonPopup"
+          },
+          {
+            "id": 182,
+            "name": "ChooseReligionPopup"
+          },
+          {
+            "id": 183,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 184,
+            "name": "EspionageOverview"
+          },
+          {
+            "id": 185,
+            "name": "ReligionOverview"
+          },
+          {
+            "id": 186,
+            "name": "ChooseMayaBonus"
+          },
+          {
+            "id": 187,
+            "name": "ChooseFaithGreatPerson"
+          },
+          {
+            "id": 188,
+            "name": "SetUnitName"
+          },
+          {
+            "id": 189,
+            "name": "SetCityName"
+          },
+          {
+            "id": 190,
+            "name": "ProductionPopup"
+          },
+          {
+            "id": 191,
+            "name": "LeagueOverview"
+          },
+          {
+            "id": 192,
+            "name": "ChooseArchaeologyPopup"
+          },
+          {
+            "id": 193,
+            "name": "ChooseIdeologyPopup"
+          },
+          {
+            "id": 194,
+            "name": "ChooseInternationalTradeRoutePopup"
+          },
+          {
+            "id": 195,
+            "name": "CultureOverview"
+          },
+          {
+            "id": 196,
+            "name": "ChooseTradeUnitNewHome"
+          },
+          {
+            "id": 197,
+            "name": "GreatWorkPopup"
+          },
+          {
+            "id": 198,
+            "name": "TradeRouteOverview"
+          },
+          {
+            "id": 199,
+            "name": "LeagueProjectPopup"
+          },
+          {
+            "id": 200,
+            "name": "ChooseGoodyHutReward"
+          },
+          {
+            "id": 201,
+            "name": "ChooseAdmiralNewPort"
+          },
+          {
+            "id": 202,
+            "name": "LeagueSplash"
+          },
+          {
+            "id": 203,
+            "name": "TopPanel"
+          },
+          {
+            "id": 204,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 205,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 206,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 207,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 208,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 209,
+            "name": "GameMenu"
+          },
+          {
+            "id": 210,
+            "name": "ChangePassword"
+          },
+          {
+            "id": 211,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 212,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 213,
+            "name": "PlayerChange"
+          },
+          {
+            "id": 214,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 215,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 216,
+            "name": "DebugMode"
+          },
+          {
+            "id": 217,
+            "name": "GraphicsPanel"
+          },
+          {
+            "id": 218,
+            "name": "TerrainPanel"
+          },
+          {
+            "id": 219,
+            "name": "HexDebugTextPanel"
+          },
+          {
+            "id": 220,
+            "name": "ColorKey"
+          },
+          {
+            "id": 221,
+            "name": "FluidFOW"
+          },
+          {
+            "id": 222,
+            "name": "DebugMenu"
+          },
+          {
+            "id": 223,
+            "name": "NetworkDebug"
+          },
+          {
+            "id": 224,
+            "name": "CameraView"
+          },
+          {
+            "id": 225,
+            "name": "EventChoicePopupCity"
+          },
+          {
+            "id": 226,
+            "name": "CityEventPopup"
+          },
+          {
+            "id": 227,
+            "name": "Destination"
+          },
+          {
+            "id": 228,
+            "name": "EspionageChoicePopup"
+          },
+          {
+            "id": 229,
+            "name": "EventPopup"
+          },
+          {
+            "id": 230,
+            "name": "EventChoicePopup"
+          },
+          {
+            "id": 231,
+            "name": "PlayerEventsInfo"
+          },
+          {
+            "id": 232,
+            "name": "CityEventsInfo"
+          },
+          {
+            "id": 233,
+            "name": "RecentEventsInfo"
+          },
+          {
+            "id": 234,
+            "name": "CityRecentEventsInfo"
+          },
+          {
+            "id": 235,
+            "name": "EventOverview"
+          },
+          {
+            "id": 236,
+            "name": "GlobalCityBombardRange"
+          },
+          {
+            "id": 237,
+            "name": "CBP_IncaFunctions"
+          },
+          {
+            "id": 238,
+            "name": "CorporationsOverview"
+          },
+          {
+            "id": 239,
+            "name": "GlobalArchaeologistDigSites"
+          },
+          {
+            "id": 240,
+            "name": "OverlayAntiquities_MiniMapOverlayHook"
+          },
+          {
+            "id": 241,
+            "name": "OverlayAntiquities"
+          },
+          {
+            "id": 242,
+            "name": "RandomVCPopup"
+          },
+          {
+            "id": 243,
+            "name": "VassalageOverview"
+          },
+          {
+            "id": 244,
+            "name": "InGame"
+          },
+          {
+            "id": 245,
+            "name": "DiscussLeader"
+          },
+          {
+            "id": 246,
+            "name": "DiscussionDialog"
+          },
+          {
+            "id": 247,
+            "name": "DiploTrade"
+          },
+          {
+            "id": 248,
+            "name": "LeaderHeadRoot"
+          }
+        ],
+        "default_state": {
+          "name": "InGame",
+          "available": true,
+          "count": 1,
+          "ambiguous": false,
+          "state_id": 244
+        },
+        "last_error": null
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.093,
+      "result": {
+        "items": [
+          {
+            "type_id": 0,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1001,
+            "owner": 0,
+            "strength": 0,
+            "y": 34,
+            "x": 23,
+            "type": "UNIT_SETTLER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.039,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.04,
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "MISSION_FOUND",
+            "handleable": true,
+            "subtype": 7,
+            "id": 244,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 244,
+              "HotKey": "B",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_MISSION_BUILD_CITY",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 14,
+              "OriginalIndex": 21,
+              "OrderPriority": 199,
+              "isPromotion": false,
+              "Type": "MISSION_FOUND",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 21,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_BUILD_CITY_DISABLED_HELP",
+              "Help": "TXT_KEY_MISSION_BUILD_CITY_HELP",
+              "ID": 244
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "handleable": true,
+            "subtype": 0,
+            "id": 278,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 278,
+              "HotKey": "M",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_MOVE_TO",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 25,
+              "OriginalIndex": 3,
+              "OrderPriority": 197,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_MOVE_TO",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 3,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_INTERFACEMODE_MOVE_TO_HELP",
+              "ID": 278
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 285,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 285,
+              "HotKey": "Space Key",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 73,
+              "TextKey": "TXT_KEY_MISSION_SKIP",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 57,
+              "OriginalIndex": 4,
+              "OrderPriority": 196,
+              "isPromotion": false,
+              "Type": "MISSION_SKIP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 4,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SKIP_HELP",
+              "ID": 285
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SLEEP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 333,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 333,
+              "HotKey": "F",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 85,
+              "TextKey": "TXT_KEY_MISSION_SLEEP",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 18,
+              "OriginalIndex": 5,
+              "OrderPriority": 150,
+              "isPromotion": false,
+              "Type": "MISSION_SLEEP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 5,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SLEEP_HELP",
+              "ID": 333
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "handleable": true,
+            "subtype": 1,
+            "id": 629,
+            "displayed": true,
+            "follow_up": "confirmation",
+            "metadata": {
+              "ActionInfoIndex": 629,
+              "HotKey": "Delete",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_COMMAND_DELETE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 108,
+              "OriginalIndex": 7,
+              "OrderPriority": -1,
+              "isPromotion": false,
+              "Type": "COMMAND_DELETE",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 1,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 7,
+              "ConfirmCommand": true,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_COMMAND_DELETE_HELP",
+              "ID": 629
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1001,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "unit": 1002
+      },
+      "error": "LUA_EXECUTION_ERROR",
+      "message": "ERR:"
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.036,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1001,
+          "owner": 0,
+          "type": "UNIT_SETTLER"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "research.available",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.039,
+      "result": {
+        "items": [],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.found-city",
+      "params": {
+        "player": 0,
+        "unit": 1001,
+        "type": "UNIT_SETTLER"
+      },
+      "layer": "known action",
+      "seconds": 0.1,
+      "result": {
+        "y": 34,
+        "player": 0,
+        "mission": "MISSION_FOUND",
+        "expected_cities": 1,
+        "before_cities": 0,
+        "x": 23,
+        "type": "UNIT_SETTLER",
+        "unit": 1001
+      }
+    },
+    {
+      "recipe": "snapshot.cities",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.07,
+      "result": {
+        "items": [
+          {
+            "max_hp": 258,
+            "production_process": false,
+            "queue_length": 0,
+            "id": 1032,
+            "owner": 0,
+            "occupied": false,
+            "y": 34,
+            "x": 23,
+            "name": "Carthage",
+            "production_key": "",
+            "damage": 0,
+            "population": 1,
+            "capital": true,
+            "puppet": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.05,
+      "result": {
+        "items": [
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.033,
+      "result": {
+        "city_screen": true,
+        "player": 0,
+        "city": {
+          "id": 1032,
+          "owner": 0,
+          "name": "Carthage"
+        },
+        "interface_mode": 1,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "operation": "states",
+      "layer": "runtime query",
+      "result": {
+        "backend": "firetuner",
+        "connected": true,
+        "session_ready": true,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 97,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 99,
+            "name": "LoadScreen"
+          },
+          {
+            "id": 100,
+            "name": "EUI_context"
+          },
+          {
+            "id": 101,
+            "name": "VPUI_common"
+          },
+          {
+            "id": 102,
+            "name": "CivilopediaScreen"
+          },
+          {
+            "id": 103,
+            "name": "YieldIconManager"
+          },
+          {
+            "id": 104,
+            "name": "PlotHelpManager"
+          },
+          {
+            "id": 105,
+            "name": "ResourceIconManager"
+          },
+          {
+            "id": 106,
+            "name": "GenericWorldAnchor"
+          },
+          {
+            "id": 107,
+            "name": "UnitFlagManager"
+          },
+          {
+            "id": 108,
+            "name": "CityBannerManager"
+          },
+          {
+            "id": 109,
+            "name": "PathHelpManager"
+          },
+          {
+            "id": 110,
+            "name": "NewTurn"
+          },
+          {
+            "id": 111,
+            "name": "TurnProcessing"
+          },
+          {
+            "id": 112,
+            "name": "PlotHelpText"
+          },
+          {
+            "id": 113,
+            "name": "MPTurnPanel"
+          },
+          {
+            "id": 114,
+            "name": "MiniMapPanel"
+          },
+          {
+            "id": 115,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 116,
+            "name": "NotificationPanel"
+          },
+          {
+            "id": 117,
+            "name": "ActionInfoPanel"
+          },
+          {
+            "id": 118,
+            "name": "EnemyUnitPanel"
+          },
+          {
+            "id": 119,
+            "name": "UnitPanel"
+          },
+          {
+            "id": 120,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 121,
+            "name": "MPList"
+          },
+          {
+            "id": 122,
+            "name": "UnitMemberOverlay"
+          },
+          {
+            "id": 123,
+            "name": "UnitList"
+          },
+          {
+            "id": 124,
+            "name": "CityList"
+          },
+          {
+            "id": 125,
+            "name": "ResourceList"
+          },
+          {
+            "id": 126,
+            "name": "GPList"
+          },
+          {
+            "id": 127,
+            "name": "TechPopup"
+          },
+          {
+            "id": 128,
+            "name": "TechPanel"
+          },
+          {
+            "id": 129,
+            "name": "InfoCorner"
+          },
+          {
+            "id": 130,
+            "name": "DiploList"
+          },
+          {
+            "id": 131,
+            "name": "SimpleDiploTrade"
+          },
+          {
+            "id": 132,
+            "name": "DiploCorner"
+          },
+          {
+            "id": 133,
+            "name": "TaskList"
+          },
+          {
+            "id": 134,
+            "name": "Advisors"
+          },
+          {
+            "id": 135,
+            "name": "Tutorial"
+          },
+          {
+            "id": 136,
+            "name": "WorldView"
+          },
+          {
+            "id": 137,
+            "name": "CityView"
+          },
+          {
+            "id": 138,
+            "name": "TechTree"
+          },
+          {
+            "id": 139,
+            "name": "ChangeSmtpPassword"
+          },
+          {
+            "id": 140,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 141,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 142,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 143,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 144,
+            "name": "StagingRoom"
+          },
+          {
+            "id": 145,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 146,
+            "name": "GenericPopup"
+          },
+          {
+            "id": 147,
+            "name": "DeclareWarPopup"
+          },
+          {
+            "id": 148,
+            "name": "TextPopup"
+          },
+          {
+            "id": 149,
+            "name": "SocialPolicyPopup"
+          },
+          {
+            "id": 150,
+            "name": "NotificationLogPopup"
+          },
+          {
+            "id": 151,
+            "name": "WhosWinningPopup"
+          },
+          {
+            "id": 152,
+            "name": "NewEraPopup"
+          },
+          {
+            "id": 153,
+            "name": "NaturalWonderPopup"
+          },
+          {
+            "id": 154,
+            "name": "GoodyHutPopup"
+          },
+          {
+            "id": 155,
+            "name": "BarbarianCampPopup"
+          },
+          {
+            "id": 156,
+            "name": "GoldenAgePopup"
+          },
+          {
+            "id": 157,
+            "name": "GreatPersonRewardPopup"
+          },
+          {
+            "id": 158,
+            "name": "CityStateGreetingPopup"
+          },
+          {
+            "id": 159,
+            "name": "CityStateDiploPopup"
+          },
+          {
+            "id": 160,
+            "name": "DiploVotePopup"
+          },
+          {
+            "id": 161,
+            "name": "VoteResultsPopup"
+          },
+          {
+            "id": 162,
+            "name": "TechAwardPopup"
+          },
+          {
+            "id": 163,
+            "name": "WonderPopup"
+          },
+          {
+            "id": 164,
+            "name": "AdvisorInfoPopup"
+          },
+          {
+            "id": 165,
+            "name": "AdvisorCounselPopup"
+          },
+          {
+            "id": 166,
+            "name": "AdvisorModal"
+          },
+          {
+            "id": 167,
+            "name": "EconomicGeneralInfo"
+          },
+          {
+            "id": 168,
+            "name": "HappinessInfo"
+          },
+          {
+            "id": 169,
+            "name": "EconomicOverview"
+          },
+          {
+            "id": 170,
+            "name": "DiploCurrentDeals"
+          },
+          {
+            "id": 171,
+            "name": "DiploRelationships"
+          },
+          {
+            "id": 172,
+            "name": "DiploGlobalRelationships"
+          },
+          {
+            "id": 173,
+            "name": "DiploOverview"
+          },
+          {
+            "id": 174,
+            "name": "MilitaryOverview"
+          },
+          {
+            "id": 175,
+            "name": "Ranking"
+          },
+          {
+            "id": 176,
+            "name": "Demographics"
+          },
+          {
+            "id": 177,
+            "name": "EndGameMenu"
+          },
+          {
+            "id": 178,
+            "name": "Demographics"
+          },
+          {
+            "id": 179,
+            "name": "VictoryProgress"
+          },
+          {
+            "id": 180,
+            "name": "ChooseFreeItem"
+          },
+          {
+            "id": 181,
+            "name": "ChoosePantheonPopup"
+          },
+          {
+            "id": 182,
+            "name": "ChooseReligionPopup"
+          },
+          {
+            "id": 183,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 184,
+            "name": "EspionageOverview"
+          },
+          {
+            "id": 185,
+            "name": "ReligionOverview"
+          },
+          {
+            "id": 186,
+            "name": "ChooseMayaBonus"
+          },
+          {
+            "id": 187,
+            "name": "ChooseFaithGreatPerson"
+          },
+          {
+            "id": 188,
+            "name": "SetUnitName"
+          },
+          {
+            "id": 189,
+            "name": "SetCityName"
+          },
+          {
+            "id": 190,
+            "name": "ProductionPopup"
+          },
+          {
+            "id": 191,
+            "name": "LeagueOverview"
+          },
+          {
+            "id": 192,
+            "name": "ChooseArchaeologyPopup"
+          },
+          {
+            "id": 193,
+            "name": "ChooseIdeologyPopup"
+          },
+          {
+            "id": 194,
+            "name": "ChooseInternationalTradeRoutePopup"
+          },
+          {
+            "id": 195,
+            "name": "CultureOverview"
+          },
+          {
+            "id": 196,
+            "name": "ChooseTradeUnitNewHome"
+          },
+          {
+            "id": 197,
+            "name": "GreatWorkPopup"
+          },
+          {
+            "id": 198,
+            "name": "TradeRouteOverview"
+          },
+          {
+            "id": 199,
+            "name": "LeagueProjectPopup"
+          },
+          {
+            "id": 200,
+            "name": "ChooseGoodyHutReward"
+          },
+          {
+            "id": 201,
+            "name": "ChooseAdmiralNewPort"
+          },
+          {
+            "id": 202,
+            "name": "LeagueSplash"
+          },
+          {
+            "id": 203,
+            "name": "TopPanel"
+          },
+          {
+            "id": 204,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 205,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 206,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 207,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 208,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 209,
+            "name": "GameMenu"
+          },
+          {
+            "id": 210,
+            "name": "ChangePassword"
+          },
+          {
+            "id": 211,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 212,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 213,
+            "name": "PlayerChange"
+          },
+          {
+            "id": 214,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 215,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 216,
+            "name": "DebugMode"
+          },
+          {
+            "id": 217,
+            "name": "GraphicsPanel"
+          },
+          {
+            "id": 218,
+            "name": "TerrainPanel"
+          },
+          {
+            "id": 219,
+            "name": "HexDebugTextPanel"
+          },
+          {
+            "id": 220,
+            "name": "ColorKey"
+          },
+          {
+            "id": 221,
+            "name": "FluidFOW"
+          },
+          {
+            "id": 222,
+            "name": "DebugMenu"
+          },
+          {
+            "id": 223,
+            "name": "NetworkDebug"
+          },
+          {
+            "id": 224,
+            "name": "CameraView"
+          },
+          {
+            "id": 225,
+            "name": "EventChoicePopupCity"
+          },
+          {
+            "id": 226,
+            "name": "CityEventPopup"
+          },
+          {
+            "id": 227,
+            "name": "Destination"
+          },
+          {
+            "id": 228,
+            "name": "EspionageChoicePopup"
+          },
+          {
+            "id": 229,
+            "name": "EventPopup"
+          },
+          {
+            "id": 230,
+            "name": "EventChoicePopup"
+          },
+          {
+            "id": 231,
+            "name": "PlayerEventsInfo"
+          },
+          {
+            "id": 232,
+            "name": "CityEventsInfo"
+          },
+          {
+            "id": 233,
+            "name": "RecentEventsInfo"
+          },
+          {
+            "id": 234,
+            "name": "CityRecentEventsInfo"
+          },
+          {
+            "id": 235,
+            "name": "EventOverview"
+          },
+          {
+            "id": 236,
+            "name": "GlobalCityBombardRange"
+          },
+          {
+            "id": 237,
+            "name": "CBP_IncaFunctions"
+          },
+          {
+            "id": 238,
+            "name": "CorporationsOverview"
+          },
+          {
+            "id": 239,
+            "name": "GlobalArchaeologistDigSites"
+          },
+          {
+            "id": 240,
+            "name": "OverlayAntiquities_MiniMapOverlayHook"
+          },
+          {
+            "id": 241,
+            "name": "OverlayAntiquities"
+          },
+          {
+            "id": 242,
+            "name": "RandomVCPopup"
+          },
+          {
+            "id": 243,
+            "name": "VassalageOverview"
+          },
+          {
+            "id": 244,
+            "name": "InGame"
+          },
+          {
+            "id": 245,
+            "name": "DiscussLeader"
+          },
+          {
+            "id": 246,
+            "name": "DiscussionDialog"
+          },
+          {
+            "id": 247,
+            "name": "DiploTrade"
+          },
+          {
+            "id": 248,
+            "name": "LeaderHeadRoot"
+          }
+        ],
+        "default_state": {
+          "name": "InGame",
+          "available": true,
+          "count": 1,
+          "ambiguous": false,
+          "state_id": 244
+        },
+        "last_error": null
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "city_screen": true,
+        "player": 0,
+        "city": {
+          "id": 1032,
+          "owner": 0,
+          "name": "Carthage"
+        },
+        "interface_mode": 1,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "city.exit",
+      "params": null,
+      "layer": "known action",
+      "seconds": 0.04,
+      "result": {
+        "player": 0,
+        "turn": 0,
+        "requested": true
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.054,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1002,
+          "owner": 0,
+          "type": "UNIT_WARRIOR"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "city.open",
+      "params": {
+        "city": 1032
+      },
+      "layer": "known action",
+      "seconds": 0.035,
+      "result": {
+        "turn": 0,
+        "player": 0,
+        "city": 1032,
+        "requested": true
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.056,
+      "result": {
+        "city_screen": true,
+        "player": 0,
+        "city": {
+          "id": 1032,
+          "owner": 0,
+          "name": "Carthage"
+        },
+        "interface_mode": 1,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "operation": "states",
+      "layer": "runtime query",
+      "result": {
+        "backend": "firetuner",
+        "connected": true,
+        "session_ready": true,
+        "states": [
+          {
+            "id": 0,
+            "name": "Main State"
+          },
+          {
+            "id": 2,
+            "name": "Automation Monitor"
+          },
+          {
+            "id": 49,
+            "name": "ToolTips"
+          },
+          {
+            "id": 97,
+            "name": "VPUI_loader"
+          },
+          {
+            "id": 99,
+            "name": "LoadScreen"
+          },
+          {
+            "id": 100,
+            "name": "EUI_context"
+          },
+          {
+            "id": 101,
+            "name": "VPUI_common"
+          },
+          {
+            "id": 102,
+            "name": "CivilopediaScreen"
+          },
+          {
+            "id": 103,
+            "name": "YieldIconManager"
+          },
+          {
+            "id": 104,
+            "name": "PlotHelpManager"
+          },
+          {
+            "id": 105,
+            "name": "ResourceIconManager"
+          },
+          {
+            "id": 106,
+            "name": "GenericWorldAnchor"
+          },
+          {
+            "id": 107,
+            "name": "UnitFlagManager"
+          },
+          {
+            "id": 108,
+            "name": "CityBannerManager"
+          },
+          {
+            "id": 109,
+            "name": "PathHelpManager"
+          },
+          {
+            "id": 110,
+            "name": "NewTurn"
+          },
+          {
+            "id": 111,
+            "name": "TurnProcessing"
+          },
+          {
+            "id": 112,
+            "name": "PlotHelpText"
+          },
+          {
+            "id": 113,
+            "name": "MPTurnPanel"
+          },
+          {
+            "id": 114,
+            "name": "MiniMapPanel"
+          },
+          {
+            "id": 115,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 116,
+            "name": "NotificationPanel"
+          },
+          {
+            "id": 117,
+            "name": "ActionInfoPanel"
+          },
+          {
+            "id": 118,
+            "name": "EnemyUnitPanel"
+          },
+          {
+            "id": 119,
+            "name": "UnitPanel"
+          },
+          {
+            "id": 120,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 121,
+            "name": "MPList"
+          },
+          {
+            "id": 122,
+            "name": "UnitMemberOverlay"
+          },
+          {
+            "id": 123,
+            "name": "UnitList"
+          },
+          {
+            "id": 124,
+            "name": "CityList"
+          },
+          {
+            "id": 125,
+            "name": "ResourceList"
+          },
+          {
+            "id": 126,
+            "name": "GPList"
+          },
+          {
+            "id": 127,
+            "name": "TechPopup"
+          },
+          {
+            "id": 128,
+            "name": "TechPanel"
+          },
+          {
+            "id": 129,
+            "name": "InfoCorner"
+          },
+          {
+            "id": 130,
+            "name": "DiploList"
+          },
+          {
+            "id": 131,
+            "name": "SimpleDiploTrade"
+          },
+          {
+            "id": 132,
+            "name": "DiploCorner"
+          },
+          {
+            "id": 133,
+            "name": "TaskList"
+          },
+          {
+            "id": 134,
+            "name": "Advisors"
+          },
+          {
+            "id": 135,
+            "name": "Tutorial"
+          },
+          {
+            "id": 136,
+            "name": "WorldView"
+          },
+          {
+            "id": 137,
+            "name": "CityView"
+          },
+          {
+            "id": 138,
+            "name": "TechTree"
+          },
+          {
+            "id": 139,
+            "name": "ChangeSmtpPassword"
+          },
+          {
+            "id": 140,
+            "name": "SetCivNames"
+          },
+          {
+            "id": 141,
+            "name": "ConfirmKick"
+          },
+          {
+            "id": 142,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 143,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 144,
+            "name": "StagingRoom"
+          },
+          {
+            "id": 145,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 146,
+            "name": "GenericPopup"
+          },
+          {
+            "id": 147,
+            "name": "DeclareWarPopup"
+          },
+          {
+            "id": 148,
+            "name": "TextPopup"
+          },
+          {
+            "id": 149,
+            "name": "SocialPolicyPopup"
+          },
+          {
+            "id": 150,
+            "name": "NotificationLogPopup"
+          },
+          {
+            "id": 151,
+            "name": "WhosWinningPopup"
+          },
+          {
+            "id": 152,
+            "name": "NewEraPopup"
+          },
+          {
+            "id": 153,
+            "name": "NaturalWonderPopup"
+          },
+          {
+            "id": 154,
+            "name": "GoodyHutPopup"
+          },
+          {
+            "id": 155,
+            "name": "BarbarianCampPopup"
+          },
+          {
+            "id": 156,
+            "name": "GoldenAgePopup"
+          },
+          {
+            "id": 157,
+            "name": "GreatPersonRewardPopup"
+          },
+          {
+            "id": 158,
+            "name": "CityStateGreetingPopup"
+          },
+          {
+            "id": 159,
+            "name": "CityStateDiploPopup"
+          },
+          {
+            "id": 160,
+            "name": "DiploVotePopup"
+          },
+          {
+            "id": 161,
+            "name": "VoteResultsPopup"
+          },
+          {
+            "id": 162,
+            "name": "TechAwardPopup"
+          },
+          {
+            "id": 163,
+            "name": "WonderPopup"
+          },
+          {
+            "id": 164,
+            "name": "AdvisorInfoPopup"
+          },
+          {
+            "id": 165,
+            "name": "AdvisorCounselPopup"
+          },
+          {
+            "id": 166,
+            "name": "AdvisorModal"
+          },
+          {
+            "id": 167,
+            "name": "EconomicGeneralInfo"
+          },
+          {
+            "id": 168,
+            "name": "HappinessInfo"
+          },
+          {
+            "id": 169,
+            "name": "EconomicOverview"
+          },
+          {
+            "id": 170,
+            "name": "DiploCurrentDeals"
+          },
+          {
+            "id": 171,
+            "name": "DiploRelationships"
+          },
+          {
+            "id": 172,
+            "name": "DiploGlobalRelationships"
+          },
+          {
+            "id": 173,
+            "name": "DiploOverview"
+          },
+          {
+            "id": 174,
+            "name": "MilitaryOverview"
+          },
+          {
+            "id": 175,
+            "name": "Ranking"
+          },
+          {
+            "id": 176,
+            "name": "Demographics"
+          },
+          {
+            "id": 177,
+            "name": "EndGameMenu"
+          },
+          {
+            "id": 178,
+            "name": "Demographics"
+          },
+          {
+            "id": 179,
+            "name": "VictoryProgress"
+          },
+          {
+            "id": 180,
+            "name": "ChooseFreeItem"
+          },
+          {
+            "id": 181,
+            "name": "ChoosePantheonPopup"
+          },
+          {
+            "id": 182,
+            "name": "ChooseReligionPopup"
+          },
+          {
+            "id": 183,
+            "name": "EmptyPopup"
+          },
+          {
+            "id": 184,
+            "name": "EspionageOverview"
+          },
+          {
+            "id": 185,
+            "name": "ReligionOverview"
+          },
+          {
+            "id": 186,
+            "name": "ChooseMayaBonus"
+          },
+          {
+            "id": 187,
+            "name": "ChooseFaithGreatPerson"
+          },
+          {
+            "id": 188,
+            "name": "SetUnitName"
+          },
+          {
+            "id": 189,
+            "name": "SetCityName"
+          },
+          {
+            "id": 190,
+            "name": "ProductionPopup"
+          },
+          {
+            "id": 191,
+            "name": "LeagueOverview"
+          },
+          {
+            "id": 192,
+            "name": "ChooseArchaeologyPopup"
+          },
+          {
+            "id": 193,
+            "name": "ChooseIdeologyPopup"
+          },
+          {
+            "id": 194,
+            "name": "ChooseInternationalTradeRoutePopup"
+          },
+          {
+            "id": 195,
+            "name": "CultureOverview"
+          },
+          {
+            "id": 196,
+            "name": "ChooseTradeUnitNewHome"
+          },
+          {
+            "id": 197,
+            "name": "GreatWorkPopup"
+          },
+          {
+            "id": 198,
+            "name": "TradeRouteOverview"
+          },
+          {
+            "id": 199,
+            "name": "LeagueProjectPopup"
+          },
+          {
+            "id": 200,
+            "name": "ChooseGoodyHutReward"
+          },
+          {
+            "id": 201,
+            "name": "ChooseAdmiralNewPort"
+          },
+          {
+            "id": 202,
+            "name": "LeagueSplash"
+          },
+          {
+            "id": 203,
+            "name": "TopPanel"
+          },
+          {
+            "id": 204,
+            "name": "LoadMenu"
+          },
+          {
+            "id": 205,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 206,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 207,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 208,
+            "name": "OptionsMenu"
+          },
+          {
+            "id": 209,
+            "name": "GameMenu"
+          },
+          {
+            "id": 210,
+            "name": "ChangePassword"
+          },
+          {
+            "id": 211,
+            "name": "SaveMapMenu"
+          },
+          {
+            "id": 212,
+            "name": "SaveMenu"
+          },
+          {
+            "id": 213,
+            "name": "PlayerChange"
+          },
+          {
+            "id": 214,
+            "name": "ContentSwitch"
+          },
+          {
+            "id": 215,
+            "name": "ExitConfirm"
+          },
+          {
+            "id": 216,
+            "name": "DebugMode"
+          },
+          {
+            "id": 217,
+            "name": "GraphicsPanel"
+          },
+          {
+            "id": 218,
+            "name": "TerrainPanel"
+          },
+          {
+            "id": 219,
+            "name": "HexDebugTextPanel"
+          },
+          {
+            "id": 220,
+            "name": "ColorKey"
+          },
+          {
+            "id": 221,
+            "name": "FluidFOW"
+          },
+          {
+            "id": 222,
+            "name": "DebugMenu"
+          },
+          {
+            "id": 223,
+            "name": "NetworkDebug"
+          },
+          {
+            "id": 224,
+            "name": "CameraView"
+          },
+          {
+            "id": 225,
+            "name": "EventChoicePopupCity"
+          },
+          {
+            "id": 226,
+            "name": "CityEventPopup"
+          },
+          {
+            "id": 227,
+            "name": "Destination"
+          },
+          {
+            "id": 228,
+            "name": "EspionageChoicePopup"
+          },
+          {
+            "id": 229,
+            "name": "EventPopup"
+          },
+          {
+            "id": 230,
+            "name": "EventChoicePopup"
+          },
+          {
+            "id": 231,
+            "name": "PlayerEventsInfo"
+          },
+          {
+            "id": 232,
+            "name": "CityEventsInfo"
+          },
+          {
+            "id": 233,
+            "name": "RecentEventsInfo"
+          },
+          {
+            "id": 234,
+            "name": "CityRecentEventsInfo"
+          },
+          {
+            "id": 235,
+            "name": "EventOverview"
+          },
+          {
+            "id": 236,
+            "name": "GlobalCityBombardRange"
+          },
+          {
+            "id": 237,
+            "name": "CBP_IncaFunctions"
+          },
+          {
+            "id": 238,
+            "name": "CorporationsOverview"
+          },
+          {
+            "id": 239,
+            "name": "GlobalArchaeologistDigSites"
+          },
+          {
+            "id": 240,
+            "name": "OverlayAntiquities_MiniMapOverlayHook"
+          },
+          {
+            "id": 241,
+            "name": "OverlayAntiquities"
+          },
+          {
+            "id": 242,
+            "name": "RandomVCPopup"
+          },
+          {
+            "id": 243,
+            "name": "VassalageOverview"
+          },
+          {
+            "id": 244,
+            "name": "InGame"
+          },
+          {
+            "id": 245,
+            "name": "DiscussLeader"
+          },
+          {
+            "id": 246,
+            "name": "DiscussionDialog"
+          },
+          {
+            "id": 247,
+            "name": "DiploTrade"
+          },
+          {
+            "id": 248,
+            "name": "LeaderHeadRoot"
+          }
+        ],
+        "default_state": {
+          "name": "InGame",
+          "available": true,
+          "count": 1,
+          "ambiguous": false,
+          "state_id": 244
+        },
+        "last_error": null
+      }
+    },
+    {
+      "recipe": "city.exit",
+      "params": null,
+      "layer": "known action",
+      "seconds": 0.045,
+      "result": {
+        "player": 0,
+        "turn": 0,
+        "requested": true
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.05,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1002,
+          "owner": 0,
+          "type": "UNIT_WARRIOR"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "research.available",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "items": [
+          {
+            "id": 1,
+            "type": "TECH_POTTERY",
+            "current": false
+          },
+          {
+            "id": 2,
+            "type": "TECH_ANIMAL_HUSBANDRY",
+            "current": false
+          },
+          {
+            "id": 4,
+            "type": "TECH_MINING",
+            "current": false
+          },
+          {
+            "id": 8,
+            "type": "TECH_TRAPPING",
+            "current": false
+          },
+          {
+            "id": 9,
+            "type": "TECH_THE_WHEEL",
+            "current": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "city.constructible",
+      "params": {
+        "city": 1032,
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.042,
+      "result": {
+        "items": [
+          {
+            "id": 25,
+            "type": "BUILDING_MONUMENT",
+            "kind": "building"
+          },
+          {
+            "id": 191,
+            "type": "BUILDING_TOPHET",
+            "kind": "building"
+          }
+        ],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "city.constructible",
+      "params": {
+        "city": 1032,
+        "kind": "project",
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "items": [],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "city.trainable",
+      "params": {
+        "city": 1032,
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "items": [
+          {
+            "id": 1,
+            "type": "UNIT_WORKER"
+          },
+          {
+            "id": 83,
+            "type": "UNIT_WARRIOR"
+          },
+          {
+            "id": 92,
+            "type": "UNIT_INCAN_SLINGER"
+          },
+          {
+            "id": 141,
+            "type": "UNIT_SHOSHONE_PATHFINDER"
+          }
+        ],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.035,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1002,
+          "owner": 0,
+          "type": "UNIT_WARRIOR"
+        },
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.045,
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_ATTACK",
+            "handleable": false,
+            "subtype": 0,
+            "id": 267,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 267,
+              "HotKey": "Ctrl-A",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_ATTACK",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 13,
+              "OriginalIndex": 10,
+              "OrderPriority": 198,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_ATTACK",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": true,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 10,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_INTERFACEMODE_ATTACK_DISABLED_HELP",
+              "Help": "TXT_KEY_INTERFACEMODE_ATTACK_HELP",
+              "ID": 267
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "handleable": true,
+            "subtype": 0,
+            "id": 278,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 278,
+              "HotKey": "M",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_MOVE_TO",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 25,
+              "OriginalIndex": 3,
+              "OrderPriority": 197,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_MOVE_TO",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 3,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_INTERFACEMODE_MOVE_TO_HELP",
+              "ID": 278
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 285,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 285,
+              "HotKey": "Space Key",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 73,
+              "TextKey": "TXT_KEY_MISSION_SKIP",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 57,
+              "OriginalIndex": 4,
+              "OrderPriority": 196,
+              "isPromotion": false,
+              "Type": "MISSION_SKIP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 4,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SKIP_HELP",
+              "ID": 285
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_ALERT",
+            "handleable": true,
+            "subtype": 7,
+            "id": 307,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 307,
+              "HotKey": "A",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_MISSION_ALERT",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 13,
+              "OriginalIndex": 6,
+              "OrderPriority": 175,
+              "isPromotion": false,
+              "Type": "MISSION_ALERT",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 6,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_ALERT_HELP",
+              "ID": 307
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_FORTIFY",
+            "handleable": true,
+            "subtype": 7,
+            "id": 465,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 465,
+              "HotKey": "F",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 85,
+              "TextKey": "TXT_KEY_MISSION_FORTIFY",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 18,
+              "OriginalIndex": 7,
+              "OrderPriority": 99,
+              "isPromotion": false,
+              "Type": "MISSION_FORTIFY",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 7,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_FORTIFY_HELP",
+              "ID": 465
+            }
+          },
+          {
+            "visible": true,
+            "type": "AUTOMATE_EXPLORE",
+            "handleable": true,
+            "subtype": 6,
+            "id": 527,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 527,
+              "HotKey": "E",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_ACTION_AUTOMATE_EXPLORE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 17,
+              "OriginalIndex": 1,
+              "OrderPriority": 1,
+              "isPromotion": false,
+              "Type": "AUTOMATE_EXPLORE",
+              "CommandData": 1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 6,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 2,
+              "ConfirmCommand": false,
+              "AutomateType": 1,
+              "DisabledHelp": "TXT_KEY_ACTION_AUTOMATE_EXPLORE_DISABLED_HELP",
+              "Help": "TXT_KEY_ACTION_AUTOMATE_EXPLORE_HELP",
+              "ID": 527
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "handleable": true,
+            "subtype": 1,
+            "id": 629,
+            "displayed": true,
+            "follow_up": "confirmation",
+            "metadata": {
+              "ActionInfoIndex": 629,
+              "HotKey": "Delete",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_COMMAND_DELETE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 108,
+              "OriginalIndex": 7,
+              "OrderPriority": -1,
+              "isPromotion": false,
+              "Type": "COMMAND_DELETE",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 1,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 7,
+              "ConfirmCommand": true,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_COMMAND_DELETE_HELP",
+              "ID": 629
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1002,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "turn.blocking",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.051,
+      "result": {
+        "city_screen": false,
+        "notification_index": 0,
+        "turn_active": true,
+        "turn": 0,
+        "player": 0,
+        "blocking_name": "ENDTURN_BLOCKING_PRODUCTION",
+        "ui_can_end": false,
+        "can_end": false,
+        "blocking_type": 2
+      }
+    },
+    {
+      "recipe": "turn.blocking",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.073,
+      "result": {
+        "city_screen": false,
+        "notification_index": 0,
+        "turn_active": true,
+        "turn": 0,
+        "player": 0,
+        "blocking_name": "ENDTURN_BLOCKING_PRODUCTION",
+        "ui_can_end": false,
+        "can_end": false,
+        "blocking_type": 2
+      }
+    },
+    {
+      "recipe": "city.constructible",
+      "params": {
+        "city": 1032,
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.043,
+      "result": {
+        "items": [
+          {
+            "id": 25,
+            "type": "BUILDING_MONUMENT",
+            "kind": "building"
+          },
+          {
+            "id": 191,
+            "type": "BUILDING_TOPHET",
+            "kind": "building"
+          }
+        ],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "production.queue",
+      "params": {
+        "player": 0,
+        "city": 1032,
+        "building": "BUILDING_MONUMENT"
+      },
+      "layer": "known action",
+      "seconds": 0.078,
+      "result": {
+        "action": {
+          "player": 0,
+          "city": 1032,
+          "requested": "BUILDING_MONUMENT",
+          "id": 25,
+          "order": 1
+        },
+        "observed": {
+          "player": 0,
+          "city": 1032,
+          "building": 25,
+          "queue": [
+            {
+              "index": 0,
+              "item": 25,
+              "order": 1,
+              "save": false,
+              "data": -1,
+              "rush": false
+            }
+          ],
+          "turn": 0
+        }
+      }
+    },
+    {
+      "recipe": "turn.blocking",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.04,
+      "result": {
+        "city_screen": false,
+        "notification_index": 1,
+        "turn_active": true,
+        "turn": 0,
+        "player": 0,
+        "blocking_name": "ENDTURN_BLOCKING_RESEARCH",
+        "ui_can_end": false,
+        "can_end": false,
+        "blocking_type": 1
+      }
+    },
+    {
+      "recipe": "research.available",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.037,
+      "result": {
+        "items": [
+          {
+            "id": 1,
+            "type": "TECH_POTTERY",
+            "current": false
+          },
+          {
+            "id": 2,
+            "type": "TECH_ANIMAL_HUSBANDRY",
+            "current": false
+          },
+          {
+            "id": 4,
+            "type": "TECH_MINING",
+            "current": false
+          },
+          {
+            "id": 8,
+            "type": "TECH_TRAPPING",
+            "current": false
+          },
+          {
+            "id": 9,
+            "type": "TECH_THE_WHEEL",
+            "current": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "research.queue",
+      "params": {
+        "player": 0,
+        "tech": "TECH_POTTERY"
+      },
+      "layer": "known action",
+      "seconds": 0.081,
+      "result": {
+        "action": {
+          "id": 1,
+          "player": 0,
+          "accepted": true,
+          "requested": "TECH_POTTERY"
+        },
+        "observed": {
+          "player": 0,
+          "queue": [
+            {
+              "id": 1,
+              "type": "TECH_POTTERY",
+              "position": 1
+            }
+          ],
+          "length": 1,
+          "current": 1,
+          "turn": 0
+        }
+      }
+    },
+    {
+      "recipe": "turn.blocking",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.037,
+      "result": {
+        "city_screen": false,
+        "notification_index": -1,
+        "turn_active": true,
+        "turn": 0,
+        "player": 0,
+        "blocking_name": "ENDTURN_BLOCKING_UNITS",
+        "ui_can_end": false,
+        "can_end": false,
+        "blocking_type": 3
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.032,
+      "result": {
+        "items": [
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.044,
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_ATTACK",
+            "handleable": false,
+            "subtype": 0,
+            "id": 267,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 267,
+              "HotKey": "Ctrl-A",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_ATTACK",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 13,
+              "OriginalIndex": 10,
+              "OrderPriority": 198,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_ATTACK",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": true,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 10,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_INTERFACEMODE_ATTACK_DISABLED_HELP",
+              "Help": "TXT_KEY_INTERFACEMODE_ATTACK_HELP",
+              "ID": 267
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "handleable": true,
+            "subtype": 0,
+            "id": 278,
+            "displayed": true,
+            "follow_up": "interface-mode",
+            "metadata": {
+              "ActionInfoIndex": 278,
+              "HotKey": "M",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_INTERFACEMODE_MOVE_TO",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 25,
+              "OriginalIndex": 3,
+              "OrderPriority": 197,
+              "isPromotion": false,
+              "Type": "INTERFACEMODE_MOVE_TO",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 0,
+              "MissionType": -1,
+              "InterfaceModeType": 3,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_INTERFACEMODE_MOVE_TO_HELP",
+              "ID": 278
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "handleable": true,
+            "subtype": 7,
+            "id": 285,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 285,
+              "HotKey": "Space Key",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 73,
+              "TextKey": "TXT_KEY_MISSION_SKIP",
+              "HotKeyPriority": 1,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 57,
+              "OriginalIndex": 4,
+              "OrderPriority": 196,
+              "isPromotion": false,
+              "Type": "MISSION_SKIP",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 4,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_SKIP_HELP",
+              "ID": 285
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_ALERT",
+            "handleable": true,
+            "subtype": 7,
+            "id": 307,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 307,
+              "HotKey": "A",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_MISSION_ALERT",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 13,
+              "OriginalIndex": 6,
+              "OrderPriority": 175,
+              "isPromotion": false,
+              "Type": "MISSION_ALERT",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 6,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_ALERT_HELP",
+              "ID": 307
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_FORTIFY",
+            "handleable": true,
+            "subtype": 7,
+            "id": 465,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 465,
+              "HotKey": "F",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": 85,
+              "TextKey": "TXT_KEY_MISSION_FORTIFY",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 18,
+              "OriginalIndex": 7,
+              "OrderPriority": 99,
+              "isPromotion": false,
+              "Type": "MISSION_FORTIFY",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 7,
+              "MissionType": 7,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": -1,
+              "ConfirmCommand": false,
+              "AutomateType": -1,
+              "DisabledHelp": "TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN",
+              "Help": "TXT_KEY_MISSION_FORTIFY_HELP",
+              "ID": 465
+            }
+          },
+          {
+            "visible": true,
+            "type": "AUTOMATE_EXPLORE",
+            "handleable": true,
+            "subtype": 6,
+            "id": 527,
+            "displayed": true,
+            "follow_up": "action-specific; not determined",
+            "metadata": {
+              "ActionInfoIndex": 527,
+              "HotKey": "E",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_ACTION_AUTOMATE_EXPLORE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 17,
+              "OriginalIndex": 1,
+              "OrderPriority": 1,
+              "isPromotion": false,
+              "Type": "AUTOMATE_EXPLORE",
+              "CommandData": 1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 6,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 2,
+              "ConfirmCommand": false,
+              "AutomateType": 1,
+              "DisabledHelp": "TXT_KEY_ACTION_AUTOMATE_EXPLORE_DISABLED_HELP",
+              "Help": "TXT_KEY_ACTION_AUTOMATE_EXPLORE_HELP",
+              "ID": 527
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "handleable": true,
+            "subtype": 1,
+            "id": 629,
+            "displayed": true,
+            "follow_up": "confirmation",
+            "metadata": {
+              "ActionInfoIndex": 629,
+              "HotKey": "Delete",
+              "AltDownAlt": false,
+              "ShiftDownAlt": false,
+              "MissionData": -1,
+              "HotKeyValAlt": -1,
+              "TextKey": "TXT_KEY_COMMAND_DELETE",
+              "HotKeyPriority": 0,
+              "HotKeyPriorityAlt": 0,
+              "AltDown": false,
+              "CtrlDownAlt": false,
+              "isBuild": false,
+              "HotKeyVal": 108,
+              "OriginalIndex": 7,
+              "OrderPriority": -1,
+              "isPromotion": false,
+              "Type": "COMMAND_DELETE",
+              "CommandData": -1,
+              "Visible": true,
+              "ControlType": -1,
+              "CtrlDown": false,
+              "SubType": 1,
+              "MissionType": -1,
+              "InterfaceModeType": -1,
+              "ShiftDown": false,
+              "CommandType": 7,
+              "ConfirmCommand": true,
+              "AutomateType": -1,
+              "DisabledHelp": "",
+              "Help": "TXT_KEY_COMMAND_DELETE_HELP",
+              "ID": 629
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1002,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "turn.units-skip",
+      "params": null,
+      "layer": "known action",
+      "seconds": 0.034,
+      "result": {
+        "player": 0,
+        "linked_only": false,
+        "mission": "MISSION_SKIP",
+        "units": [
+          {
+            "id": 1002,
+            "type": "UNIT_WARRIOR",
+            "moves": 120
+          },
+          {
+            "id": 1003,
+            "type": "UNIT_WARRIOR",
+            "moves": 120
+          },
+          {
+            "id": 1004,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "moves": 180
+          }
+        ],
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "turn.blocking",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.038,
+      "result": {
+        "city_screen": false,
+        "notification_index": -1,
+        "turn_active": true,
+        "turn": 0,
+        "player": 0,
+        "blocking_name": "NO_ENDTURN_BLOCKING_TYPE",
+        "ui_can_end": true,
+        "can_end": true,
+        "blocking_type": -1
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "layer": "runtime query",
+      "seconds": 0.039,
+      "result": {
+        "items": [
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 35,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 34,
+            "x": 22,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 33,
+            "x": 23,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "layer": "runtime query",
+      "seconds": 0.039,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "schema": 1,
+        "turn": 0
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "query preserves selection",
+      "passed": true
+    },
+    {
+      "name": "explicit nonselected unit rejected",
+      "passed": false
+    },
+    {
+      "name": "query preserves selection",
+      "passed": true
+    },
+    {
+      "name": "explicit nonselected unit rejected",
+      "passed": false
+    },
+    {
+      "name": "query preserves selection",
+      "passed": true
+    },
+    {
+      "name": "explicit nonselected unit rejected",
+      "passed": true
+    },
+    {
+      "name": "refusal preserves selection",
+      "passed": true
+    },
+    {
+      "name": "selected settler exposes legal MISSION_FOUND",
+      "passed": true
+    },
+    {
+      "name": "normal founding consumes settler and creates owned city on same plot",
+      "passed": true
+    },
+    {
+      "name": "city exit reports normal world state",
+      "passed": true
+    },
+    {
+      "name": "normal CityView open",
+      "passed": true
+    },
+    {
+      "name": "CityView exit independent postcondition",
+      "passed": true
+    },
+    {
+      "name": "new selected unit lacks founding",
+      "passed": true
+    },
+    {
+      "name": "normal decision handling exposes ready-unit blocker",
+      "passed": true
+    },
+    {
+      "name": "ready-unit blocker cleared",
+      "passed": true
+    },
+    {
+      "name": "skip leaves unit plots unchanged",
+      "passed": true
+    }
+  ],
+  "lua_cursor": 86937,
+  "city": 1032,
+  "lua_after": {
+    "log": "lua",
+    "cursor": 111402,
+    "reset": false,
+    "text": "[625146.250] InGame: @@HJ@@{\"items\":[{\"type_id\":0,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1001,\"owner\":0,\"strength\":0,\"y\":34,\"x\":23,\"type\":\"UNIT_SETTLER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1002,\"owner\":0,\"strength\":8,\"y\":35,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1003,\"owner\":0,\"strength\":8,\"y\":34,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":141,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":180,\"max_hp\":100,\"max_moves_raw\":180,\"id\":1004,\"owner\":0,\"strength\":6,\"y\":33,\"x\":23,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625146.296] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1001,\"owner\":0,\"type\":\"UNIT_SETTLER\"},\"schema\":1,\"turn\":0}\r\n[625146.343] InGame: @@HJ@@{\"items\":[{\"visible\":true,\"type\":\"MISSION_FOUND\",\"handleable\":true,\"subtype\":7,\"id\":244,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":244,\"HotKey\":\"B\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_MISSION_BUILD_CITY\",\"HotKeyPriority\":1,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":14,\"OriginalIndex\":21,\"OrderPriority\":199,\"isPromotion\":false,\"Type\":\"MISSION_FOUND\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":21,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_BUILD_CITY_DISABLED_HELP\",\"Help\":\"TXT_KEY_MISSION_BUILD_CITY_HELP\",\"ID\":244}},{\"visible\":true,\"type\":\"INTERFACEMODE_MOVE_TO\",\"handleable\":true,\"subtype\":0,\"id\":278,\"displayed\":true,\"follow_up\":\"interface-mode\",\"metadata\":{\"ActionInfoIndex\":278,\"HotKey\":\"M\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_INTERFACEMODE_MOVE_TO\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":25,\"OriginalIndex\":3,\"OrderPriority\":197,\"isPromotion\":false,\"Type\":\"INTERFACEMODE_MOVE_TO\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":0,\"MissionType\":-1,\"InterfaceModeType\":3,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_INTERFACEMODE_MOVE_TO_HELP\",\"ID\":278}},{\"visible\":true,\"type\":\"MISSION_SKIP\",\"handleable\":true,\"subtype\":7,\"id\":285,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":285,\"HotKey\":\"Space Key\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":73,\"TextKey\":\"TXT_KEY_MISSION_SKIP\",\"HotKeyPriority\":1,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":57,\"OriginalIndex\":4,\"OrderPriority\":196,\"isPromotion\":false,\"Type\":\"MISSION_SKIP\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":4,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_SKIP_HELP\",\"ID\":285}},{\"visible\":true,\"type\":\"MISSION_SLEEP\",\"handleable\":true,\"subtype\":7,\"id\":333,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":333,\"HotKey\":\"F\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":85,\"TextKey\":\"TXT_KEY_MISSION_SLEEP\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":18,\"OriginalIndex\":5,\"OrderPriority\":150,\"isPromotion\":false,\"Type\":\"MISSION_SLEEP\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":5,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_SLEEP_HELP\",\"ID\":333}},{\"visible\":true,\"type\":\"COMMAND_DELETE\",\"handleable\":true,\"subtype\":1,\"id\":629,\"displayed\":true,\"follow_up\":\"confirmation\",\"metadata\":{\"ActionInfoIndex\":629,\"HotKey\":\"Delete\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_COMMAND_DELETE\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"\r\n[625146.343] InGame: @@HJ@@isBuild\":false,\"HotKeyVal\":108,\"OriginalIndex\":7,\"OrderPriority\":-1,\"isPromotion\":false,\"Type\":\"COMMAND_DELETE\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":1,\"MissionType\":-1,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":7,\"ConfirmCommand\":true,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_COMMAND_DELETE_HELP\",\"ID\":629}}],\"player\":0,\"more\":false,\"unit\":1001,\"scope\":\"UI selection\",\"schema\":1,\"turn\":0}\r\n[625146.390] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1001,\"owner\":0,\"type\":\"UNIT_SETTLER\"},\"schema\":1,\"turn\":0}\r\n[625146.484] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1001,\"owner\":0,\"type\":\"UNIT_SETTLER\"},\"schema\":1,\"turn\":0}\r\n[625146.531] InGame: @@HJ@@{\"items\":[],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625146.640] InGame: @@HJ@@{\"y\":34,\"player\":0,\"mission\":\"MISSION_FOUND\",\"expected_cities\":1,\"before_cities\":0,\"x\":23,\"type\":\"UNIT_SETTLER\",\"unit\":1001}\r\n[625146.734] InGame: @@HJ@@{\"items\":[{\"max_hp\":258,\"production_process\":false,\"queue_length\":0,\"id\":1032,\"owner\":0,\"occupied\":false,\"y\":34,\"x\":23,\"name\":\"Carthage\",\"production_key\":\"\",\"damage\":0,\"population\":1,\"capital\":true,\"puppet\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625146.734] CityView: GameInfo.UnitClasses[-1] is undefined\r\n[625146.781] InGame: @@HJ@@{\"items\":[{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1002,\"owner\":0,\"strength\":8,\"y\":35,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1003,\"owner\":0,\"strength\":8,\"y\":34,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":141,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":180,\"max_hp\":100,\"max_moves_raw\":180,\"id\":1004,\"owner\":0,\"strength\":6,\"y\":33,\"x\":23,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625146.828] InGame: @@HJ@@{\"city_screen\":true,\"player\":0,\"city\":{\"id\":1032,\"owner\":0,\"name\":\"Carthage\"},\"interface_mode\":1,\"schema\":1,\"turn\":0}\r\n[625183.500] InGame: @@HJ@@{\"city_screen\":true,\"player\":0,\"city\":{\"id\":1032,\"owner\":0,\"name\":\"Carthage\"},\"interface_mode\":1,\"schema\":1,\"turn\":0}\r\n[625183.546] InGame: @@HJ@@{\"player\":0,\"turn\":0,\"requested\":true}\r\n[625183.609] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1002,\"owner\":0,\"type\":\"UNIT_WARRIOR\"},\"schema\":1,\"turn\":0}\r\n[625183.656] InGame: @@HJ@@{\"turn\":0,\"player\":0,\"city\":1032,\"requested\":true}\r\n[625183.718] InGame: @@HJ@@{\"city_screen\":true,\"player\":0,\"city\":{\"id\":1032,\"owner\":0,\"name\":\"Carthage\"},\"interface_mode\":1,\"schema\":1,\"turn\":0}\r\n[625183.781] InGame: @@HJ@@{\"player\":0,\"turn\":0,\"requested\":true}\r\n[625183.828] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1002,\"owner\":0,\"type\":\"UNIT_WARRIOR\"},\"schema\":1,\"turn\":0}\r\n[625183.890] InGame: @@HJ@@{\"items\":[{\"id\":1,\"type\":\"TECH_POTTERY\",\"current\":false},{\"id\":2,\"type\":\"TECH_ANIMAL_HUSBANDRY\",\"current\":false},{\"id\":4,\"type\":\"TECH_MINING\",\"current\":false},{\"id\":8,\"type\":\"TECH_TRAPPING\",\"current\":false},{\"id\":9,\"type\":\"TECH_THE_WHEEL\",\"current\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625183.937] InGame: @@HJ@@{\"items\":[{\"id\":25,\"type\":\"BUILDING_MONUMENT\",\"kind\":\"building\"},{\"id\":191,\"type\":\"BUILDING_TOPHET\",\"kind\":\"building\"}],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":0}\r\n[625183.984] InGame: @@HJ@@{\"items\":[],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":0}\r\n[625184.031] InGame: @@HJ@@{\"items\":[{\"id\":1,\"type\":\"UNIT_WORKER\"},{\"id\":83,\"type\":\"UNIT_WARRIOR\"},{\"id\":92,\"type\":\"UNIT_INCAN_SLINGER\"},{\"id\":141,\"type\":\"UNIT_SHOSHONE_PATHFINDER\"}],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":0}\r\n[625184.078] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1002,\"owner\":0,\"type\":\"UNIT_WARRIOR\"},\"schema\":1,\"turn\":0}\r\n[625184.125] InGame: @@HJ@@{\"items\":[{\"visible\":true,\"type\":\"INTERFACEMODE_ATTACK\",\"handleable\":false,\"subtype\":0,\"id\":267,\"displayed\":true,\"follow_up\":\"interface-mode\",\"metadata\":{\"ActionInfoIndex\":267,\"HotKey\":\"Ctrl-A\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_INTERFACEMODE_ATTACK\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":13,\"OriginalIndex\":10,\"OrderPriority\":198,\"isPromotion\":false,\"Type\":\"INTERFACEMODE_ATTACK\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":true,\"SubType\":0,\"MissionType\":-1,\"InterfaceModeType\":10,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_INTERFACEMODE_ATTACK_DISABLED_HELP\",\"Help\":\"TXT_KEY_INTERFACEMODE_ATTACK_HELP\",\"ID\":267}},{\"visible\":true,\"type\":\"INTERFACEMODE_MOVE_TO\",\"handleable\":true,\"subtype\":0,\"id\":278,\"displayed\":true,\"follow_up\":\"interface-mode\",\"metadata\":{\"ActionInfoIndex\":278,\"HotKey\":\"M\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_INTERFACEMODE_MOVE_TO\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":25,\"OriginalIndex\":3,\"OrderPriority\":197,\"isPromotion\":false,\"Type\":\"INTERFACEMODE_MOVE_TO\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":0,\"MissionType\":-1,\"InterfaceModeType\":3,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_INTERFACEMODE_MOVE_TO_HELP\",\"ID\":278}},{\"visible\":true,\"type\":\"MISSION_SKIP\",\"handleable\":true,\"subtype\":7,\"id\":285,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":285,\"HotKey\":\"Space Key\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":73,\"TextKey\":\"TXT_KEY_MISSION_SKIP\",\"HotKeyPriority\":1,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":57,\"OriginalIndex\":4,\"OrderPriority\":196,\"isPromotion\":false,\"Type\":\"MISSION_SKIP\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":4,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_SKIP_HELP\",\"ID\":285}},{\"visible\":true,\"type\":\"MISSION_ALERT\",\"handleable\":true,\"subtype\":7,\"id\":307,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":307,\"HotKey\":\"A\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_MISSION_ALERT\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":13,\"OriginalIndex\":6,\"OrderPriority\":175,\"isPromotion\":false,\"Type\":\"MISSION_ALERT\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":6,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_ALERT_HELP\",\"ID\":307}},{\"visible\":true,\"type\":\"MISSION_FORTIFY\",\"handleable\":true,\"subtype\":7,\"id\":465,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":465,\"HotKey\":\"F\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":85,\"TextKey\":\"TXT_KEY_MISSION_FORTIFY\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":fal\r\n[625184.125] InGame: @@HJ@@se,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":18,\"OriginalIndex\":7,\"OrderPriority\":99,\"isPromotion\":false,\"Type\":\"MISSION_FORTIFY\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":7,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_FORTIFY_HELP\",\"ID\":465}},{\"visible\":true,\"type\":\"AUTOMATE_EXPLORE\",\"handleable\":true,\"subtype\":6,\"id\":527,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":527,\"HotKey\":\"E\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":17,\"OriginalIndex\":1,\"OrderPriority\":1,\"isPromotion\":false,\"Type\":\"AUTOMATE_EXPLORE\",\"CommandData\":1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":6,\"MissionType\":-1,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":2,\"ConfirmCommand\":false,\"AutomateType\":1,\"DisabledHelp\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE_DISABLED_HELP\",\"Help\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE_HELP\",\"ID\":527}},{\"visible\":true,\"type\":\"COMMAND_DELETE\",\"handleable\":true,\"subtype\":1,\"id\":629,\"displayed\":true,\"follow_up\":\"confirmation\",\"metadata\":{\"ActionInfoIndex\":629,\"HotKey\":\"Delete\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_COMMAND_DELETE\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":108,\"OriginalIndex\":7,\"OrderPriority\":-1,\"isPromotion\":false,\"Type\":\"COMMAND_DELETE\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":1,\"MissionType\":-1,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":7,\"ConfirmCommand\":true,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_COMMAND_DELETE_HELP\",\"ID\":629}}],\"player\":0,\"more\":false,\"unit\":1002,\"scope\":\"UI selection\",\"schema\":1,\"turn\":0}\r\n[625184.187] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":0,\"turn_active\":true,\"turn\":0,\"player\":0,\"blocking_name\":\"ENDTURN_BLOCKING_PRODUCTION\",\"ui_can_end\":false,\"can_end\":false,\"blocking_type\":2}\r\n[625222.546] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":0,\"turn_active\":true,\"turn\":0,\"player\":0,\"blocking_name\":\"ENDTURN_BLOCKING_PRODUCTION\",\"ui_can_end\":false,\"can_end\":false,\"blocking_type\":2}\r\n[625222.593] InGame: @@HJ@@{\"items\":[{\"id\":25,\"type\":\"BUILDING_MONUMENT\",\"kind\":\"building\"},{\"id\":191,\"type\":\"BUILDING_TOPHET\",\"kind\":\"building\"}],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":0}\r\n[625222.640] InGame: @@HJ@@{\"player\":0,\"city\":1032,\"requested\":\"BUILDING_MONUMENT\",\"id\":25,\"order\":1}\r\n[625222.687] InGame: @@HJ@@{\"player\":0,\"city\":1032,\"building\":25,\"queue\":[{\"index\":0,\"item\":25,\"order\":1,\"save\":false,\"data\":-1,\"rush\":false}],\"turn\":0}\r\n[625222.734] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":1,\"turn_active\":true,\"turn\":0,\"player\":0,\"blocking_name\":\"ENDTURN_BLOCKING_RESEARCH\",\"ui_can_end\":false,\"can_end\":false,\"blocking_type\":1}\r\n[625222.781] InGame: @@HJ@@{\"items\":[{\"id\":1,\"type\":\"TECH_POTTERY\",\"current\":false},{\"id\":2,\"type\":\"TECH_ANIMAL_HUSBANDRY\",\"current\":false},{\"id\":4,\"type\":\"TECH_MINING\",\"current\":false},{\"id\":8,\"type\":\"TECH_TRAPPING\",\"current\":false},{\"id\":9,\"type\":\"TECH_THE_WHEEL\",\"current\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625222.828] InGame: @@HJ@@{\"id\":1,\"player\":0,\"accepted\":true,\"requested\":\"TECH_POTTERY\"}\r\n[625222.875] InGame: @@HJ@@{\"player\":0,\"queue\":[{\"id\":1,\"type\":\"TECH_POTTERY\",\"position\":1}],\"length\":1,\"current\":1,\"turn\":0}\r\n[625222.921] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":-1,\"turn_active\":true,\"turn\":0,\"player\":0,\"blocking_name\":\"ENDTURN_BLOCKING_UNITS\",\"ui_can_end\":false,\"can_end\":false,\"blocking_type\":3}\r\n[625222.968] InGame: @@HJ@@{\"items\":[{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1002,\"owner\":0,\"strength\":8,\"y\":35,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1003,\"owner\":0,\"strength\":8,\"y\":34,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":141,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":180,\"max_hp\":100,\"max_moves_raw\":180,\"id\":1004,\"owner\":0,\"strength\":6,\"y\":33,\"x\":23,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625223.015] InGame: @@HJ@@{\"items\":[{\"visible\":true,\"type\":\"INTERFACEMODE_ATTACK\",\"handleable\":false,\"subtype\":0,\"id\":267,\"displayed\":true,\"follow_up\":\"interface-mode\",\"metadata\":{\"ActionInfoIndex\":267,\"HotKey\":\"Ctrl-A\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_INTERFACEMODE_ATTACK\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":13,\"OriginalIndex\":10,\"OrderPriority\":198,\"isPromotion\":false,\"Type\":\"INTERFACEMODE_ATTACK\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":true,\"SubType\":0,\"MissionType\":-1,\"InterfaceModeType\":10,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_INTERFACEMODE_ATTACK_DISABLED_HELP\",\"Help\":\"TXT_KEY_INTERFACEMODE_ATTACK_HELP\",\"ID\":267}},{\"visible\":true,\"type\":\"INTERFACEMODE_MOVE_TO\",\"handleable\":true,\"subtype\":0,\"id\":278,\"displayed\":true,\"follow_up\":\"interface-mode\",\"metadata\":{\"ActionInfoIndex\":278,\"HotKey\":\"M\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_INTERFACEMODE_MOVE_TO\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":25,\"OriginalIndex\":3,\"OrderPriority\":197,\"isPromotion\":false,\"Type\":\"INTERFACEMODE_MOVE_TO\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":0,\"MissionType\":-1,\"InterfaceModeType\":3,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_INTERFACEMODE_MOVE_TO_HELP\",\"ID\":278}},{\"visible\":true,\"type\":\"MISSION_SKIP\",\"handleable\":true,\"subtype\":7,\"id\":285,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":285,\"HotKey\":\"Space Key\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":73,\"TextKey\":\"TXT_KEY_MISSION_SKIP\",\"HotKeyPriority\":1,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":57,\"OriginalIndex\":4,\"OrderPriority\":196,\"isPromotion\":false,\"Type\":\"MISSION_SKIP\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":4,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_SKIP_HELP\",\"ID\":285}},{\"visible\":true,\"type\":\"MISSION_ALERT\",\"handleable\":true,\"subtype\":7,\"id\":307,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":307,\"HotKey\":\"A\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_MISSION_ALERT\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":13,\"OriginalIndex\":6,\"OrderPriority\":175,\"isPromotion\":false,\"Type\":\"MISSION_ALERT\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":6,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_ALERT_HELP\",\"ID\":307}},{\"visible\":true,\"type\":\"MISSION_FORTIFY\",\"handleable\":true,\"subtype\":7,\"id\":465,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":465,\"HotKey\":\"F\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":85,\"TextKey\":\"TXT_KEY_MISSION_FORTIFY\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":fal\r\n[625223.015] InGame: @@HJ@@se,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":18,\"OriginalIndex\":7,\"OrderPriority\":99,\"isPromotion\":false,\"Type\":\"MISSION_FORTIFY\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":7,\"MissionType\":7,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":-1,\"ConfirmCommand\":false,\"AutomateType\":-1,\"DisabledHelp\":\"TXT_KEY_MISSION_DISABLED_CANNOT_END_TURN\",\"Help\":\"TXT_KEY_MISSION_FORTIFY_HELP\",\"ID\":465}},{\"visible\":true,\"type\":\"AUTOMATE_EXPLORE\",\"handleable\":true,\"subtype\":6,\"id\":527,\"displayed\":true,\"follow_up\":\"action-specific; not determined\",\"metadata\":{\"ActionInfoIndex\":527,\"HotKey\":\"E\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":17,\"OriginalIndex\":1,\"OrderPriority\":1,\"isPromotion\":false,\"Type\":\"AUTOMATE_EXPLORE\",\"CommandData\":1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":6,\"MissionType\":-1,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":2,\"ConfirmCommand\":false,\"AutomateType\":1,\"DisabledHelp\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE_DISABLED_HELP\",\"Help\":\"TXT_KEY_ACTION_AUTOMATE_EXPLORE_HELP\",\"ID\":527}},{\"visible\":true,\"type\":\"COMMAND_DELETE\",\"handleable\":true,\"subtype\":1,\"id\":629,\"displayed\":true,\"follow_up\":\"confirmation\",\"metadata\":{\"ActionInfoIndex\":629,\"HotKey\":\"Delete\",\"AltDownAlt\":false,\"ShiftDownAlt\":false,\"MissionData\":-1,\"HotKeyValAlt\":-1,\"TextKey\":\"TXT_KEY_COMMAND_DELETE\",\"HotKeyPriority\":0,\"HotKeyPriorityAlt\":0,\"AltDown\":false,\"CtrlDownAlt\":false,\"isBuild\":false,\"HotKeyVal\":108,\"OriginalIndex\":7,\"OrderPriority\":-1,\"isPromotion\":false,\"Type\":\"COMMAND_DELETE\",\"CommandData\":-1,\"Visible\":true,\"ControlType\":-1,\"CtrlDown\":false,\"SubType\":1,\"MissionType\":-1,\"InterfaceModeType\":-1,\"ShiftDown\":false,\"CommandType\":7,\"ConfirmCommand\":true,\"AutomateType\":-1,\"DisabledHelp\":\"\",\"Help\":\"TXT_KEY_COMMAND_DELETE_HELP\",\"ID\":629}}],\"player\":0,\"more\":false,\"unit\":1002,\"scope\":\"UI selection\",\"schema\":1,\"turn\":0}\r\n[625223.062] InGame: @@HJ@@{\"player\":0,\"linked_only\":false,\"mission\":\"MISSION_SKIP\",\"units\":[{\"id\":1002,\"type\":\"UNIT_WARRIOR\",\"moves\":120},{\"id\":1003,\"type\":\"UNIT_WARRIOR\",\"moves\":120},{\"id\":1004,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"moves\":180}],\"turn\":0}\r\n[625223.109] InGame: @@HJ@@{\"city_screen\":false,\"notification_index\":-1,\"turn_active\":true,\"turn\":0,\"player\":0,\"blocking_name\":\"NO_ENDTURN_BLOCKING_TYPE\",\"ui_can_end\":true,\"can_end\":true,\"blocking_type\":-1}\r\n[625223.156] InGame: @@HJ@@{\"items\":[{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1002,\"owner\":0,\"strength\":8,\"y\":35,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1003,\"owner\":0,\"strength\":8,\"y\":34,\"x\":22,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":141,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":180,\"max_hp\":100,\"max_moves_raw\":180,\"id\":1004,\"owner\":0,\"strength\":6,\"y\":33,\"x\":23,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":0}\r\n[625223.218] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"schema\":1,\"turn\":0}\r\n"
+  },
+  "harness_corrections": "Two early expected-refusal assertions checked the wrong error text/code. Both were harness-only failures before any gameplay write. Existing relay returns LUA_EXECUTION_ERROR with message ERR:; corrected check and independent unchanged-selection assertion passed. Raw earlier assertions are retained.",
+  "session_end": "All requested main gameplay checks completed on turn 0 before interruption; user later closed this game. A new session performs only remaining read-only checks. No old IDs reused to mutate the new session.",
+  "latest_assertions": {
+    "query preserves selection": true,
+    "explicit nonselected unit rejected": true,
+    "refusal preserves selection": true,
+    "selected settler exposes legal MISSION_FOUND": true,
+    "normal founding consumes settler and creates owned city on same plot": true,
+    "city exit reports normal world state": true,
+    "normal CityView open": true,
+    "CityView exit independent postcondition": true,
+    "new selected unit lacks founding": true,
+    "normal decision handling exposes ready-unit blocker": true,
+    "ready-unit blocker cleared": true,
+    "skip leaves unit plots unchanged": true
+  }
+}

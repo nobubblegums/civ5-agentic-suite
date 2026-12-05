@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-26",
+  "status": "STATIC_VALIDATED",
+  "files_changed": [
+    "~/.codex/skills/vp-live-test/SKILL.md",
+    "~/work/vp/civ5-automation/live/civ5_live.py",
+    "~/work/vp/civ5-automation/live/tests/test_operator.py",
+    "~/work/vp/civ5-automation/live/README.md",
+    "~/work/vp/civ5-automation/live/validation/operator-efficiency-runtime.json",
+    "~/work/vp/civ5-automation/live/validation/operator-efficiency-static.json"
+  ],
+  "cursor_only": {
+    "command": "logs lua --cursor-only",
+    "output": {
+      "log": "lua",
+      "cursor": 76230,
+      "reset": false
+    },
+    "implementation": "WSL CLI selects log/cursor/reset from the existing relay response; no relay/transport changes, no response mutation. Normal and incremental logs retain their full response. Log commands no longer load recipes."
+  },
+  "validation": {
+    "helper_and_cli_tests": 50,
+    "catalog_recipes": 77,
+    "lua_templates": 67,
+    "catalog": "STATIC_VALIDATED",
+    "vp_live_test_skill": "passed",
+    "civ5_runtime_control": "unchanged; validator not rerun",
+    "lua51_compilation": "NOT_TESTED: luac5.1 unavailable",
+    "protected_files_and_recipe_lua_hashes": "unchanged"
+  },
+  "end_turn_flow": [
+    "confirmed turn.end preflight refusal",
+    "turn.blocking",
+    "if city_screen=true: city.exit then turn.blocking, require city_screen=false",
+    "if ENDTURN_BLOCKING_UNITS remains and skip authorized: turn.units-skip then independent turn.blocking",
+    "retry turn.end once only after confirmed refusal/clearance",
+    "wait-turn BASELINE; never replay acknowledged/uncertain dispatch"
+  ],
+  "runtime": {
+    "status": "RUNTIME_TESTED",
+    "evidence": "validation/operator-efficiency-runtime.json",
+    "no_discovery_commands": true,
+    "one_cursor_only_baseline": true,
+    "incremental_reads": 1,
+    "incremental_cursor": 78064,
+    "reset": false,
+    "log_characters": 1834,
+    "unexpected_lua_error_lines": [],
+    "cityview_branch": "NOT_TESTED: CityView already closed; not opened artificially.",
+    "units_blocker_cleared": true,
+    "turn_advanced": false
+  },
+  "source_research": {
+    "manual_game_source_files": [],
+    "manual_binding_files": [],
+    "manual_cpp_files": [],
+    "relay_source_files": [],
+    "note": "Only the WSL runner, relevant tests and workflow/docs were inspected for the CLI change. The existing catalog validator still performs its usual pinned source-symbol integrity checks; no new game/API/source investigation occurred."
+  },
+  "preserved": {
+    "root_agents": true,
+    "other_skills_and_shared_references": true,
+    "runtime_control_skill": true,
+    "catalog_and_action_semantics": true,
+    "all_lua_mechanisms": true,
+    "relay_transport": true,
+    "committed": false
+  },
+  "remaining_out_of_scope_overhead": [
+    "Cursor-only mode still receives the existing bounded relay log response before suppressing its body in WSL; avoiding those transport bytes would require a relay change.",
+    "Independent CLI processes still perform their normal route/token/readiness setup; persistent sessions or batch orchestration were intentionally not introduced."
+  ]
+}

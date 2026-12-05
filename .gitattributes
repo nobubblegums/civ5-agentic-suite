@@ -1,0 +1,2 @@
+# Preserve payload bytes so manifest hashes remain stable on Windows and Linux.
+* -text

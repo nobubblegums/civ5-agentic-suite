@@ -1,0 +1,24 @@
+{
+  "id": "20261030-013044-sqlite-batch-lifecycle",
+  "profile": "VP 5.4.8 / 7307aefdf985a4f401a7996a896283557b896e2b; Task 1U / Task 2U-B source evidence only",
+  "category": "api_contract",
+  "claim": "VP 5.4.8 SqliteLogger implicitly prepends GameId/Turn; BeginLogBatch captures both once for the entire batch. Row submission may only buffer: writes occur at the configured row cap or explicit flush(), and destruction discards any remaining buffer rather than flushing. A batch must not be assumed to acquire fresh turn/game identity for each submitted row. RegisterTable drops/recreates its named table when the declared schema differs, so changing a table schema in place loses that table history. flush() attempts a commit after individual insert failures without an explicit rollback path; callers must not treat it as whole-batch validation. These are source contracts, not runtime-tested durability guarantees.",
+  "novelty": "extends_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VERIFIED_IN_SOURCE: ~/civ5/baseline/vox-populi/5.4.8/CvGameCoreDLL_Expansion2/SqliteLogger.cpp, RegisterTable, BeginLogBatch, BatchWriter::flush and RowBuilder::addRowToBatch; SqliteLogger.h BatchWriter lifetime documentation. These generic semantics predate the Task 2U patch."
+    },
+    {
+      "kind": "source",
+      "summary": "Task 2U-B handoff Backend and lifecycle section applies explicit scope flushes and versioned table names. Canonical ai/infrastructure/observability.md and ai/logging-coverage.md record the backend/gates but omit these API lifecycle and schema-loss details. No COMPILED or RUNTIME_TESTED evidence."
+    }
+  ],
+  "candidate_destination": "~/civ5/docs/audits/ai/infrastructure/observability.md",
+  "review": {
+    "state": "PROMOTED",
+    "reviewed_at": "2026-10-30T01:39:35Z",
+    "note": "Pinned 5.4.8 source verified; static models remain explicitly distinct from native compilation and runtime evidence.",
+    "promoted_destination": "~/civ5/docs/audits/ai/infrastructure/observability.md"
+  }
+}

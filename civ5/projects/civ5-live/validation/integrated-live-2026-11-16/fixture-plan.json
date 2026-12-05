@@ -1,0 +1,5 @@
+[
+  {"recipe":"scenario.plot.inspect","params":{"x":54,"y":30}},
+  {"recipe":"scenario.unit.inspect","params":{"player":0,"unit":1002,"promotions":true}},
+  {"recipe":"scenario.player.resource.inspect","params":{"player":0,"resource":"RESOURCE_PAPER"}}
+]

@@ -1,0 +1,146 @@
+{
+  "date": "2026-10-26",
+  "status": "STATIC_VALIDATED",
+  "tests": {
+    "helper_unittest": 46,
+    "catalog_recipes": 77,
+    "lua_templates": 67,
+    "skills": [
+      "vp-live-test",
+      "civ5-runtime-control"
+    ],
+    "lua51_compiler": "NOT_TESTED: unavailable"
+  },
+  "action_semantics_vocabulary": [
+    "HUMAN_SEMANTIC",
+    "DIRECT_GAMEPLAY_API",
+    "TEST_INSTRUMENTATION",
+    "SCENARIO_SETUP"
+  ],
+  "classification_counts": {
+    "READ_ONLY/OBSERVATION": 35,
+    "TEST_INSTRUMENTATION": 5,
+    "HUMAN_SEMANTIC": 22,
+    "SCENARIO_SETUP": 14,
+    "DIRECT_GAMEPLAY_API": 1
+  },
+  "classifications": {
+    "gold.change": "TEST_INSTRUMENTATION",
+    "gold.roundtrip": "TEST_INSTRUMENTATION",
+    "research.queue": "TEST_INSTRUMENTATION",
+    "production.queue": "TEST_INSTRUMENTATION",
+    "turn.end": "HUMAN_SEMANTIC",
+    "game.start": "HUMAN_SEMANTIC",
+    "game.stop": "HUMAN_SEMANTIC",
+    "game.restart": "HUMAN_SEMANTIC",
+    "exit.confirm": "HUMAN_SEMANTIC",
+    "frontend.mods-open": "HUMAN_SEMANTIC",
+    "frontend.mods-continue": "HUMAN_SEMANTIC",
+    "frontend.mods-single": "HUMAN_SEMANTIC",
+    "frontend.mods-setup": "HUMAN_SEMANTIC",
+    "frontend.mods-start": "HUMAN_SEMANTIC",
+    "frontend.complete-load": "HUMAN_SEMANTIC",
+    "frontend.start-modded": "HUMAN_SEMANTIC",
+    "frontend.return-menu": "HUMAN_SEMANTIC",
+    "frontend.save-open": "HUMAN_SEMANTIC",
+    "frontend.save-load": "HUMAN_SEMANTIC",
+    "frontend.enable-mod": "HUMAN_SEMANTIC",
+    "scenario.unit.spawn": "SCENARIO_SETUP",
+    "scenario.tech.set": "SCENARIO_SETUP",
+    "scenario.building.set": "SCENARIO_SETUP",
+    "scenario.city.found": "SCENARIO_SETUP",
+    "scenario.city.population": "SCENARIO_SETUP",
+    "scenario.unit.heal": "SCENARIO_SETUP",
+    "scenario.city.heal": "SCENARIO_SETUP",
+    "scenario.unit.moves": "SCENARIO_SETUP",
+    "scenario.unit.attacks": "SCENARIO_SETUP",
+    "scenario.unit.xp": "SCENARIO_SETUP",
+    "scenario.unit.promotion": "SCENARIO_SETUP",
+    "scenario.plot.terrain": "SCENARIO_SETUP",
+    "scenario.plot.feature": "SCENARIO_SETUP",
+    "scenario.plot.resource": "SCENARIO_SETUP",
+    "unit.found-city": "DIRECT_GAMEPLAY_API",
+    "city.exit": "HUMAN_SEMANTIC",
+    "turn.units-skip": "HUMAN_SEMANTIC",
+    "relay.error-smoke": "TEST_INSTRUMENTATION",
+    "city.open": "HUMAN_SEMANTIC",
+    "research.choose": "HUMAN_SEMANTIC",
+    "production.choose": "HUMAN_SEMANTIC",
+    "unit.found-city-action": "HUMAN_SEMANTIC"
+  },
+  "new_recipes": {
+    "research.choose": "RUNTIME_TESTED",
+    "production.choose": "RUNTIME_TESTED (building branch); unit branch NOT_TESTED live",
+    "unit.found-city-action": "SOURCE_VERIFIED; NOT_TESTED live, no settler available"
+  },
+  "sources_opened_manually": {
+    "UI Lua": [
+      {
+        "path": "vp-5_4_8/UI_bc1/TechTree/TechTree.lua",
+        "symbols": [
+          "Network_SendResearch",
+          "CanResearch"
+        ]
+      },
+      {
+        "path": "vp-5_4_8/(3a) VP - EUI Compatibility Files/ImprovedTechTree/TechTree.lua",
+        "symbols": [
+          "TechSelected",
+          "Network_SendResearch"
+        ]
+      },
+      {
+        "path": "vp-5_4_8/(3a) VP - EUI Compatibility Files/LUA/CityView.lua",
+        "symbols": [
+          "doCityPushOrder",
+          "handleBuildOrder",
+          "canCityFulfillOrder"
+        ]
+      },
+      {
+        "path": "vp-5_4_8/(3a) VP - EUI Compatibility Files/LUA/UnitPanel.lua",
+        "symbols": [
+          "OnUnitActionClicked",
+          "Game.HandleAction"
+        ]
+      }
+    ],
+    "Lua binding": [
+      {
+        "path": "vp-5_4_8/CvGameCoreDLL_Expansion2/Lua/CvLuaUnit.cpp",
+        "symbols": [
+          "Method(IsSelected)",
+          "CvLuaUnit::lIsSelected"
+        ],
+        "reason": "Selection-group safety for the narrow founding action; registered zero-argument boolean getter. Live read returned one selected owned unit."
+      }
+    ],
+    "C++ implementation": [],
+    "external implementation": []
+  },
+  "source_scope_note": "Only exact UI call sites and the IsSelected Lua bridge were opened; no broad source/external search or underlying C++ implementation trace. Automated existing catalog integrity checks still read legacy pinned evidence including C++ symbols.",
+  "runtime_evidence": "validation/human-semantic-runtime.json",
+  "runtime_result": {
+    "research": "TECH_ANIMAL_HUSBANDRY current; known tech membership unchanged",
+    "production": "BUILDING_SHRINE added behind BUILDING_MONUMENT in city 1032 Seoul",
+    "normal_operator_never_called_instrumentation_recipes": true,
+    "turn_advanced": false,
+    "selection_changed": false,
+    "lua_log_reset": false,
+    "unexpected_lua_errors": false
+  },
+  "scope": {
+    "root_agents_and_shared_references_unchanged": true,
+    "execution_policy_unchanged": true,
+    "instrumentation_templates_retained": true,
+    "vp_game_source_modified": false,
+    "transport_modified": false,
+    "committed": false
+  },
+  "remaining_gaps": [
+    "Full normal founding runtime test needs an available ordinary selected settler; it refuses group selection or confirmation/interface-mode ambiguity.",
+    "Production unit branch is source-backed and orchestration-tested but was not selected in the live smoke.",
+    "Non-EUI-specific queue conventions were not newly runtime-tested.",
+    "No Lua 5.1 compiler was available; exercised research/production templates ran in Civ V."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "task": "Focused external helper reuse, read-only snapshots first",
+  "consistency": {
+    "status": "STATIC_VALIDATED",
+    "recipes": 63,
+    "lua_templates": 53,
+    "source_revision": "7307aefdf985a4f401a7996a896283557b896e2b",
+    "lua51_compilation": "NOT_TESTED: luac5.1 unavailable",
+    "problems": []
+  },
+  "tests": {
+    "passed": true,
+    "output": "----------------------------------------------------------------------\nRan 35 tests in 0.028s\n\nOK"
+  },
+  "python_compilation": {
+    "passed": true,
+    "output": ""
+  },
+  "recipes_added": [
+    "snapshot.player",
+    "snapshot.cities",
+    "snapshot.units",
+    "snapshot.city",
+    "snapshot.city.plots",
+    "snapshot.city.buildings",
+    "snapshot.unit.promotions",
+    "snapshot.techs",
+    "snapshot.resources",
+    "snapshot.empire"
+  ],
+  "api_contracts_checked": 112,
+  "source_license_review": {
+    "civ5_mcp": {
+      "license": "MIT",
+      "mode": "ADAPTED_WITH_NOTICE",
+      "revision": "91ac3ca81aa08573233e68fcdb0cb35720b8ee96"
+    },
+    "linux_mcp": {
+      "license": "MIT",
+      "mode": "ADAPTED_WITH_NOTICE",
+      "revision": "63a25badfe67ece575fa3390edf6a07a85f237a1"
+    },
+    "deorum": {
+      "license": "CC-BY-NC-SA-4.0",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "revision": "e2d1cf2c2a32c3b469da04147b446122cf3edea2"
+    },
+    "vern": {
+      "license": "MIT",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "revision": "97c88651d6b8a72bce37d55abcfd622fa3c15642"
+    },
+    "ige": {
+      "license": "GPL-3.0 (source headers)",
+      "mode": "REFERENCE_ONLY_NO_CODE_COPIED",
+      "revision": "local mod version 46"
+    }
+  },
+  "runtime": "NOT_TESTED: no Civ V or relay requests performed during this task",
+  "scope": "No new transport, MCP server, external package, skill, Windows access, or VP/Civ V source modifications."
+}

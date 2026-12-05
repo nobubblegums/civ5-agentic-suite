@@ -1,0 +1,815 @@
+{
+  "date": "2026-10-26",
+  "observations": [
+    {
+      "recipe": "identity",
+      "params": null,
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          }
+        ]
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "params": null,
+      "result": {
+        "player": {
+          "capital": {
+            "id": 1032,
+            "name": "Seoul"
+          },
+          "turn_active": true,
+          "alive": true,
+          "gold": 6,
+          "id": 0,
+          "human": true,
+          "cities": 1,
+          "gold_times100": 600
+        },
+        "vp_gold_api": true,
+        "turn": 1,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1002,
+          "owner": 0,
+          "type": "UNIT_WARRIOR"
+        },
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "snapshot.units",
+      "params": {
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 26,
+            "x": 11,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 27,
+            "x": 10,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 27,
+            "x": 12,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "snapshot.cities",
+      "params": {
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "max_hp": 258,
+            "production_process": false,
+            "queue_length": 1,
+            "id": 1032,
+            "owner": 0,
+            "occupied": false,
+            "production_turns": 10,
+            "y": 27,
+            "x": 11,
+            "name": "Seoul",
+            "production_key": "TXT_KEY_BUILDING_MONUMENT_DESC",
+            "damage": 0,
+            "population": 1,
+            "capital": true,
+            "puppet": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "research.inspect",
+      "params": null,
+      "result": {
+        "player": 0,
+        "queue": [
+          {
+            "id": 1,
+            "type": "TECH_POTTERY",
+            "position": 1
+          }
+        ],
+        "length": 1,
+        "current": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "research.available",
+      "params": {
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "id": 1,
+            "type": "TECH_POTTERY",
+            "current": true
+          },
+          {
+            "id": 2,
+            "type": "TECH_ANIMAL_HUSBANDRY",
+            "current": false
+          },
+          {
+            "id": 4,
+            "type": "TECH_MINING",
+            "current": false
+          },
+          {
+            "id": 8,
+            "type": "TECH_TRAPPING",
+            "current": false
+          },
+          {
+            "id": 9,
+            "type": "TECH_THE_WHEEL",
+            "current": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "snapshot.techs",
+      "params": {
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "team": 0,
+            "type": "TECH_AGRICULTURE",
+            "id": 0
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "research.choose",
+      "params": {
+        "tech": "TECH_ANIMAL_HUSBANDRY"
+      },
+      "result": {
+        "action": {
+          "id": 2,
+          "player": 0,
+          "turn": 1,
+          "requested": "TECH_ANIMAL_HUSBANDRY"
+        },
+        "observed": {
+          "player": 0,
+          "queue": [
+            {
+              "id": 2,
+              "type": "TECH_ANIMAL_HUSBANDRY",
+              "position": 1
+            }
+          ],
+          "length": 1,
+          "current": 2,
+          "turn": 1
+        }
+      }
+    },
+    {
+      "recipe": "research.inspect",
+      "params": {
+        "player": 0
+      },
+      "result": {
+        "player": 0,
+        "queue": [
+          {
+            "id": 2,
+            "type": "TECH_ANIMAL_HUSBANDRY",
+            "position": 1
+          }
+        ],
+        "length": 1,
+        "current": 2,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "snapshot.techs",
+      "params": {
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "team": 0,
+            "type": "TECH_AGRICULTURE",
+            "id": 0
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "production.inspect",
+      "params": {
+        "city": 1032
+      },
+      "result": {
+        "player": 0,
+        "city": 1032,
+        "building": 25,
+        "queue": [
+          {
+            "index": 0,
+            "item": 25,
+            "order": 1,
+            "save": false,
+            "data": -1,
+            "rush": false
+          }
+        ],
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "city.constructible",
+      "params": {
+        "city": 1032,
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "id": 25,
+            "type": "BUILDING_MONUMENT",
+            "kind": "building"
+          },
+          {
+            "id": 95,
+            "type": "BUILDING_SHRINE",
+            "kind": "building"
+          }
+        ],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "city.trainable",
+      "params": {
+        "city": 1032,
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "id": 1,
+            "type": "UNIT_WORKER"
+          },
+          {
+            "id": 83,
+            "type": "UNIT_WARRIOR"
+          },
+          {
+            "id": 92,
+            "type": "UNIT_INCAN_SLINGER"
+          },
+          {
+            "id": 141,
+            "type": "UNIT_SHOSHONE_PATHFINDER"
+          }
+        ],
+        "player": 0,
+        "city": 1032,
+        "more": false,
+        "scope": "production; purchase eligibility is separate",
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "production.choose",
+      "params": {
+        "city": 1032,
+        "kind": "building",
+        "type": "BUILDING_SHRINE"
+      },
+      "result": {
+        "action": {
+          "player": 0,
+          "city": 1032,
+          "requested": "BUILDING_SHRINE",
+          "id": 95,
+          "before_queue": [
+            {
+              "order": 1,
+              "item": 25
+            }
+          ],
+          "order": 1,
+          "turn": 1
+        },
+        "observed": {
+          "player": 0,
+          "city": 1032,
+          "building": 25,
+          "queue": [
+            {
+              "index": 0,
+              "item": 25,
+              "order": 1,
+              "save": false,
+              "data": -1,
+              "rush": false
+            },
+            {
+              "index": 1,
+              "item": 95,
+              "order": 1,
+              "save": false,
+              "data": -1,
+              "rush": false
+            }
+          ],
+          "turn": 1
+        }
+      }
+    },
+    {
+      "recipe": "production.inspect",
+      "params": {
+        "player": 0,
+        "city": 1032
+      },
+      "result": {
+        "player": 0,
+        "city": 1032,
+        "building": 25,
+        "queue": [
+          {
+            "index": 0,
+            "item": 25,
+            "order": 1,
+            "save": false,
+            "data": -1,
+            "rush": false
+          },
+          {
+            "index": 1,
+            "item": 95,
+            "order": 1,
+            "save": false,
+            "data": -1,
+            "rush": false
+          }
+        ],
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "unit.actions",
+      "params": {
+        "unit": 1002,
+        "limit": 50
+      },
+      "result": {
+        "items": [
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_ATTACK",
+            "subtype": 0,
+            "id": 267,
+            "handleable": false,
+            "follow_up": "interface-mode",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "InterfaceModeType": 10
+            }
+          },
+          {
+            "visible": true,
+            "type": "INTERFACEMODE_MOVE_TO",
+            "subtype": 0,
+            "id": 278,
+            "handleable": true,
+            "follow_up": "interface-mode",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "InterfaceModeType": 3
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_SKIP",
+            "subtype": 7,
+            "id": 285,
+            "handleable": true,
+            "follow_up": "unknown",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "MissionType": 4
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_ALERT",
+            "subtype": 7,
+            "id": 307,
+            "handleable": true,
+            "follow_up": "unknown",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "MissionType": 6
+            }
+          },
+          {
+            "visible": true,
+            "type": "MISSION_FORTIFY",
+            "subtype": 7,
+            "id": 465,
+            "handleable": true,
+            "follow_up": "unknown",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "MissionType": 7
+            }
+          },
+          {
+            "visible": true,
+            "type": "AUTOMATE_EXPLORE",
+            "subtype": 6,
+            "id": 527,
+            "handleable": true,
+            "follow_up": "unknown",
+            "displayed": true,
+            "confirm_command": false,
+            "identifiers": {
+              "AutomateType": 1,
+              "CommandData": 1,
+              "CommandType": 2
+            }
+          },
+          {
+            "visible": true,
+            "type": "COMMAND_DELETE",
+            "subtype": 1,
+            "id": 629,
+            "handleable": true,
+            "follow_up": "confirmation",
+            "displayed": true,
+            "confirm_command": true,
+            "identifiers": {
+              "CommandType": 7
+            }
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "unit": 1002,
+        "scope": "UI selection",
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "ui.selection",
+      "params": null,
+      "result": {
+        "city_screen": false,
+        "player": 0,
+        "interface_mode": 1,
+        "unit": {
+          "id": 1002,
+          "owner": 0,
+          "type": "UNIT_WARRIOR"
+        },
+        "schema": 1,
+        "turn": 1
+      }
+    },
+    {
+      "recipe": "snapshot",
+      "params": null,
+      "result": {
+        "player": {
+          "capital": {
+            "id": 1032,
+            "name": "Seoul"
+          },
+          "turn_active": true,
+          "alive": true,
+          "gold": 6,
+          "id": 0,
+          "human": true,
+          "cities": 1,
+          "gold_times100": 600
+        },
+        "vp_gold_api": true,
+        "turn": 1,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    }
+  ],
+  "scripts": [
+    {
+      "script": "local P={};\nlocal mods={}\nfor _,m in pairs(Modding.GetActivatedMods()) do\n mods[#mods+1]={id=m.ID, version=m.Version,\n name=Modding.GetModProperty(m.ID,m.Version,\"Name\"),\n teaser=Modding.GetModProperty(m.ID,m.Version,\"Teaser\")}\nend\nreturn {engine=UI.GetVersionInfo(), mods=mods, dll_guid=Game.GetDllGuid and Game.GetDllGuid() or nil}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil};\nif not Game or not Players then return {ready=false} end\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=Players[id]\nif not p then return {ready=false, turn=Game.GetGameTurn()} end\nlocal c=p:GetCapitalCity()\nreturn {ready=true, turn=Game.GetGameTurn(), active_player=Game.GetActivePlayer(),\n pause_player=Game.GetPausePlayer(), vp_gold_api=type(p.GetGoldTimes100)==\"function\",\n player={id=id, gold=p:GetGold(), gold_times100=p.GetGoldTimes100 and p:GetGoldTimes100() or nil,\n alive=p:IsAlive(), human=p:IsHuman(), turn_active=p:IsTurnActive(), cities=p:GetNumCities(),\n capital=c and {id=c:GetID(), name=c:GetName()} or nil}}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={};\nlocal u=UI.GetHeadSelectedUnit()\nlocal c=UI.GetHeadSelectedCity()\nreturn {schema=1,player=Game.GetActivePlayer(),turn=Game.GetGameTurn(),city_screen=UI.IsCityScreenUp(),interface_mode=UI.GetInterfaceMode(),unit=u and {id=u:GetID(),owner=u:GetOwner(),type=GameInfo.Units[u:GetUnitType()].Type},city=c and {id=c:GetID(),owner=c:GetOwner(),name=c:GetName()}}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- MIT adaptation; copyright/changes/provenance: THIRD_PARTY_NOTICES.md, helper-sources.json.\nlocal id=P.player or Game.GetActivePlayer();local p=assert(Players[id],\"player unavailable\")\nlocal a={};for u in p:Units() do a[#a+1]={id=u:GetID(),v=u} end\nreturn page(a,function(u)\n local r=GameInfo.Units[u:GetUnitType()]\n return {type_id=u:GetUnitType(),type=r and r.Type or nil,owner=u:GetOwner(),x=u:GetX(),y=u:GetY(),moves_raw=u:MovesLeft(),max_moves_raw=u:MaxMoves(),move_denominator=GameDefines.MOVE_DENOMINATOR,hp=u:GetCurrHitPoints(),max_hp=u:GetMaxHitPoints(),xp100=u:GetExperienceTimes100(),level=u:GetLevel(),promotion_ready=u:IsPromotionReady(),embarked=u:IsEmbarked(),strength=u:GetBaseCombatStrength(),ranged_strength=u:GetBaseRangedCombatStrength()}\nend)\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- MIT adaptation; copyright/changes/provenance: THIRD_PARTY_NOTICES.md, helper-sources.json.\nlocal id=P.player or Game.GetActivePlayer();local p=assert(Players[id],\"player unavailable\")\nlocal a={};for c in p:Cities() do a[#a+1]={id=c:GetID(),v=c} end\nreturn page(a,function(c)\n local turns=c:GetProductionTurnsLeft()\n return {name=c:GetName(),owner=c:GetOwner(),x=c:GetX(),y=c:GetY(),population=c:GetPopulation(),capital=c:IsCapital(),puppet=c:IsPuppet(),occupied=c:IsOccupied(),damage=c:GetDamage(),max_hp=c:GetMaxHitPoints(),production_key=c:GetProductionNameKey(),production_process=c:IsProductionProcess(),production_turns=turns>=0 and turns<2147483647 and turns or nil,queue_length=c:GetOrderQueueLength()}\nend)\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil};\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=assert(Players[id],\"player unavailable\")\nlocal q={}\nfor t in GameInfo.Technologies() do\n local pos=p:GetQueuePosition(t.ID)\n if pos>0 then q[#q+1]={id=t.ID, type=t.Type, position=pos} end\nend\ntable.sort(q,function(a,b) return a.position<b.position end)\nreturn {player=id, turn=Game.GetGameTurn(), current=p:GetCurrentResearch(), length=p:GetLengthResearchQueue(), queue=q}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- Adapted legality filter from linux_mcp research.lua; see THIRD_PARTY_NOTICES.md.\nlocal p=assert(Players[P.player or Game.GetActivePlayer()],\"player unavailable\")\nlocal rows={}\nfor t in GameInfo.Technologies() do\n if p:CanResearch(t.ID) then rows[#rows+1]={id=t.ID,v=t} end\nend\nreturn page(rows,function(t)return {type=t.Type,current=p:GetCurrentResearch()==t.ID}end)\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- MIT adaptation; copyright/changes/provenance: THIRD_PARTY_NOTICES.md, helper-sources.json.\nlocal id=P.player or Game.GetActivePlayer();local p=assert(Players[id],\"player unavailable\")\nlocal t=Teams[p:GetTeam()];local a={}\nfor r in GameInfo.Technologies() do if t:IsHasTech(r.ID) then a[#a+1]={id=r.ID,v=r} end end\nreturn page(a,function(r)return {type=r.Type,team=p:GetTeam()} end)\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"tech\"]=\"TECH_ANIMAL_HUSBANDRY\"};\nlocal id=Game.GetActivePlayer()\nlocal p=assert(Players[id],\"active player unavailable\")\nassert(not Game.IsNetworkMultiPlayer() and Game.GetPausePlayer()==-1,\"unpaused single-player required\")\nassert(p:IsAlive() and p:IsHuman() and p:IsTurnActive(),\"active human turn required\")\n\nlocal row=assert(GameInfo.Technologies[P.tech],\"unknown technology Type\")\nassert(row.Type==P.tech and p:CanResearch(row.ID),\"technology not currently legal\")\nassert(p:GetNumFreeTechs()==0,\"free-tech choice is separate from normal research\")\nNetwork.SendResearch(row.ID,0,-1,false)\nreturn {requested=row.Type,id=row.ID,player=id,turn=Game.GetGameTurn()}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=0};\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=assert(Players[id],\"player unavailable\")\nlocal q={}\nfor t in GameInfo.Technologies() do\n local pos=p:GetQueuePosition(t.ID)\n if pos>0 then q[#q+1]={id=t.ID, type=t.Type, position=pos} end\nend\ntable.sort(q,function(a,b) return a.position<b.position end)\nreturn {player=id, turn=Game.GetGameTurn(), current=p:GetCurrentResearch(), length=p:GetLengthResearchQueue(), queue=q}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- MIT adaptation; copyright/changes/provenance: THIRD_PARTY_NOTICES.md, helper-sources.json.\nlocal id=P.player or Game.GetActivePlayer();local p=assert(Players[id],\"player unavailable\")\nlocal t=Teams[p:GetTeam()];local a={}\nfor r in GameInfo.Technologies() do if t:IsHasTech(r.ID) then a[#a+1]={id=r.ID,v=r} end end\nreturn page(a,function(r)return {type=r.Type,team=p:GetTeam()} end)\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"city\"]=1032};\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=assert(Players[id],\"player unavailable\")\nlocal c=P.city and p:GetCityByID(P.city) or p:GetCapitalCity()\nassert(c,\"city unavailable\")\nlocal q={}\nfor i=0,c:GetOrderQueueLength()-1 do\n local order,item,data,save,rush=c:GetOrderFromQueue(i)\n q[#q+1]={index=i, order=order, item=item, data=data, save=save, rush=rush}\nend\nreturn {player=id, city=c:GetID(), turn=Game.GetGameTurn(), building=c:GetProductionBuilding(), queue=q}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50,[\"city\"]=1032,[\"kind\"]=\"building\"};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- Adapted legality filter from linux_mcp production.lua; see THIRD_PARTY_NOTICES.md.\nlocal p=assert(Players[P.player or Game.GetActivePlayer()],\"player unavailable\")\nlocal c=assert(p:GetCityByID(P.city),\"owned city unavailable\")\nlocal rows={}\nlocal info=P.kind==\"building\" and GameInfo.Buildings or GameInfo.Projects\nfor v in info() do\n local legal\n if P.kind==\"building\" then legal=c:CanConstruct(v.ID,0) else legal=c:CanCreate(v.ID,0) end\n if legal then rows[#rows+1]={id=v.ID,v=v} end\nend\nlocal out=page(rows,function(v)return {type=v.Type,kind=P.kind}end)\nout.scope=\"production; purchase eligibility is separate\"\nreturn out\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil,[\"after\"]=-1,[\"limit\"]=50,[\"city\"]=1032};\n-- Pagination adapter; source/notice details: helper-sources.json.\nlocal function page(a,f)\n table.sort(a,function(x,y)return x.id<y.id end)\n local o,more,last={},false,P.after\n for _,v in ipairs(a) do if v.id>P.after then\n  if #o==P.limit then more=true;break end\n  local r=f(v.v);r.id=v.id;o[#o+1]=r;last=v.id\n end end\n return {schema=1,turn=Game.GetGameTurn(),player=P.player or Game.GetActivePlayer(),city=P.city,unit=P.unit,items=o,more=more,next_after=more and last or nil}\nend\n\n-- Adapted legality filter from linux_mcp production.lua; see THIRD_PARTY_NOTICES.md.\nlocal p=assert(Players[P.player or Game.GetActivePlayer()],\"player unavailable\")\nlocal c=assert(p:GetCityByID(P.city),\"owned city unavailable\")\nlocal rows={}\nfor v in GameInfo.Units() do\n if c:CanTrain(v.ID,0) then rows[#rows+1]={id=v.ID,v=v} end\nend\nlocal out=page(rows,function(v)return {type=v.Type}end)\nout.scope=\"production; purchase eligibility is separate\"\nreturn out\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"city\"]=1032,[\"type\"]=\"BUILDING_SHRINE\",[\"kind\"]=\"building\"};\nlocal id=Game.GetActivePlayer()\nlocal p=assert(Players[id],\"active player unavailable\")\nassert(not Game.IsNetworkMultiPlayer() and Game.GetPausePlayer()==-1,\"unpaused single-player required\")\nassert(p:IsAlive() and p:IsHuman() and p:IsTurnActive(),\"active human turn required\")\n\nlocal c=assert(p:GetCityByID(P.city),\"owned city unavailable\")\nassert(not c:IsPuppet(),\"puppet production is not a normal selection\")\nlocal info=P.kind==\"building\" and GameInfo.Buildings or GameInfo.Units\nlocal row=assert(info[P.type],\"unknown production Type\")\nlocal order=P.kind==\"building\" and OrderTypes.ORDER_CONSTRUCT or OrderTypes.ORDER_TRAIN\nassert(row.Type==P.type,\"full production Type required\")\nif P.kind==\"building\" then assert(c:CanConstruct(row.ID,0),\"building not currently legal\")\nelse assert(c:CanTrain(row.ID,0),\"unit not currently legal\") end\nlocal before={}\nfor i=0,c:GetOrderQueueLength()-1 do\n local o,v=c:GetOrderFromQueue(i)\n assert(P.kind~=\"building\" or o~=order or v~=row.ID,\"building already queued\")\n before[#before+1]={order=o,item=v}\nend\nGame.CityPushOrder(c,order,row.ID,false,false,true)\nreturn {requested=row.Type,id=row.ID,order=order,player=id,city=c:GetID(),turn=Game.GetGameTurn(),before_queue=before}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=0,[\"city\"]=1032};\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=assert(Players[id],\"player unavailable\")\nlocal c=P.city and p:GetCityByID(P.city) or p:GetCapitalCity()\nassert(c,\"city unavailable\")\nlocal q={}\nfor i=0,c:GetOrderQueueLength()-1 do\n local order,item,data,save,rush=c:GetOrderFromQueue(i)\n q[#q+1]={index=i, order=order, item=item, data=data, save=save, rush=rush}\nend\nreturn {player=id, city=c:GetID(), turn=Game.GetGameTurn(), building=c:GetProductionBuilding(), queue=q}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"unit\"]=1002,[\"after\"]=-1,[\"limit\"]=50,[\"detailed\"]=false};\nlocal id=Game.GetActivePlayer()\nlocal u=assert(UI.GetHeadSelectedUnit(),\"no selected unit\")\nassert(u:GetOwner()==id,\"selected unit not owned\")\nassert(P.unit==nil or P.unit==u:GetID(),\"requested unit not selected\")\nlocal out,more,last={},false,P.after\nfor i=P.after+1,#GameInfoActions do\n local a=GameInfoActions[i]\n if a and a.Visible and Game.CanHandleAction(i,u:GetPlot(),true) then\n  if #out==P.limit then more=true;break end\n  local shown=u:MovesLeft()>0 or a.SubType==ActionSubTypes.ACTIONSUBTYPE_PROMOTION or a.Type==\"COMMAND_CANCEL\" or a.Type==\"COMMAND_STOP_AUTOMATION\"\n  local r={id=i,type=a.Type,subtype=a.SubType,visible=true,displayed=shown,handleable=Game.CanHandleAction(i,u:GetPlot(),false),confirm_command=a.ConfirmCommand,identifiers={},follow_up=a.ConfirmCommand and \"confirmation\" or (a.InterfaceModeType>=0 and \"interface-mode\" or \"unknown\")}\n  for _,k in ipairs{\"MissionType\",\"MissionData\",\"CommandType\",\"CommandData\",\"InterfaceModeType\",\"AutomateType\"} do local v=a[k];if v and v>=0 then r.identifiers[k]=v end end\n  if P.detailed then\n   local m={}\n   for k,v in pairs(a) do local t=type(v);if t==\"string\" or t==\"number\" or t==\"boolean\" then m[k]=v end end\n   r.metadata=m\n  end\n  out[#out+1]=r\n  last=i\n end\nend\nreturn {schema=1,turn=Game.GetGameTurn(),player=id,unit=u:GetID(),scope=\"UI selection\",items=out,more=more,next_after=more and last or nil}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local n=0 for u in Players[Game.GetActivePlayer()]:Units() do if u:IsSelected() then n=n+1 end end return {selected=n}",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={};\nlocal u=UI.GetHeadSelectedUnit()\nlocal c=UI.GetHeadSelectedCity()\nreturn {schema=1,player=Game.GetActivePlayer(),turn=Game.GetGameTurn(),city_screen=UI.IsCityScreenUp(),interface_mode=UI.GetInterfaceMode(),unit=u and {id=u:GetID(),owner=u:GetOwner(),type=GameInfo.Units[u:GetUnitType()].Type},city=c and {id=c:GetID(),owner=c:GetOwner(),name=c:GetName()}}\n",
+      "target": {
+        "state": "InGame"
+      }
+    },
+    {
+      "script": "local P={[\"player\"]=nil};\nif not Game or not Players then return {ready=false} end\nlocal id=P.player or Game.GetActivePlayer()\nlocal p=Players[id]\nif not p then return {ready=false, turn=Game.GetGameTurn()} end\nlocal c=p:GetCapitalCity()\nreturn {ready=true, turn=Game.GetGameTurn(), active_player=Game.GetActivePlayer(),\n pause_player=Game.GetPausePlayer(), vp_gold_api=type(p.GetGoldTimes100)==\"function\",\n player={id=id, gold=p:GetGold(), gold_times100=p.GetGoldTimes100 and p:GetGoldTimes100() or nil,\n alive=p:IsAlive(), human=p:IsHuman(), turn_active=p:IsTurnActive(), cities=p:GetNumCities(),\n capital=c and {id=c:GetID(), name=c:GetName()} or nil}}\n",
+      "target": {
+        "state": "InGame"
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "name": "human research selection independently current",
+      "passed": true
+    },
+    {
+      "name": "no technology granted",
+      "passed": true
+    },
+    {
+      "name": "normal production preserves queue and appends exactly one",
+      "passed": true
+    },
+    {
+      "name": "selection unchanged",
+      "passed": true
+    },
+    {
+      "name": "turn and owned city count unchanged",
+      "passed": true
+    },
+    {
+      "name": "instrumentation recipes never called",
+      "passed": true
+    },
+    {
+      "name": "native UI routes dispatched",
+      "passed": true
+    },
+    {
+      "name": "no direct queue or mission instrumentation",
+      "passed": true
+    }
+  ],
+  "contexts": [
+    {
+      "id": 119,
+      "name": "UnitPanel"
+    },
+    {
+      "id": 137,
+      "name": "CityView"
+    },
+    {
+      "id": 138,
+      "name": "TechTree"
+    },
+    {
+      "id": 244,
+      "name": "InGame"
+    }
+  ],
+  "lua_cursor": 79372,
+  "founding": {
+    "status": "NOT_TESTED",
+    "reason": "Current suitable game has no settler; no spawn, turn loop or destructive restart used to manufacture one."
+  },
+  "selected_count_probe": {
+    "selected": 1
+  },
+  "lua_after": {
+    "log": "lua",
+    "cursor": 84576,
+    "reset": false,
+    "text": "[693713.218] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1002,\"owner\":0,\"type\":\"UNIT_WARRIOR\"},\"schema\":1,\"turn\":1}\r\n[693713.265] InGame: @@HJ@@{\"items\":[{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1002,\"owner\":0,\"strength\":8,\"y\":26,\"x\":11,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":83,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":120,\"max_hp\":100,\"max_moves_raw\":120,\"id\":1003,\"owner\":0,\"strength\":8,\"y\":27,\"x\":10,\"type\":\"UNIT_WARRIOR\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false},{\"type_id\":141,\"hp\":100,\"level\":1,\"xp100\":0,\"moves_raw\":180,\"max_hp\":100,\"max_moves_raw\":180,\"id\":1004,\"owner\":0,\"strength\":6,\"y\":27,\"x\":12,\"type\":\"UNIT_SHOSHONE_PATHFINDER\",\"ranged_strength\":0,\"move_denominator\":60,\"promotion_ready\":false,\"embarked\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":1}\r\n[693713.312] InGame: @@HJ@@{\"items\":[{\"max_hp\":258,\"production_process\":false,\"queue_length\":1,\"id\":1032,\"owner\":0,\"occupied\":false,\"production_turns\":10,\"y\":27,\"x\":11,\"name\":\"Seoul\",\"production_key\":\"TXT_KEY_BUILDING_MONUMENT_DESC\",\"damage\":0,\"population\":1,\"capital\":true,\"puppet\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":1}\r\n[693713.359] InGame: @@HJ@@{\"player\":0,\"queue\":[{\"id\":1,\"type\":\"TECH_POTTERY\",\"position\":1}],\"length\":1,\"current\":1,\"turn\":1}\r\n[693713.421] InGame: @@HJ@@{\"items\":[{\"id\":1,\"type\":\"TECH_POTTERY\",\"current\":true},{\"id\":2,\"type\":\"TECH_ANIMAL_HUSBANDRY\",\"current\":false},{\"id\":4,\"type\":\"TECH_MINING\",\"current\":false},{\"id\":8,\"type\":\"TECH_TRAPPING\",\"current\":false},{\"id\":9,\"type\":\"TECH_THE_WHEEL\",\"current\":false}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":1}\r\n[693713.468] InGame: @@HJ@@{\"items\":[{\"team\":0,\"type\":\"TECH_AGRICULTURE\",\"id\":0}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":1}\r\n[693713.515] InGame: @@HJ@@{\"id\":2,\"player\":0,\"turn\":1,\"requested\":\"TECH_ANIMAL_HUSBANDRY\"}\r\n[693713.562] InGame: @@HJ@@{\"player\":0,\"queue\":[{\"id\":2,\"type\":\"TECH_ANIMAL_HUSBANDRY\",\"position\":1}],\"length\":1,\"current\":2,\"turn\":1}\r\n[693713.640] InGame: @@HJ@@{\"items\":[{\"team\":0,\"type\":\"TECH_AGRICULTURE\",\"id\":0}],\"player\":0,\"more\":false,\"schema\":1,\"turn\":1}\r\n[693713.687] InGame: @@HJ@@{\"player\":0,\"city\":1032,\"building\":25,\"queue\":[{\"index\":0,\"item\":25,\"order\":1,\"save\":false,\"data\":-1,\"rush\":false}],\"turn\":1}\r\n[693713.734] InGame: @@HJ@@{\"items\":[{\"id\":25,\"type\":\"BUILDING_MONUMENT\",\"kind\":\"building\"},{\"id\":95,\"type\":\"BUILDING_SHRINE\",\"kind\":\"building\"}],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":1}\r\n[693713.796] InGame: @@HJ@@{\"items\":[{\"id\":1,\"type\":\"UNIT_WORKER\"},{\"id\":83,\"type\":\"UNIT_WARRIOR\"},{\"id\":92,\"type\":\"UNIT_INCAN_SLINGER\"},{\"id\":141,\"type\":\"UNIT_SHOSHONE_PATHFINDER\"}],\"player\":0,\"city\":1032,\"more\":false,\"scope\":\"production; purchase eligibility is separate\",\"schema\":1,\"turn\":1}\r\n[693713.859] InGame: @@HJ@@{\"player\":0,\"city\":1032,\"requested\":\"BUILDING_SHRINE\",\"id\":95,\"before_queue\":[{\"order\":1,\"item\":25}],\"order\":1,\"turn\":1}\r\n[693713.906] InGame: @@HJ@@{\"player\":0,\"city\":1032,\"building\":25,\"queue\":[{\"index\":0,\"item\":25,\"order\":1,\"save\":false,\"data\":-1,\"rush\":false},{\"index\":1,\"item\":95,\"order\":1,\"save\":false,\"data\":-1,\"rush\":false}],\"turn\":1}\r\n[693713.953] InGame: @@HJ@@{\"items\":[{\"visible\":true,\"type\":\"INTERFACEMODE_ATTACK\",\"subtype\":0,\"id\":267,\"handleable\":false,\"follow_up\":\"interface-mode\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"InterfaceModeType\":10}},{\"visible\":true,\"type\":\"INTERFACEMODE_MOVE_TO\",\"subtype\":0,\"id\":278,\"handleable\":true,\"follow_up\":\"interface-mode\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"InterfaceModeType\":3}},{\"visible\":true,\"type\":\"MISSION_SKIP\",\"subtype\":7,\"id\":285,\"handleable\":true,\"follow_up\":\"unknown\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"MissionType\":4}},{\"visible\":true,\"type\":\"MISSION_ALERT\",\"subtype\":7,\"id\":307,\"handleable\":true,\"follow_up\":\"unknown\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"MissionType\":6}},{\"visible\":true,\"type\":\"MISSION_FORTIFY\",\"subtype\":7,\"id\":465,\"handleable\":true,\"follow_up\":\"unknown\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"MissionType\":7}},{\"visible\":true,\"type\":\"AUTOMATE_EXPLORE\",\"subtype\":6,\"id\":527,\"handleable\":true,\"follow_up\":\"unknown\",\"displayed\":true,\"confirm_command\":false,\"identifiers\":{\"AutomateType\":1,\"CommandData\":1,\"CommandType\":2}},{\"visible\":true,\"type\":\"COMMAND_DELETE\",\"subtype\":1,\"id\":629,\"handleable\":true,\"follow_up\":\"confirmation\",\"displayed\":true,\"confirm_command\":true,\"identifiers\":{\"CommandType\":7}}],\"player\":0,\"more\":false,\"unit\":1002,\"scope\":\"UI selection\",\"schema\":1,\"turn\":1}\r\n[693714.000] InGame: @@HJ@@{\"selected\":1}\r\n[693714.046] InGame: @@HJ@@{\"city_screen\":false,\"player\":0,\"interface_mode\":1,\"unit\":{\"id\":1002,\"owner\":0,\"type\":\"UNIT_WARRIOR\"},\"schema\":1,\"turn\":1}\r\n[693714.093] InGame: @@HJ@@{\"player\":{\"capital\":{\"id\":1032,\"name\":\"Seoul\"},\"turn_active\":true,\"alive\":true,\"gold\":6,\"id\":0,\"human\":true,\"cities\":1,\"gold_times100\":600},\"vp_gold_api\":true,\"turn\":1,\"pause_player\":-1,\"active_player\":0,\"ready\":true}\r\n"
+  },
+  "status": "RUNTIME_TESTED"
+}

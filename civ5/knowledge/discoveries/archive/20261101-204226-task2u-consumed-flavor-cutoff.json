@@ -1,0 +1,23 @@
+{
+  "id": "20261101-204226-task2u-consumed-flavor-cutoff",
+  "profile": "VP 5.4.8 Task 2U telemetry, commit fe6242e06ef95902d2db893c31239cb23b0906e3",
+  "category": "tooling_contract",
+  "claim": "Task 2U AIProductionDecision.FlavorStateID identifies the sparse-state cutoff frozen at actual CvCityStrategyAI::FlavorUpdate completion: max(latest cache-relevant player StateID, latest city StateID), rather than a flavor-vector snapshot or rebuild event. GRAND_STRATEGY rows retain their own logged StateIDs but cannot advance the player cache cutoff. Sparse mutations after a rebuild cannot change the cache identity consumed by later decisions until another rebuild; no CACHE_REBUILD row is required.",
+  "novelty": "contradicts_current",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "Task-selected scratch/task-2u-vp548/CvGameCoreDLL_Expansion2/AIUnitDecisionTrace.cpp: PlayerStateRow unconditionally logs its allocated StateID but excludes GRAND_STRATEGY from observedPlayers; CacheFlavorState returns max of player/city cutoffs. CvCityStrategyAI::FlavorUpdate assigns this cutoff through TraceFlavorUpdateComplete; CvUnitProductionAI::TraceConsumeFlavorState reads the frozen member. Verified at fe6242e; not runtime-tested."
+    },
+    {
+      "kind": "documentation",
+      "summary": "docs/audits/architecture/flavors.md sections 9\u201310 still describe FlavorStateID as a deduplicated component/vector snapshot. The already-documented GS bypass is not itself novel; the changed consumed-cutoff interpretation is missing and supersedes that snapshot interpretation. Targeted pending-record search found no equivalent."
+    }
+  ],
+  "candidate_destination": "~/civ5/docs/audits/architecture/flavors.md",
+  "review": {
+    "state": "DUPLICATE",
+    "note": "Current docs/audits/ai/units/production.md section 8 already establishes the frozen relevant sparse-event cutoff, GRAND_STRATEGY exclusion and reconstruction limits; the index and flavor owner route older component/snapshot descriptions to that current contract. Confirmed in clean Task2U f816cee1961bc440d855ec188abad5650c183ba3 source. No new promotion or runtime claim is needed.",
+    "reviewed_at": "2026-11-16T11:32:53Z"
+  }
+}

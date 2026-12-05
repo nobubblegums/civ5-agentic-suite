@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "phase": "execution",
+  "completed": [
+    {
+      "index": 1,
+      "recipe": "scenario.plot.inspect",
+      "params": {
+        "x": 52,
+        "y": 29
+      },
+      "result": {
+        "resource": -1,
+        "plot_type": 2,
+        "owner": -1,
+        "y": 29,
+        "x": 52,
+        "route": -1,
+        "improvement": -1,
+        "quantity": 0,
+        "feature": -1,
+        "terrain": 0
+      }
+    },
+    {
+      "index": 2,
+      "recipe": "scenario.plot.inspect",
+      "params": {
+        "x": 51,
+        "y": 30
+      },
+      "result": {
+        "resource": 25,
+        "plot_type": 2,
+        "owner": -1,
+        "y": 30,
+        "x": 51,
+        "route": -1,
+        "improvement": -1,
+        "quantity": 1,
+        "feature": -1,
+        "terrain": 0
+      }
+    }
+  ],
+  "failed_step": null,
+  "error": null
+}

@@ -1,0 +1,153 @@
+{
+  "success": true,
+  "phase": "execution",
+  "completed": [
+    {
+      "index": 1,
+      "recipe": "identity",
+      "params": {},
+      "result": {
+        "dll_guid": "BF9BF7F0-E078-4D4E-8A3E-84712F85AA2B",
+        "engine": "1.0.3.279 (403694)",
+        "mods": [
+          {
+            "id": "d1b6328c-ff44-4b0d-aad7-c657f83610cd",
+            "teaser": "(5.4.8) Bugfixes, AI Improvements, Game Optimizations and API Extensions for Civ V",
+            "version": 151,
+            "name": "(1) Community Patch"
+          },
+          {
+            "id": "8411a7a8-dad3-4622-a18e-fcc18324c799",
+            "teaser": "(5.4.8) Unofficial Expansion and Rebalancing Project for Civilization V: Brave New World",
+            "version": 17,
+            "name": "(2) Vox Populi"
+          },
+          {
+            "id": "24923240-e4fb-4bf6-8f0e-6e5b6cf4d3c2",
+            "teaser": "(5.4.8) Vox Populi Compatibility and LUA (EUI Version)",
+            "version": 1,
+            "name": "(3a) VP - EUI Compatibility Files"
+          },
+          {
+            "id": "d318c9a7-2049-4f44-8688-0db64c808101",
+            "teaser": "Envoys advance automatically as diplomatic technologies are researched.",
+            "version": 1,
+            "name": "Envoy Rework"
+          }
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "recipe": "snapshot",
+      "params": {},
+      "result": {
+        "player": {
+          "turn_active": true,
+          "alive": true,
+          "gold": 0,
+          "id": 0,
+          "human": true,
+          "cities": 0,
+          "gold_times100": 0
+        },
+        "vp_gold_api": true,
+        "turn": 0,
+        "pause_player": -1,
+        "active_player": 0,
+        "ready": true
+      }
+    },
+    {
+      "index": 3,
+      "recipe": "snapshot.units",
+      "params": {},
+      "result": {
+        "items": [
+          {
+            "type_id": 0,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1001,
+            "owner": 0,
+            "strength": 0,
+            "y": 30,
+            "x": 53,
+            "type": "UNIT_SETTLER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1002,
+            "owner": 0,
+            "strength": 8,
+            "y": 30,
+            "x": 52,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 83,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 120,
+            "max_hp": 100,
+            "max_moves_raw": 120,
+            "id": 1003,
+            "owner": 0,
+            "strength": 8,
+            "y": 31,
+            "x": 52,
+            "type": "UNIT_WARRIOR",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          },
+          {
+            "type_id": 141,
+            "hp": 100,
+            "level": 1,
+            "xp100": 0,
+            "moves_raw": 180,
+            "max_hp": 100,
+            "max_moves_raw": 180,
+            "id": 1004,
+            "owner": 0,
+            "strength": 6,
+            "y": 31,
+            "x": 53,
+            "type": "UNIT_SHOSHONE_PATHFINDER",
+            "ranged_strength": 0,
+            "move_denominator": 60,
+            "promotion_ready": false,
+            "embarked": false
+          }
+        ],
+        "player": 0,
+        "more": false,
+        "schema": 1,
+        "turn": 0
+      }
+    }
+  ],
+  "failed_step": null,
+  "error": null
+}

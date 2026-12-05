@@ -1,0 +1,18 @@
+{
+  "id": "20261116-124252-upgrade-transient-resource-use",
+  "profile": "VP 5.4.8 source; runtime release metadata 5.4.8, exact DLL hash unmatched",
+  "category": "failure_mode",
+  "claim": "Free Unit:Upgrade(true) can expose both source and target resource usage to subsequent Lua code in the same synchronous callback. Target initialization charges its full requirement immediately; conversion schedules old-unit delayed death, and the old requirement is released on later deletion. A loop rechecking live spare capacity after each upgrade can therefore under-upgrade relative to the final net requirement. An independent later query observes settled usage.",
+  "novelty": "missing",
+  "evidence": [
+    {
+      "kind": "source",
+      "summary": "VP 5.4.8 CvLuaUnit::lUpgrade -> CvUnit::DoUpgrade/DoUpgradeTo -> target initUnit; convert calls kill(true), returning before the actual-deletion resource decrement; doDelayedDeath later calls kill(false)."
+    },
+    {
+      "kind": "runtime",
+      "summary": "A controlled free upgrade measured resource use immediately in the action chunk and in an independent subsequent read; transient overcount settled after the old unit disappeared. Separate batch reproduced capacity left unused. Retained evidence: docs/handoffs/2026-11-16-envoy-rework-evidence/transient-accounting/ and capacity-execution/; accepted report docs/handoffs/2026-11-16-envoy-rework-live-testing.md."
+    }
+  ],
+  "candidate_destination": "unassigned"
+}

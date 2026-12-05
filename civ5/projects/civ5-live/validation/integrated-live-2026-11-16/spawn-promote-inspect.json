@@ -1,0 +1,219 @@
+{
+  "success": true,
+  "phase": "execution",
+  "completed": [
+    {
+      "index": 1,
+      "recipe": "scenario.unit.spawn",
+      "params": {
+        "player": 0,
+        "type": "UNIT_WARRIOR",
+        "x": 52,
+        "y": 29
+      },
+      "result": {
+        "classification": "SCENARIO_SETUP",
+        "action": {
+          "before": {
+            "units": 4
+          },
+          "expected": {
+            "y": 29,
+            "owner": 0,
+            "x": 52,
+            "unit_type": 83
+          },
+          "observe": {
+            "unit": 1032,
+            "player": 0
+          }
+        },
+        "observed": {
+          "promotion": false,
+          "moves": 120,
+          "ready": false,
+          "owner": 0,
+          "out_of_attacks": false,
+          "unit": 1032,
+          "y": 29,
+          "player": 0,
+          "x": 52,
+          "unit_type": 83,
+          "max_moves": 120,
+          "level": 1,
+          "xp100": 0,
+          "damage": 0
+        },
+        "warning": "Direct InitUnit creation bypasses production, purchase costs and technology/prerequisite eligibility; it does not test unit production.",
+        "rollback": "Deleting the unit is not a complete inverse: creation history, explored visibility, events and other mod effects may persist."
+      }
+    },
+    {
+      "index": 2,
+      "recipe": "scenario.unit.xp",
+      "params": {
+        "player": 0,
+        "unit": {
+          "$ref": {
+            "step": 1,
+            "path": [
+              "action",
+              "observe",
+              "unit"
+            ]
+          }
+        },
+        "xp100": 1000,
+        "ready": true
+      },
+      "resolved_params": {
+        "player": 0,
+        "unit": 1032,
+        "xp100": 1000,
+        "ready": true
+      },
+      "result": {
+        "classification": "SCENARIO_SETUP",
+        "action": {
+          "before": {
+            "xp100": 0,
+            "ready": false
+          },
+          "expected": {
+            "xp100": 1000,
+            "ready": true
+          },
+          "observe": {
+            "unit": 1032,
+            "player": 0
+          }
+        },
+        "observed": {
+          "promotion": false,
+          "moves": 120,
+          "ready": true,
+          "owner": 0,
+          "out_of_attacks": false,
+          "unit": 1032,
+          "y": 29,
+          "player": 0,
+          "x": 52,
+          "unit_type": 83,
+          "max_moves": 120,
+          "level": 1,
+          "xp100": 1000,
+          "damage": 0
+        },
+        "warning": "Direct XP/readiness assignment bypasses combat XP, game-speed gain scaling and normal promotion earning.",
+        "rollback": "Exact XP/readiness can be recorded but restoring them does not undo promotions already taken, level changes, notifications or external hooks."
+      }
+    },
+    {
+      "index": 3,
+      "recipe": "scenario.unit.promotion",
+      "params": {
+        "player": 0,
+        "unit": {
+          "$ref": {
+            "step": 1,
+            "path": [
+              "action",
+              "observe",
+              "unit"
+            ]
+          }
+        },
+        "promotion": "PROMOTION_SHOCK_1",
+        "present": true
+      },
+      "resolved_params": {
+        "player": 0,
+        "unit": 1032,
+        "promotion": "PROMOTION_SHOCK_1",
+        "present": true
+      },
+      "result": {
+        "classification": "SCENARIO_SETUP",
+        "action": {
+          "before": {
+            "promotion": false
+          },
+          "expected": {
+            "promotion": true
+          },
+          "observe": {
+            "player": 0,
+            "promotion": "PROMOTION_SHOCK_1",
+            "unit": 1032
+          }
+        },
+        "observed": {
+          "promotion": true,
+          "moves": 120,
+          "ready": true,
+          "owner": 0,
+          "out_of_attacks": false,
+          "unit": 1032,
+          "y": 29,
+          "player": 0,
+          "x": 52,
+          "unit_type": 83,
+          "max_moves": 120,
+          "level": 1,
+          "xp100": 1000,
+          "damage": 0
+        },
+        "warning": "Direct promotion membership bypasses the normal earned-promotion selection/cost/level flow.",
+        "rollback": "Removing a granted promotion is not guaranteed to reverse duration/history, replacement, damage or other engine/mod effects."
+      }
+    },
+    {
+      "index": 4,
+      "recipe": "scenario.unit.inspect",
+      "params": {
+        "player": 0,
+        "unit": {
+          "$ref": {
+            "step": 1,
+            "path": [
+              "action",
+              "observe",
+              "unit"
+            ]
+          }
+        },
+        "promotions": true
+      },
+      "resolved_params": {
+        "player": 0,
+        "unit": 1032,
+        "promotions": true
+      },
+      "result": {
+        "promotions": {
+          "PROMOTION_SHOCK_1": true,
+          "PROMOTION_BRUTE_FORCE": true
+        },
+        "unit": 1032,
+        "level": 1,
+        "xp100": 1000,
+        "damage": 0,
+        "type": "UNIT_WARRIOR",
+        "ready": true,
+        "owner": 0,
+        "out_of_attacks": false,
+        "turn": 0,
+        "y": 29,
+        "x": 52,
+        "promotion": false,
+        "unit_type": 83,
+        "moves": 120,
+        "move_denominator": 60,
+        "player": 0,
+        "max_moves": 120
+      }
+    }
+  ],
+  "failed_step": null,
+  "error": null
+}

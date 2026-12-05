@@ -1,0 +1,94 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+  cat >&2 <<'EOF'
+Usage:
+  vp-live-test health
+  vp-live-test states
+  vp-live-test lua '<JSON request body>'
+  vp-live-test logs <lua|database|xml|connection|connection-pipe> [cursor]
+  vp-live-test game status|start|stop|restart
+
+The bearer token is read from VP_RELAY_TOKEN or ~/.config/vp-test/token.
+The Windows host is discovered from WSL's default IPv4 route; TCP port 8765 is fixed.
+EOF
+}
+
+if (( $# < 1 )); then
+  usage
+  exit 2
+fi
+
+if [[ -v VP_RELAY_TOKEN ]]; then
+  token=$VP_RELAY_TOKEN
+else
+  token_file="${HOME:?}/.config/vp-test/token"
+  if [[ ! -r $token_file ]]; then
+    echo "vp-live-test: no token; set VP_RELAY_TOKEN or create $token_file" >&2
+    exit 2
+  fi
+  IFS= read -r token < "$token_file" || [[ -n ${token:-} ]]
+fi
+if [[ -z ${token:-} ]]; then
+  echo "vp-live-test: bearer token is empty" >&2
+  exit 2
+fi
+if [[ ! $token =~ ^[[:alnum:]_.+/=-]+$ ]]; then
+  echo "vp-live-test: token contains characters unsupported by the header-safe helper; reconfigure with a URL-safe token" >&2
+  exit 2
+fi
+
+win_host=$(ip -4 route show default | awk 'NR == 1 { print $3 }')
+if [[ -z $win_host ]]; then
+  echo "vp-live-test: could not determine the Windows host from WSL's default route" >&2
+  exit 2
+fi
+base_url="http://${win_host}:8765"
+
+relay_curl() {
+  # Keep the secret off curl's process command line; curl reads its header
+  # configuration from the pipe. The token alphabet is checked above.
+  printf 'header = "Authorization: Bearer %s"\n' "$token" |
+    curl --config - --fail-with-body -sS "$@"
+}
+
+case "$1" in
+  health)
+    [[ $# == 1 ]] || { usage; exit 2; }
+    relay_curl "$base_url/health"
+    ;;
+  states)
+    [[ $# == 1 ]] || { usage; exit 2; }
+    relay_curl "$base_url/firetuner/states"
+    ;;
+  lua)
+    [[ $# == 2 ]] || { usage; exit 2; }
+    relay_curl -X POST "$base_url/lua" \
+      -H 'Content-Type: application/json' --data-binary "$2"
+    ;;
+  logs)
+    [[ $# -ge 2 && $# -le 3 ]] || { usage; exit 2; }
+    case "$2" in lua|database|xml|connection|connection-pipe) ;; *) usage; exit 2 ;; esac
+    if [[ $# == 3 ]]; then
+      [[ $3 =~ ^[0-9]+$ ]] || { echo 'vp-live-test: cursor must be a non-negative integer' >&2; exit 2; }
+      relay_curl "$base_url/logs/$2?cursor=$3"
+    else
+      relay_curl "$base_url/logs/$2"
+    fi
+    ;;
+  game)
+    [[ $# == 2 ]] || { usage; exit 2; }
+    case "$2" in
+      status) relay_curl "$base_url/game/status" ;;
+      start|stop|restart)
+        relay_curl -X POST --data-binary '' "$base_url/game/$2"
+        ;;
+      *) usage; exit 2 ;;
+    esac
+    ;;
+  *)
+    usage
+    exit 2
+    ;;
+esac
